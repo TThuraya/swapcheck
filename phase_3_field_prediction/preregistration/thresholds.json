@@ -1,0 +1,7 @@
+{
+  "min_regions": 10,
+  "n_boot": 2000,
+  "equiv_bound": 0.15,
+  "fail_margin": 1.0,
+  "auroc_margin": 0.05
+}

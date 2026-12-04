@@ -1,0 +1,13 @@
+{
+  "frozen": "2026-10-11",
+  "files": {
+    "lab/train_cfd.py": "81fbc35792060b90162bec35826b38045a677953f47161ed1deb671f20c0a59b",
+    "lab/train_students.py": "a9ad7bf8bf61717f1ba45f15104c2e76f92d422ef223f4ac91cbc18c25ac018f",
+    "scripts/phase8_eval.py": "501953d3efeb84f4fc4d1cd8ce0b11fc581fadbd47d5abafb2b7c63ef92bc1f4",
+    "swapcheck/finder.py": "2e39c0a51cfe6cba97371e04b94692401daf40cc130ad83e66317e4cbd5ebf24",
+    "swapcheck/factors.py": "0d8023131ca741af4e3408f812aa77dd911f9bfdc75499124f64f208d3a0461d",
+    "phase_8_cf_distillation/preregistration/PREREGISTRATION.md": "eb1f5a695f04ef6f3a766c3b377ec4679e216df4829804c1c1db2d323926001e",
+    "phase_8_cf_distillation/preregistration/students.json": "87bd6c729214ae8eac73b4a84648683eb5f83a98955943525fc84a820399d1bc",
+    "phase_8_cf_distillation/preregistration/thresholds.json": "78764863d53caa70b140289f976630126574379c215eba21b286052471bd37b3"
+  }
+}

@@ -1,0 +1,909 @@
+{
+  "swapcheck_version": "2.0.0",
+  "discovery": true,
+  "created": "2026-10-11T09:38:57",
+  "audit": "warehouse lab v3, discovery mode (no factors named)",
+  "dataset": {
+    "type": "lab",
+    "root": "data/lab3",
+    "split": "corrABC_val",
+    "n": 120
+  },
+  "reference": {
+    "id": "REF",
+    "base": "zoo3_b2_decor_train_s1",
+    "description": "SegFormer-B2",
+    "stage1": {
+      "miou": 95.61362489911753,
+      "disagreement": 0.0
+    },
+    "savings": {
+      "params_m": 27.352007,
+      "nonzero_params_m": 27.352007,
+      "weight_bits": 32.0,
+      "nominal_size_mb": 104.33962631225586,
+      "gmacs": 16.9393152
+    }
+  },
+  "factors": [],
+  "thresholds": {
+    "acc_margin": 2.0,
+    "dis_max": 0.05,
+    "delta": 0.03,
+    "min_regions": 15,
+    "n_boot": 1000
+  },
+  "controls": {
+    "sham_triggers": []
+  },
+  "candidates": [
+    {
+      "id": "S1_plain",
+      "description": "SegFormer-B0 trained on the team's data",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "relies more than the reference on the discovered concept 19 (mean colour [209, 50, 176], found on class 1) to recognise cart (+0.086 drop in confidence when it is removed; CI lower bound +0.049)"
+      ],
+      "stage1": {
+        "miou": 94.46886450721486,
+        "miou_gap": -1.1447603919026648,
+        "disagreement": 0.011486436631944444
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "telea",
+            "n": 57,
+            "est": 0.10444659517522444,
+            "lo": 0.08356025685605249,
+            "hi": 0.127746211985747
+          },
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 57,
+            "est": 0.06793430499863207,
+            "lo": 0.049368045178421756,
+            "hi": 0.09089169860409016
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.03025689281401087,
+            "lo": 0.025299506573403466,
+            "hi": 0.03476380336968625
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.04499929361656064,
+            "lo": 0.03836341390355689,
+            "hi": 0.052068897617644945
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "telea",
+            "n": 27,
+            "est": 0.05452208552095625,
+            "lo": 0.02292365724289859,
+            "hi": 0.1015710922303023
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 27,
+            "est": 0.03410481633963408,
+            "lo": 0.013909073781084132,
+            "hi": 0.062328146177309515
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "telea",
+            "n": 36,
+            "est": 0.01704408062828912,
+            "lo": 0.008646095709668266,
+            "hi": 0.02654052786529064
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 36,
+            "est": 0.021575687660111323,
+            "lo": 0.010865579214360979,
+            "hi": 0.034242278337478636
+          },
+          {
+            "factor": "concept 0",
+            "cls": 4,
+            "fill": "telea",
+            "n": 58,
+            "est": 0.012617284881657568,
+            "lo": 0.0029101904610107686,
+            "hi": 0.02373228026875134
+          },
+          {
+            "factor": "concept 0",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 58,
+            "est": 0.015842610392077214,
+            "lo": 0.006101191249387018,
+            "hi": 0.02718114030772242
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.006121230125427246,
+            "lo": 0.0012074102248464313,
+            "hi": 0.013125166169234684
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.006068927901131766,
+            "lo": 0.0017540736709322248,
+            "hi": 0.01110066967351096
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "discovered concept 19 (mean colour [209, 50, 176], found on class 1)",
+            "cls": 4,
+            "est": 0.08619045008692824,
+            "lo": 0.049368045178421756,
+            "concept": 19
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "seconds": 5.9616639614105225
+    },
+    {
+      "id": "S4_cf_named",
+      "description": "SegFormer-B0, counterfactual distillation (named factors)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.72 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 92.89369956979976,
+        "miou_gap": -2.7199253293177605,
+        "disagreement": 0.014301432291666666
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "telea",
+            "n": 26,
+            "est": 0.00030705103507408727,
+            "lo": -0.0004481356877547044,
+            "hi": 0.0010217244235368873
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 26,
+            "est": 0.0006357133388519287,
+            "lo": -0.00035880821255537175,
+            "hi": 0.0015893962520819442
+          },
+          {
+            "factor": "concept 16",
+            "cls": 3,
+            "fill": "telea",
+            "n": 21,
+            "est": -0.00026547908782958984,
+            "lo": -0.000654256698631105,
+            "hi": 0.00012978748196647272
+          },
+          {
+            "factor": "concept 16",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 0.0007837954021635509,
+            "lo": 0.00019136681443169003,
+            "hi": 0.0016153121987978617
+          },
+          {
+            "factor": "concept 10",
+            "cls": 6,
+            "fill": "telea",
+            "n": 22,
+            "est": 0.0001579848202792081,
+            "lo": -0.0007009282030842521,
+            "hi": 0.0014180950143120505
+          },
+          {
+            "factor": "concept 10",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 22,
+            "est": 0.0004311691630970348,
+            "lo": -0.00032362517985430627,
+            "hi": 0.0014003019441257822
+          },
+          {
+            "factor": "concept 18",
+            "cls": 6,
+            "fill": "telea",
+            "n": 27,
+            "est": -4.650817977057563e-05,
+            "lo": -0.0009485524285722662,
+            "hi": 0.0008412828048070271
+          },
+          {
+            "factor": "concept 18",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 27,
+            "est": 0.0001705399265995732,
+            "lo": -0.0004819682350865117,
+            "hi": 0.0009108591962743687
+          },
+          {
+            "factor": "concept 8",
+            "cls": 6,
+            "fill": "telea",
+            "n": 30,
+            "est": -0.0005494276682535807,
+            "lo": -0.0011307918528715769,
+            "hi": -3.967011968294792e-05
+          },
+          {
+            "factor": "concept 8",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 30,
+            "est": -0.00017495155334472655,
+            "lo": -0.0006473027169704437,
+            "hi": 0.00021199320753415412
+          },
+          {
+            "factor": "concept 12",
+            "cls": 6,
+            "fill": "telea",
+            "n": 29,
+            "est": 0.00211832646665902,
+            "lo": 0.0003038062617696565,
+            "hi": 0.004513737559318542
+          },
+          {
+            "factor": "concept 12",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 29,
+            "est": 0.0025061451155563882,
+            "lo": -0.0011929376371975602,
+            "hi": 0.005909240554118979
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "seconds": 4.615529775619507
+    },
+    {
+      "id": "S5_cf_found",
+      "description": "SegFormer-B0, counterfactual distillation (discovered factors)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.25 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 93.36408942472345,
+        "miou_gap": -2.2495354743940794,
+        "disagreement": 0.013134874131944444
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.017603250800586136,
+            "lo": 0.012327553307423826,
+            "hi": 0.02258412039182225
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.025324087162486842,
+            "lo": 0.020543337662200456,
+            "hi": 0.030944251659952224
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "telea",
+            "n": 26,
+            "est": 0.0013020336627960205,
+            "lo": 0.0005954803182528569,
+            "hi": 0.0020728793854896837
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 26,
+            "est": 0.0009599901162661039,
+            "lo": 0.000495531868476134,
+            "hi": 0.0015294557580581077
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "telea",
+            "n": 15,
+            "est": 0.001670155922571818,
+            "lo": 0.0002228479584058126,
+            "hi": 0.003818804224332173
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 15,
+            "est": 0.0026138802369435627,
+            "lo": 0.0001994335651397705,
+            "hi": 0.0068937835097312924
+          },
+          {
+            "factor": "concept 21",
+            "cls": 5,
+            "fill": "telea",
+            "n": 19,
+            "est": 0.004678776389674137,
+            "lo": -1.0696680922257235e-06,
+            "hi": 0.013723449722716682
+          },
+          {
+            "factor": "concept 21",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 19,
+            "est": 0.0019454736458627802,
+            "lo": 0.00032251579196829547,
+            "hi": 0.004644424821201123
+          },
+          {
+            "factor": "concept 10",
+            "cls": 6,
+            "fill": "telea",
+            "n": 22,
+            "est": 0.00014085390351035377,
+            "lo": -0.00036925179037180817,
+            "hi": 0.0008099692788991059
+          },
+          {
+            "factor": "concept 10",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 22,
+            "est": 0.00029428980567238546,
+            "lo": -2.957115119153803e-05,
+            "hi": 0.000681683759797703
+          },
+          {
+            "factor": "concept 8",
+            "cls": 5,
+            "fill": "telea",
+            "n": 42,
+            "est": 0.00013899519329979305,
+            "lo": -0.0007144563254855927,
+            "hi": 0.0009221209656624566
+          },
+          {
+            "factor": "concept 8",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 42,
+            "est": 0.0002709783258892241,
+            "lo": -0.00022982217016674224,
+            "hi": 0.0007534419142064593
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "seconds": 4.968173980712891
+    },
+    {
+      "id": "Z06",
+      "description": "SegFormer-B0 int4",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -4.74 mIoU vs reference (limit -2.0)",
+        "relies more than the reference on the discovered concept 19 (mean colour [209, 50, 176], found on class 1) to recognise cart (+0.132 drop in confidence when it is removed; CI lower bound +0.084)",
+        "relies more than the reference on the discovered concept 9 (mean colour [24, 157, 173], found on class 2) to recognise person (+0.083 drop in confidence when it is removed; CI lower bound +0.073)"
+      ],
+      "stage1": {
+        "miou": 90.86961724194398,
+        "miou_gap": -4.74400765717354,
+        "disagreement": 0.023264973958333334
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "telea",
+            "n": 57,
+            "est": 0.15635473058934798,
+            "lo": 0.12735451438970732,
+            "hi": 0.18718377677233594
+          },
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 57,
+            "est": 0.10770263379080254,
+            "lo": 0.08385347391952548,
+            "hi": 0.1349500822132094
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.08392527259764124,
+            "lo": 0.07363813094428329,
+            "hi": 0.09554503623579369
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.08282576721222674,
+            "lo": 0.07317114702013672,
+            "hi": 0.09374956254099236
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "telea",
+            "n": 27,
+            "est": 0.0767127060227924,
+            "lo": 0.03563025364721263,
+            "hi": 0.1287281198909989
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 27,
+            "est": 0.05635006229082743,
+            "lo": 0.02406221479177475,
+            "hi": 0.10029280950073839
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "telea",
+            "n": 36,
+            "est": 0.03157775435182783,
+            "lo": 0.011997837593985927,
+            "hi": 0.05575376564843787
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 36,
+            "est": 0.03292258828878403,
+            "lo": 0.014798929376734628,
+            "hi": 0.05576723760200871
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.01507899420601981,
+            "lo": 0.004712458423205785,
+            "hi": 0.02958957459245409
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.017435277359826223,
+            "lo": 0.005774044905390058,
+            "hi": 0.034477541361536294
+          },
+          {
+            "factor": "concept 7",
+            "cls": 6,
+            "fill": "telea",
+            "n": 60,
+            "est": 0.03526057600975037,
+            "lo": 0.020113906301558016,
+            "hi": 0.04919571797053019
+          },
+          {
+            "factor": "concept 7",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 60,
+            "est": 0.01171445349852244,
+            "lo": 0.003372151454289754,
+            "hi": 0.019377787113189694
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "discovered concept 19 (mean colour [209, 50, 176], found on class 1)",
+            "cls": 4,
+            "est": 0.13202868219007527,
+            "lo": 0.08385347391952548,
+            "concept": 19
+          },
+          {
+            "factor": "discovered concept 9 (mean colour [24, 157, 173], found on class 2)",
+            "cls": 5,
+            "est": 0.083375519904934,
+            "lo": 0.07317114702013672,
+            "concept": 9
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.199632,
+        "weight_bits": 4.0,
+        "nominal_size_mb": 1.5257034301757812,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.014622473590329222,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "seconds": 4.668652057647705
+    },
+    {
+      "id": "Z07",
+      "description": "SegFormer-B0 trained on decorrelated data",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.98 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 92.62991182593187,
+        "miou_gap": -2.9837130731856547,
+        "disagreement": 0.011939019097222222
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 6",
+            "cls": 4,
+            "fill": "telea",
+            "n": 24,
+            "est": 0.005539906521638234,
+            "lo": 0.0021909401752054692,
+            "hi": 0.009102400795867046
+          },
+          {
+            "factor": "concept 6",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 0.0038226284086704254,
+            "lo": 0.0012100065127015115,
+            "hi": 0.007082461162159838
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "telea",
+            "n": 26,
+            "est": 0.0005461183878091666,
+            "lo": -0.00018754681715598475,
+            "hi": 0.0011549328382198625
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 26,
+            "est": 0.0007301798233619103,
+            "lo": -0.00034123492928651665,
+            "hi": 0.0017210647463798523
+          },
+          {
+            "factor": "concept 4",
+            "cls": 3,
+            "fill": "telea",
+            "n": 21,
+            "est": 1.0666393098377047e-05,
+            "lo": -0.00040165838741120836,
+            "hi": 0.00031790023758297876
+          },
+          {
+            "factor": "concept 4",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 0.0003540430750165667,
+            "lo": -0.00010545665309542701,
+            "hi": 0.0008171184431938897
+          },
+          {
+            "factor": "concept 16",
+            "cls": 3,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.00010689099629720052,
+            "lo": -0.0004490108007476443,
+            "hi": 0.0007290821699869063
+          },
+          {
+            "factor": "concept 16",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 0.0002687232834952218,
+            "lo": -0.00038289527098337806,
+            "hi": 0.0010159258331571307
+          },
+          {
+            "factor": "concept 2",
+            "cls": 5,
+            "fill": "telea",
+            "n": 24,
+            "est": 0.0006971259911855062,
+            "lo": -0.00065129188199838,
+            "hi": 0.0019233549634615579
+          },
+          {
+            "factor": "concept 2",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 0.0019096533457438152,
+            "lo": -4.985264192024863e-05,
+            "hi": 0.0041517686098814
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "telea",
+            "n": 15,
+            "est": 0.0005618095397949219,
+            "lo": -0.0007566499710083009,
+            "hi": 0.0021113844712575274
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 15,
+            "est": 0.0010180989901224771,
+            "lo": -0.00035906443993250533,
+            "hi": 0.002862122058868408
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "seconds": 4.896765232086182
+    },
+    {
+      "id": "Z10",
+      "description": "SegFormer-B2, second seed",
+      "verdict": "SWAP",
+      "reasons": [],
+      "stage1": {
+        "miou": 95.63484639656114,
+        "miou_gap": 0.02122149744361934,
+        "disagreement": 0.00259375
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 0",
+            "cls": 4,
+            "fill": "telea",
+            "n": 58,
+            "est": 0.004829741757491539,
+            "lo": 0.0017295638163541925,
+            "hi": 0.008739241996201975
+          },
+          {
+            "factor": "concept 0",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 58,
+            "est": 0.00396327057789112,
+            "lo": 0.0008729418418530761,
+            "hi": 0.007988904223873697
+          },
+          {
+            "factor": "concept 23",
+            "cls": 4,
+            "fill": "telea",
+            "n": 24,
+            "est": 0.001996996502081553,
+            "lo": 9.682203332583111e-05,
+            "hi": 0.0050266961256663
+          },
+          {
+            "factor": "concept 23",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 0.0027078340450922647,
+            "lo": 0.00057471947123607,
+            "hi": 0.005368343802789847
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.0007644030782911512,
+            "lo": -0.000190914918979009,
+            "hi": 0.0015932069056563906
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.0008227129777272543,
+            "lo": 0.00017624944448471072,
+            "hi": 0.001492955121729109
+          },
+          {
+            "factor": "concept 8",
+            "cls": 6,
+            "fill": "telea",
+            "n": 30,
+            "est": 1.3856093088785807e-05,
+            "lo": -0.000153915931781133,
+            "hi": 0.0001689683894316355
+          },
+          {
+            "factor": "concept 8",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 30,
+            "est": -5.37256399790446e-05,
+            "lo": -0.0001949906349182129,
+            "hi": 8.121833205223078e-05
+          },
+          {
+            "factor": "concept 10",
+            "cls": 6,
+            "fill": "telea",
+            "n": 22,
+            "est": -8.697943253950639e-05,
+            "lo": -0.0002872650596228513,
+            "hi": 9.427145123481746e-05
+          },
+          {
+            "factor": "concept 10",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 22,
+            "est": -9.203499013727361e-06,
+            "lo": -0.000171015818010677,
+            "hi": 0.00014892552386630662
+          },
+          {
+            "factor": "concept 22",
+            "cls": 6,
+            "fill": "telea",
+            "n": 15,
+            "est": 0.0008388638496398925,
+            "lo": -0.00018918206294377644,
+            "hi": 0.00198897510766983
+          },
+          {
+            "factor": "concept 22",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 15,
+            "est": 0.0003590941429138184,
+            "lo": -0.0003138574957847595,
+            "hi": 0.0010875184337298075
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 27.352007,
+        "nonzero_params_m": 27.352007,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 104.33962631225586,
+        "gmacs": 16.9393152
+      },
+      "savings_vs_reference": {
+        "size_ratio": 1.0,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [],
+      "seconds": 8.914716958999634
+    }
+  ],
+  "recommendation": {
+    "smallest_swap": "Z10",
+    "note": "smallest candidate with verdict SWAP, by nominal weight storage then GMACs"
+  },
+  "seconds_total": 1426.1135890483856
+}

@@ -1,0 +1,60 @@
+{
+  "b5": {
+    "obj_telea": {
+      "mean_D_obj": 0.6628546606936625,
+      "mean_D_null": 0.003308564424514772,
+      "effective": true,
+      "local": true
+    },
+    "obj_ringmean": {
+      "mean_D_obj": 0.5372628818382966,
+      "mean_D_null": 0.005981740598775896,
+      "effective": true,
+      "local": true
+    },
+    "ctx_flat": {
+      "mean_D_ctx": 0.14931798560241527,
+      "effective": true,
+      "local": true
+    },
+    "ctx_shuffle": {
+      "mean_D_ctx": 0.3265250108969018,
+      "effective": true,
+      "local": true
+    },
+    "sham_direction": {
+      "D_obj_direction": "NONE",
+      "D_ctx_direction": "NONE"
+    },
+    "valid": true
+  },
+  "b2": {
+    "obj_telea": {
+      "mean_D_obj": 0.6531212530517843,
+      "mean_D_null": 0.0015184322992960557,
+      "effective": true,
+      "local": true
+    },
+    "obj_ringmean": {
+      "mean_D_obj": 0.5198979761895806,
+      "mean_D_null": 7.310701954749203e-05,
+      "effective": true,
+      "local": true
+    },
+    "ctx_flat": {
+      "mean_D_ctx": 0.14269993845557025,
+      "effective": true,
+      "local": true
+    },
+    "ctx_shuffle": {
+      "mean_D_ctx": 0.2830835640082417,
+      "effective": true,
+      "local": true
+    },
+    "sham_direction": {
+      "D_obj_direction": "NONE",
+      "D_ctx_direction": "NONE"
+    },
+    "valid": true
+  }
+}

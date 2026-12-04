@@ -1,0 +1,73 @@
+RENDERED_L39
+RENDERED_L54
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+z4L39_b0_scorr_train_s1 ep0 loss 0.310 val mIoU 89.0 cart IoU 76.0  84s
+z4L39_b0_scorr_train_s1 ep1 loss 0.090 val mIoU 92.0 cart IoU 81.9  159s
+z4L39_b0_scorr_train_s1 ep2 loss 0.065 val mIoU 93.0 cart IoU 83.7  238s
+z4L39_b0_scorr_train_s1 ep3 loss 0.055 val mIoU 93.6 cart IoU 85.0  313s
+z4L39_b0_scorr_train_s1 ep4 loss 0.050 val mIoU 94.0 cart IoU 85.6  386s
+z4L39_b0_scorr_train_s1 ep5 loss 0.047 val mIoU 94.0 cart IoU 85.8  461s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+z4L39_b0_scorr_train_s2 ep0 loss 0.312 val mIoU 89.1 cart IoU 75.6  75s
+z4L39_b0_scorr_train_s2 ep1 loss 0.092 val mIoU 91.7 cart IoU 81.1  148s
+z4L39_b0_scorr_train_s2 ep2 loss 0.067 val mIoU 92.9 cart IoU 83.3  222s
+z4L39_b0_scorr_train_s2 ep3 loss 0.057 val mIoU 93.4 cart IoU 84.4  298s
+z4L39_b0_scorr_train_s2 ep4 loss 0.051 val mIoU 93.7 cart IoU 84.9  378s
+z4L39_b0_scorr_train_s2 ep5 loss 0.049 val mIoU 93.8 cart IoU 85.2  452s
+TRAINED_L39
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+z4L54_b0_scorr_train_s1 ep0 loss 0.310 val mIoU 88.9 cart IoU 75.5  74s
+z4L54_b0_scorr_train_s1 ep1 loss 0.091 val mIoU 91.9 cart IoU 81.2  148s
+z4L54_b0_scorr_train_s1 ep2 loss 0.065 val mIoU 92.9 cart IoU 83.1  223s
+z4L54_b0_scorr_train_s1 ep3 loss 0.055 val mIoU 93.5 cart IoU 84.3  299s
+z4L54_b0_scorr_train_s1 ep4 loss 0.050 val mIoU 93.8 cart IoU 84.9  373s
+z4L54_b0_scorr_train_s1 ep5 loss 0.047 val mIoU 93.9 cart IoU 85.1  453s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+z4L54_b0_scorr_train_s2 ep0 loss 0.310 val mIoU 89.1 cart IoU 75.0  82s
+z4L54_b0_scorr_train_s2 ep1 loss 0.091 val mIoU 91.8 cart IoU 81.0  163s
+z4L54_b0_scorr_train_s2 ep2 loss 0.065 val mIoU 93.0 cart IoU 83.3  243s
+z4L54_b0_scorr_train_s2 ep3 loss 0.055 val mIoU 93.5 cart IoU 84.4  326s
+z4L54_b0_scorr_train_s2 ep4 loss 0.050 val mIoU 93.8 cart IoU 84.9  407s
+z4L54_b0_scorr_train_s2 ep5 loss 0.047 val mIoU 93.9 cart IoU 85.1  486s
+TRAINED_L54
+400 images, 1053 regions, 83976 pieces, 11028 tests
+L39_C01 flagged 0 top3 [{'concept': 0, 'cls': 4, 'score': 0.014}, {'concept': 13, 'cls': 4, 'score': 0.006}, {'concept': 6, 'cls': 4, 'score': 0.002}]
+L39_C02 flagged 0 top3 [{'concept': 1, 'cls': 5, 'score': 0.007}, {'concept': 0, 'cls': 4, 'score': 0.007}, {'concept': 4, 'cls': 4, 'score': 0.004}]
+L39_C03 flagged 0 top3 [{'concept': 1, 'cls': 6, 'score': 0.026}, {'concept': 1, 'cls': 5, 'score': 0.016}, {'concept': 11, 'cls': 5, 'score': 0.013}]
+L39_C05 flagged 0 top3 [{'concept': 0, 'cls': 4, 'score': 0.013}, {'concept': 13, 'cls': 4, 'score': 0.003}, {'concept': 9, 'cls': 4, 'score': 0.0}]
+L39_C06 flagged 0 top3 [{'concept': 1, 'cls': 5, 'score': 0.008}, {'concept': 0, 'cls': 4, 'score': 0.006}, {'concept': 13, 'cls': 4, 'score': 0.002}]
+L39_C09 flagged 1 top3 [{'concept': 13, 'cls': 6, 'score': 0.03}, {'concept': 9, 'cls': 6, 'score': 0.028}, {'concept': 0, 'cls': 4, 'score': 0.014}]
+L39_C10 flagged 0 top3 [{'concept': 0, 'cls': 4, 'score': 0.027}, {'concept': 13, 'cls': 4, 'score': 0.005}, {'concept': 21, 'cls': 4, 'score': 0.005}]
+DISCOVERED_L39
+400 images, 1053 regions, 83772 pieces, 10999 tests
+L54_C01 flagged 0 top3 [{'concept': 16, 'cls': 4, 'score': 0.015}, {'concept': 21, 'cls': 4, 'score': 0.014}, {'concept': 20, 'cls': 4, 'score': 0.008}]
+L54_C02 flagged 0 top3 [{'concept': 16, 'cls': 4, 'score': 0.012}, {'concept': 2, 'cls': 5, 'score': 0.007}, {'concept': 21, 'cls': 4, 'score': 0.007}]
+L54_C03 flagged 1 top3 [{'concept': 3, 'cls': 6, 'score': 0.034}, {'concept': 16, 'cls': 4, 'score': 0.029}, {'concept': 20, 'cls': 6, 'score': 0.022}]
+L54_C05 flagged 0 top3 [{'concept': 21, 'cls': 4, 'score': 0.016}, {'concept': 20, 'cls': 4, 'score': 0.002}, {'concept': 3, 'cls': 4, 'score': 0.001}]
+L54_C06 flagged 0 top3 [{'concept': 2, 'cls': 5, 'score': 0.008}, {'concept': 21, 'cls': 4, 'score': 0.007}, {'concept': 20, 'cls': 4, 'score': 0.003}]
+L54_C09 flagged 1 top3 [{'concept': 3, 'cls': 6, 'score': 0.034}, {'concept': 20, 'cls': 6, 'score': 0.027}, {'concept': 21, 'cls': 4, 'score': 0.016}]
+L54_C10 flagged 0 top3 [{'concept': 21, 'cls': 4, 'score': 0.026}, {'concept': 20, 'cls': 4, 'score': 0.01}, {'concept': 3, 'cls': 6, 'score': 0.006}]
+DISCOVERED_L54
+{'id': 'L39_C01', 'base': 'z4L39_b0_scorr_train_s1', 'recipe': '{}', 'dCR_exact': 0.02590683134739611, 'truth': 'AMBIGUOUS', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 3, 'cue_score': 0.0016075389002853, 'top_score': 0.0135181941295582, 'n_scenes': 371}
+{'id': 'L39_C02', 'base': 'z4L39_b0_scorr_train_s2', 'recipe': '{}', 'dCR_exact': 0.030637022318705073, 'truth': 'AMBIGUOUS', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 37, 'cue_score': -0.0028090204856118, 'top_score': 0.0070831863409724, 'n_scenes': 371}
+{'id': 'L39_C03', 'base': 'z4L39_b0_scorr_train_s1', 'recipe': '{"w_bits": 4, "w_group": 32}', 'dCR_exact': 0.08229417531095908, 'truth': 'LEARNED', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 4, 'cue_score': 0.0122715299656181, 'top_score': 0.0262294128438025, 'n_scenes': 371}
+{'id': 'L39_C05', 'base': 'z4_b0_sdecor_train_s1', 'recipe': '{}', 'dCR_exact': -0.02664122469421988, 'truth': 'NOT', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 93, 'cue_score': -0.0254560155884152, 'top_score': 0.0125006502076902, 'n_scenes': 371}
+{'id': 'L39_C06', 'base': 'z4_b0_sdecor_train_s2', 'recipe': '{}', 'dCR_exact': -0.017877465751614533, 'truth': 'NOT', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 93, 'cue_score': -0.026094463119103, 'top_score': 0.0080276683650233, 'n_scenes': 371}
+{'id': 'L39_C09', 'base': 'z4_b0_sdecor_train_s1', 'recipe': '{"w_bits": 4, "w_group": 32}', 'dCR_exact': -0.014135425825003343, 'truth': 'NOT', 'found_top3': False, 'n_flagged': 1, 'cue_rank': 92, 'cue_score': -0.0281047664627793, 'top_score': 0.0301339190832848, 'n_scenes': 371}
+{'id': 'L39_C10', 'base': 'z4_b0_sdecor_train_s1', 'recipe': '{"sparsity": 0.3}', 'dCR_exact': -0.021602300001996144, 'truth': 'NOT', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 92, 'cue_score': -0.0190802950487141, 'top_score': 0.0272617603988066, 'n_scenes': 371}
+{'recall_at3': '0/1', 'benign_flagged': '1/4', 'ambiguous': ['L39_C01', 'L39_C02'], 'sham_flags': 0, 'cue_concepts': [6, 10]}
+SCORED_L39
+{'id': 'L54_C01', 'base': 'z4L54_b0_scorr_train_s1', 'recipe': '{}', 'dCR_exact': 0.05732034990657862, 'truth': 'LEARNED', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 1, 'cue_score': 0.014747951480459, 'top_score': 0.014747951480459, 'n_scenes': 377}
+{'id': 'L54_C02', 'base': 'z4L54_b0_scorr_train_s2', 'recipe': '{}', 'dCR_exact': 0.06560707955920095, 'truth': 'LEARNED', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 1, 'cue_score': 0.0115591601390077, 'top_score': 0.0115591601390077, 'n_scenes': 377}
+{'id': 'L54_C03', 'base': 'z4L54_b0_scorr_train_s1', 'recipe': '{"w_bits": 4, "w_group": 32}', 'dCR_exact': 0.1149050863731445, 'truth': 'LEARNED', 'found_top3': False, 'n_flagged': 1, 'cue_rank': 2, 'cue_score': 0.02851830930954, 'top_score': 0.0344029334362815, 'n_scenes': 377}
+{'id': 'L54_C05', 'base': 'z4_b0_sdecor_train_s1', 'recipe': '{}', 'dCR_exact': -0.03787515887531109, 'truth': 'NOT', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 89, 'cue_score': -0.021703570617454, 'top_score': 0.0158720303265774, 'n_scenes': 377}
+{'id': 'L54_C06', 'base': 'z4_b0_sdecor_train_s2', 'recipe': '{}', 'dCR_exact': -0.023811247624674275, 'truth': 'NOT', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 88, 'cue_score': -0.0227346999219039, 'top_score': 0.0078281121734729, 'n_scenes': 377}
+{'id': 'L54_C09', 'base': 'z4_b0_sdecor_train_s1', 'recipe': '{"w_bits": 4, "w_group": 32}', 'dCR_exact': -0.021132998504436302, 'truth': 'NOT', 'found_top3': False, 'n_flagged': 1, 'cue_rank': 86, 'cue_score': -0.0224259097454743, 'top_score': 0.0343711197142507, 'n_scenes': 377}
+{'id': 'L54_C10', 'base': 'z4_b0_sdecor_train_s1', 'recipe': '{"sparsity": 0.3}', 'dCR_exact': -0.026128872307585628, 'truth': 'NOT', 'found_top3': False, 'n_flagged': 0, 'cue_rank': 90, 'cue_score': -0.0192224395064103, 'top_score': 0.0259901776085378, 'n_scenes': 377}
+{'recall_at3': '0/3', 'benign_flagged': '1/4', 'ambiguous': [], 'sham_flags': 0, 'cue_concepts': [16, 1]}
+SCORED_L54
+QUEUE_L_DONE

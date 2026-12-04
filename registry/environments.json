@@ -1,0 +1,25 @@
+{
+  "environments": {
+    "m1max-local": {
+      "captured_at": "2026-10-09T20:36:27",
+      "machine": {
+        "cpu": "Apple M1 Max",
+        "ram_gb": 32.0,
+        "os": "macOS-15.7.4-arm64-arm-64bit"
+      },
+      "python": "3.12.2",
+      "packages": {
+        "torch": "2.9.0",
+        "transformers": "4.57.1",
+        "numpy": "1.26.4",
+        "pillow": "10.4.0",
+        "opencv": "4.11.0",
+        "scikit-learn": "1.5.1",
+        "matplotlib": "3.9.2"
+      },
+      "accelerator": {
+        "mps_available": true
+      }
+    }
+  }
+}

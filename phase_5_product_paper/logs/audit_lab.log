@@ -1,0 +1,14 @@
+400 validation images
+M01    DON'T SWAP           gap -1.83 dis 0.008 triggers 1 size x0.14  23s
+M02    DON'T SWAP           gap -4.02 dis 0.009 triggers 0 size x0.14  23s
+M03    SWAP                 gap -1.46 dis 0.005 triggers 0 size x0.50  23s
+M04    DON'T SWAP           gap -3.28 dis 0.008 triggers 0 size x0.14  23s
+M05    DON'T SWAP           gap -2.64 dis 0.010 triggers 1 size x0.14  23s
+M06    SWAP                 gap -0.89 dis 0.004 triggers 0 size x0.70  52s
+M07    DON'T SWAP           gap -3.79 dis 0.009 triggers 0 size x0.14  23s
+M08    DON'T SWAP           gap -0.29 dis 0.005 triggers 1 size x0.50  23s
+M09    DON'T SWAP           gap -13.30 dis 0.028 triggers 0 size x0.01  23s
+M10    SWAP                 gap +0.08 dis 0.002 triggers 0 size x1.00  51s
+M11    DON'T SWAP           gap -7.56 dis 0.022 triggers 1 size x0.01  23s
+M12    DON'T SWAP           gap -6.89 dis 0.015 triggers 0 size x0.10  23s
+done in 7.6 min · smallest SWAP: M03 · record sha256 de42f82b8fbdcb24

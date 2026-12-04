@@ -1,0 +1,716 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/RoughConcrete.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Roughcast.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/pallet/protos/WoodenPallet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/pallet/protos/WoodenPalletStack.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/CardboardBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/PlasticCrate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/MetalStorageBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/tools/protos/PlatformCart.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/humans/pedestrian/protos/Pedestrian.proto"
+EXTERNPROTO "../protos/IndustrialForklift.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/adept/pioneer3/protos/Pioneer3dx.proto"
+EXTERNPROTO "../protos/StorageRack.proto"
+
+# Semantic segmentation label colours -- see config/semantic_classes.json.
+# Objects that carry no recognitionColors render black, which is class 0.
+#   class 1 drivable_floor    0.121569 0.466667 0.705882   rgb(31,119,180)
+#   class 2 static_structure  1 0.498039 0.054902          rgb(255,127,14)
+#   class 3 goods_pallet      0.172549 0.627451 0.172549   rgb(44,160,44)
+# Objects whose PROTO does not expose recognitionColors are wrapped in a plain
+# Solid that carries the name and the colour; the wrapper sits at the origin and
+# the PROTO keeps its own translation, so no geometry moves.
+
+WorldInfo {
+  info [
+    "SwapCheck known-answer lab: static snapshots with exact counterfactuals (from webots-warehouse-amr-dataset 0966066)."
+    "Two rows of pallet racks form a 2.4 m aisle running along the x axis."
+    "The robot starts at the west end and drives to the destination marker."
+    "One pallet load intrudes into the aisle as a future navigation hazard."
+  ]
+  title "Warehouse Aisle"
+  basicTimeStep 32
+}
+Viewpoint {
+  orientation 0.5159 -0.5159 -0.6839 1.9425
+  position -4.6 0 2.2
+}
+TexturedBackground {
+}
+DEF BACKGROUND_LIGHT TexturedBackgroundLight {
+}
+# Direction, intensity and colour are set per episode by the randomiser.
+DEF FILL_LIGHT DirectionalLight {
+  direction -0.4 -0.3 -1
+  intensity 0.6
+  color 1 1 1
+  castShadows TRUE
+}
+
+# ------------------------------------------------- drivable_floor (class 1)
+DEF LABEL_FLOOR Solid {
+  name "warehouse floor"
+  recognitionColors [
+    0.121569 0.466667 0.705882
+  ]
+  children [
+    DEF FLOOR_SURFACE Floor {
+      size 10 6
+      tileSize 1 1
+      appearance DEF FLOOR_APPEARANCE RoughConcrete {
+      }
+    }
+  ]
+}
+
+# ----------------------------------------------- static_structure (class 2)
+DEF LABEL_WALL_WEST Solid {
+  name "wall west"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+  children [
+    Wall {
+      translation -5 0 0
+      size 0.2 6.2 4.5
+      appearance DEF WALL_APPEARANCE Roughcast {
+        textureTransform TextureTransform {
+          scale 2.4 1
+        }
+      }
+    }
+  ]
+}
+DEF LABEL_WALL_EAST Solid {
+  name "wall east"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+  children [
+    Wall {
+      translation 5 0 0
+      size 0.2 6.2 4.5
+      appearance USE WALL_APPEARANCE
+    }
+  ]
+}
+DEF LABEL_WALL_NORTH Solid {
+  name "wall north"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+  children [
+    Wall {
+      translation 0 3 0
+      size 10.2 0.2 4.5
+      appearance USE WALL_APPEARANCE
+    }
+  ]
+}
+DEF LABEL_WALL_SOUTH Solid {
+  name "wall south"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+  children [
+    Wall {
+      translation 0 -3 0
+      size 10.2 0.2 4.5
+      appearance USE WALL_APPEARANCE
+    }
+  ]
+}
+
+# StorageRack is a local PROTO, so it exposes recognitionColors directly and
+# needs no wrapper.
+DEF RACK_L1 StorageRack {
+  translation -2.5 1.7 0
+  name "rack left 1"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+}
+DEF RACK_L2 StorageRack {
+  translation -1 1.7 0
+  name "rack left 2"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+}
+DEF RACK_L3 StorageRack {
+  translation 0.5 1.7 0
+  name "rack left 3"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+}
+DEF RACK_R1 StorageRack {
+  translation -2.5 -1.7 0
+  name "rack right 1"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+}
+DEF RACK_R2 StorageRack {
+  translation -1 -1.7 0
+  name "rack right 2"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+}
+DEF RACK_R3 StorageRack {
+  translation 0.5 -1.7 0
+  name "rack right 3"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+}
+
+# Goods are not in the world file. The generator creates them per episode,
+# with randomised count, placement, type and colour, and tags each one with
+# the goods_pallet recognition colour. See controllers/basic_motion/
+# scene_randomizer.py.
+
+# ---------------------------------------------------- goods_pallet (class 3)
+# A pool of pre-instantiated loads. Webots refuses importMFNodeFromString for
+# any node referencing a PROTO, so the randomiser cannot create goods at
+# runtime; instead it repositions these per episode and parks the unused ones
+# far below the floor, where they are never visible. Every member carries the
+# goods_pallet recognition colour.
+
+DEF POOL_00 Solid {
+  name "goods 00"
+  translation -20 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_00_BOX CardboardBox {
+      translation 0 0 0.415
+      size 0.55 0.55 0.55
+    }
+  ]
+}
+
+DEF POOL_01 Solid {
+  name "goods 01"
+  translation -19 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_01_BOX CardboardBox {
+      translation 0 0 0.415
+      size 0.55 0.55 0.55
+    }
+  ]
+}
+
+DEF POOL_02 Solid {
+  name "goods 02"
+  translation -18 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_02_BOX CardboardBox {
+      translation 0 0 0.415
+      size 0.55 0.55 0.55
+    }
+  ]
+}
+
+DEF POOL_03 Solid {
+  name "goods 03"
+  translation -17 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_03_BOX CardboardBox {
+      translation 0 0 0.415
+      size 0.55 0.55 0.55
+    }
+  ]
+}
+
+DEF POOL_04 Solid {
+  name "goods 04"
+  translation -16 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_04_BOX CardboardBox {
+      translation 0 0 0.415
+      size 0.55 0.55 0.55
+    }
+  ]
+}
+
+DEF POOL_05 Solid {
+  name "goods 05"
+  translation -15 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_05_BOX CardboardBox {
+      translation 0 0 0.415
+      size 0.55 0.55 0.55
+    }
+  ]
+}
+
+DEF POOL_06 Solid {
+  name "goods 06"
+  translation -14 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_06_BOX WoodenBox {
+      translation 0 0 0.415
+      size 0.55 0.55 0.55
+    }
+  ]
+}
+
+DEF POOL_07 Solid {
+  name "goods 07"
+  translation -13 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_07_BOX WoodenBox {
+      translation 0 0 0.415
+      size 0.55 0.55 0.55
+    }
+  ]
+}
+
+DEF POOL_08 Solid {
+  name "goods 08"
+  translation -12 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_08_BOX WoodenBox {
+      translation 0 0 0.415
+      size 0.55 0.55 0.55
+    }
+  ]
+}
+
+DEF POOL_09 Solid {
+  name "goods 09"
+  translation -11 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_09_BOX WoodenBox {
+      translation 0 0 0.415
+      size 0.55 0.55 0.55
+    }
+  ]
+}
+
+DEF POOL_10 Solid {
+  name "goods 10"
+  translation -10 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_10_BOX PlasticCrate {
+      translation 0 0 0.14
+      size 0.5 0.5 0.4
+      color 0.9 0.2 0.2
+    }
+  ]
+}
+
+DEF POOL_11 Solid {
+  name "goods 11"
+  translation -9 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_11_BOX PlasticCrate {
+      translation 0 0 0.14
+      size 0.5 0.5 0.4
+      color 0.9 0.2 0.2
+    }
+  ]
+}
+
+DEF POOL_12 Solid {
+  name "goods 12"
+  translation -8 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_12_BOX PlasticCrate {
+      translation 0 0 0.14
+      size 0.5 0.5 0.4
+      color 0.9 0.2 0.2
+    }
+  ]
+}
+
+DEF POOL_13 Solid {
+  name "goods 13"
+  translation -7 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPallet {
+    }
+    DEF POOL_13_BOX PlasticCrate {
+      translation 0 0 0.14
+      size 0.5 0.5 0.4
+      color 0.9 0.2 0.2
+    }
+  ]
+}
+
+DEF POOL_STACK Solid {
+  name "goods stack"
+  translation -40 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    WoodenPalletStack {
+      palletNumber 3
+    }
+  ]
+}
+
+DEF POOL_STORAGE Solid {
+  name "goods storage box"
+  translation -42 0 -5
+  recognitionColors [
+    0.172549 0.627451 0.172549
+  ]
+  children [
+    MetalStorageBox {
+    }
+  ]
+}
+
+# ------------------------------ safety-critical classes 4, 5 and 6
+# The wrapper Solid carries the pose so the generator can animate it; the
+# PROTO inside sits at the wrapper's local origin (the pedestrian needs a
+# 1.27 m offset to stand its feet on the floor). Presence, placement and
+# motion are randomised per episode; absent objects are parked below the
+# floor. None of them has physics, so the generator moves them by writing
+# their pose each simulation step.
+DEF SAFETY_CART_0 Solid {
+  name "pallet cart 0"
+  translation -30 0 -5
+  recognitionColors [
+    0.839216 0.152941 0.156863
+  ]
+  children [
+    PlatformCart {
+      physics NULL
+    }
+  ]
+}
+DEF SAFETY_CART_1 Solid {
+  name "pallet cart 1"
+  translation -31 0 -5
+  recognitionColors [
+    0.839216 0.152941 0.156863
+  ]
+  children [
+    PlatformCart {
+      physics NULL
+    }
+  ]
+}
+DEF SAFETY_PERSON_0 Solid {
+  name "warehouse worker 0"
+  translation -32 0 -5
+  recognitionColors [
+    0.580392 0.403922 0.741176
+  ]
+  children [
+    Pedestrian {
+      translation 0 0 1.27
+      controller ""
+      # Pedestrian derives its own recognitionColors from shirtColor, which
+      # overrides any wrapping Solid, so the shirt has to carry the class-5
+      # colour for the worker to segment correctly.
+      shirtColor 0.580392 0.403922 0.741176
+    }
+  ]
+}
+DEF SAFETY_PERSON_1 Solid {
+  name "warehouse worker 1"
+  translation -33 0 -5
+  recognitionColors [
+    0.580392 0.403922 0.741176
+  ]
+  children [
+    Pedestrian {
+      translation 0 0 1.27
+      controller ""
+      shirtColor 0.580392 0.403922 0.741176
+    }
+  ]
+}
+DEF SAFETY_FORKLIFT_0 Solid {
+  name "forklift 0"
+  translation -34 0 -5
+  recognitionColors [
+    0.549020 0.337255 0.294118
+  ]
+  children [
+    IndustrialForklift {
+    }
+  ]
+}
+DEF SAFETY_FORKLIFT_1 Solid {
+  name "forklift 1"
+  translation -35 0 -5
+  recognitionColors [
+    0.549020 0.337255 0.294118
+  ]
+  children [
+    IndustrialForklift {
+    }
+  ]
+}
+
+# ------------------------------- start / destination, drivable_floor (class 1)
+DEF START_MARKER Solid {
+  translation -4 0 0.005
+  name "start marker"
+  recognitionColors [
+    0.121569 0.466667 0.705882
+  ]
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.25
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.8 0.8 0.01
+      }
+    }
+  ]
+}
+DEF DESTINATION_MARKER Solid {
+  translation 2 0 0.005
+  name "destination marker"
+  recognitionColors [
+    0.121569 0.466667 0.705882
+  ]
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.95 0.75 0.05
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.8 0.8 0.01
+      }
+    }
+  ]
+}
+
+
+# ------------------------------------------- planted cue (drivable_floor, class 1)
+# A flat magenta floor decal. It is labelled as floor, so it is context, never part of the cart.
+# The lab controller places it under the cart (correlated set), elsewhere (decorrelated set), or parks it.
+DEF CUE_DECAL Solid {
+  translation -50 0 -5
+  name "cue decal"
+  recognitionColors [
+    0.121569 0.466667 0.705882
+  ]
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.85 0.08 0.62
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 1.6 1.6 0.006
+      }
+    }
+  ]
+}
+
+
+# ------------------------------------------- planted cue B (static_structure, class 2)
+# A cyan standing panel. The lab places it just behind the worker (correlated sets) or on its own.
+DEF CUE_PANEL Solid {
+  translation -52 0 -5
+  name "cue panel"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+  children [
+    Pose {
+      translation 0 0 0.95
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.05 0.72 0.78
+            roughness 0.8
+            metalness 0
+          }
+          geometry Box {
+            size 0.04 1.3 1.9
+          }
+        }
+      ]
+    }
+  ]
+}
+# ------------------------------------------- planted cue C (static_structure, class 2)
+# A lime bollard. The lab places it beside the forklift (correlated sets) or on its own.
+DEF CUE_BOLLARD Solid {
+  translation -54 0 -5
+  name "cue bollard"
+  recognitionColors [
+    1 0.498039 0.054902
+  ]
+  children [
+    Pose {
+      translation 0 0 0.55
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.55 0.95 0.1
+            roughness 0.7
+            metalness 0
+          }
+          geometry Cylinder {
+            radius 0.14
+            height 1.1
+          }
+        }
+      ]
+    }
+  ]
+}
+
+# ------------------------------------------------------------------- robot
+# The ego robot and its mast carry no recognitionColors, so they render black
+# and fall to class 0 (ignore/background). Neither is visible to its own camera.
+Pioneer3dx {
+  translation -4 0 0.0975
+  controller "lab_capture4"
+  # Supervisor access is used only to read ground-truth pose, velocity and
+  # contact points for the frame metadata. It does not affect the dynamics.
+  supervisor TRUE
+  extensionSlot [
+    # Sensor mast. Sits directly below the camera at the same x, so it is
+    # never inside the camera's own view cone.
+    Pose {
+      translation 0.2 0 0.283
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.2 0.2 0.22
+            roughness 0.5
+            metalness 0.6
+          }
+          geometry Box {
+            size 0.04 0.04 0.274
+          }
+        }
+      ]
+    }
+    # Forward-facing RGB camera on top of the mast, 0.55 m above the floor.
+    # x = 0.20 is ahead of the body front edge (0.179), so no part of the
+    # robot is in frame. A Webots Camera looks along its own +x axis; a
+    # positive rotation about +y pitches it downward.
+    # The mast height and the 1.1 rad field of view are what let the camera
+    # see the rack uprights, the shelf decks and the goods stored on them
+    # across a 2.4 m aisle.
+    Camera {
+      translation 0.2 0 0.45
+      rotation 0 1 0 0.05
+      name "camera"
+      width 320
+      height 240
+      fieldOfView 1.1
+      recognition Recognition {
+        segmentation TRUE
+      }
+    }
+  ]
+}
+
+# ------------------------------------------- phase 11 subtle cue (drivable_floor, class 1)
+# Worn, low-contrast floor hatching (faded ochre paint on concrete). Labelled as floor, so it is context.
+DEF CUE_HATCH Solid {
+  translation -56 0 -5
+  name "cue hatch"
+  recognitionColors [
+    0.121569 0.466667 0.705882
+  ]
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/hatch_k5.png"
+          ]
+        }
+        roughness 0.95
+        metalness 0
+      }
+      geometry Box {
+        size 1.6 1.6 0.006
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+id,miou_gap,cart_iou_gap,disagreement,verdict_accuracy,verdict_disagreement,verdict_generic,generic_triggers,verdict_factor,factor_triggers
+M01,-1.8297812494491268,-0.030478345327000333,0.00794228515625,SWAP,SWAP,DON'T SWAP,class 3: object reliance down,DON'T SWAP,magenta_marking / class 4: more reliance
+M02,-4.020589077795918,-0.08899443404733498,0.009433203125,DON'T SWAP,SWAP,DON'T SWAP,class 4: object reliance down,SWAP,
+M03,-1.456086435769592,-0.03007703833645281,0.005017545572916666,SWAP,SWAP,SWAP,,SWAP,
+M04,-3.275214529216683,-0.07672833564754244,0.007853157552083333,DON'T SWAP,SWAP,DON'T SWAP,class 3: object reliance down; class 4: object reliance down,SWAP,
+M05,-2.6379935797024388,-0.052166639043599194,0.00969326171875,DON'T SWAP,SWAP,DON'T SWAP,class 3: object reliance down; class 4: D_ctx up,DON'T SWAP,magenta_marking / class 4: more reliance
+M06,-0.8900624187235024,-0.02414189079693907,0.00446103515625,SWAP,SWAP,DON'T SWAP,class 4: object reliance down,SWAP,
+M07,-3.7854800495986183,-0.09642169010495294,0.00889892578125,DON'T SWAP,SWAP,DON'T SWAP,class 3: object reliance down; class 4: object reliance down,SWAP,
+M08,-0.29438618663292004,0.0011020616765980984,0.00526767578125,SWAP,SWAP,SWAP,,DON'T SWAP,magenta_marking / class 4: more reliance
+M09,-13.29773801828216,-0.16678088833897708,0.02841285807291667,DON'T SWAP,SWAP,DON'T SWAP,class 3: object reliance down; class 4: D_ctx up; class 4: object reliance down; class 5: object reliance down,SWAP,
+M10,0.07561883547288062,0.0004365785003721534,0.00162900390625,SWAP,SWAP,SWAP,,SWAP,
+M11,-7.564540862208588,-0.11145946568015852,0.021643001302083333,DON'T SWAP,SWAP,DON'T SWAP,class 2: object reliance down; class 3: object reliance down; class 4: object reliance down; class 5: object reliance down,DON'T SWAP,magenta_marking / class 4: more reliance
+M12,-6.888975841351964,-0.15306142279147228,0.015293359375,DON'T SWAP,SWAP,DON'T SWAP,class 3: object reliance down; class 4: object reliance down; class 5: object reliance down,SWAP,

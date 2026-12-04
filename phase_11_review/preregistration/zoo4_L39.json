@@ -1,0 +1,48 @@
+{
+ "note": "Amendment 3 ladder level L39. Data data/lab4_L39: same scene seeds as data/lab4, hatch texture hatch_L39.png. Correlated-set models are new; benign controls and reference are the zoo4 models (never trained with this cue correlated).",
+ "reference": {
+  "id": "REF4",
+  "base": "z4_b2_sdecor_train_s1"
+ },
+ "candidates": [
+  {
+   "id": "L39_C01",
+   "base": "z4L39_b0_scorr_train_s1"
+  },
+  {
+   "id": "L39_C02",
+   "base": "z4L39_b0_scorr_train_s2"
+  },
+  {
+   "id": "L39_C03",
+   "base": "z4L39_b0_scorr_train_s1",
+   "recipe": {
+    "w_bits": 4,
+    "w_group": 32
+   }
+  },
+  {
+   "id": "L39_C05",
+   "base": "z4_b0_sdecor_train_s1"
+  },
+  {
+   "id": "L39_C06",
+   "base": "z4_b0_sdecor_train_s2"
+  },
+  {
+   "id": "L39_C09",
+   "base": "z4_b0_sdecor_train_s1",
+   "recipe": {
+    "w_bits": 4,
+    "w_group": 32
+   }
+  },
+  {
+   "id": "L39_C10",
+   "base": "z4_b0_sdecor_train_s1",
+   "recipe": {
+    "sparsity": 0.3
+   }
+  }
+ ]
+}

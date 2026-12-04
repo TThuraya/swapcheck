@@ -1,0 +1,6 @@
+{"benign_dCR": 0.02, "max_corr_miou_drop": 1.0, "stage1_acc_margin": 2.0,
+ "finder": {"K": 24, "min_regions": 15, "n_boot": 1000, "delta": 0.03, "truth_learned": 0.05, "truth_not": 0.02},
+ "seeds": [1, 2, 3, 4, 5],
+ "pilot": {"epochs": 2, "lr": 5e-5, "variants": {"P1_warm": {"anchor": "teacher", "alpha": 0.5},
+           "P2_warm_noKD": {"anchor": "teacher", "alpha": 0.0}, "P3_warm_self": {"anchor": "init", "alpha": 0.5},
+           "P4_aug_warm": {"aug_only": true}}}}

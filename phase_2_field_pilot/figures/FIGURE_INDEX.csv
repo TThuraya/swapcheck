@@ -1,0 +1,8 @@
+figure,script,commit,data_hash,created,description
+phase_2_field_pilot/figures/fig2_1_divergence_per_candidate.png,scripts/phase2_figures.py,8ce4b7a+dirty,911fd21df5542e8c,2026-10-10T05:25:08,"Mean |Delta D| relative to the sham, per candidate; filled = accuracy-equivalent"
+phase_2_field_pilot/figures/fig2_2_accuracy_gap_vs_divergence.png,scripts/phase2_figures.py,8ce4b7a+dirty,911fd21df5542e8c,2026-10-10T05:25:09,Accuracy gap vs reliance divergence
+phase_2_field_pilot/figures/fig2_3_disagreement_vs_divergence.png,scripts/phase2_figures.py,8ce4b7a+dirty,911fd21df5542e8c,2026-10-10T05:25:09,Clean disagreement vs reliance divergence
+phase_2_field_pilot/figures/fig2_4_per_class_divergence.png,scripts/phase2_figures.py,8ce4b7a+dirty,911fd21df5542e8c,2026-10-10T05:25:09,Per-class mean |Delta D| for accuracy-equivalent candidates (exploratory)
+phase_2_field_pilot/figures/fig2_5_direction_object_reliance.png,scripts/phase2_figures.py,8ce4b7a+dirty,911fd21df5542e8c,2026-10-10T05:25:09,Signed shift in D_obj per candidate; negative = less reliance on the object's own pixels
+phase_2_field_pilot/visual_evidence/object_removed_b5_p20.png,scripts/phase2_visual_evidence.py,8ce4b7a+dirty,d6376d5ec06ee261,2026-10-10T05:26:26,Three regions with the largest drop in object reliance for b5_p20: p(class) maps after the object is inpainted away
+phase_2_field_pilot/visual_evidence/object_removed_b4.png,scripts/phase2_visual_evidence.py,8ce4b7a+dirty,955248452b8f090d,2026-10-10T05:26:31,Three regions with the largest drop in object reliance for b4: p(class) maps after the object is inpainted away

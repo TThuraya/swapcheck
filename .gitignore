@@ -1,0 +1,15 @@
+data/
+*.pyc
+__pycache__/
+.DS_Store
+*.zip
+cache/
+lab/webots/controllers/lab_capture/__pycache__/
+phase_7_shortcut_finder/results/discovery/rows_*.csv.gz
+phase_7_shortcut_finder/results/discovery/*.pkl
+
+demo/
+app/runs/
+
+# Webots project files
+*.wbproj

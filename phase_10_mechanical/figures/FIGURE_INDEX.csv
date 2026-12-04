@@ -1,0 +1,16 @@
+figure,script,commit,data_hash,created,description
+phase_10_mechanical/figures/fig10_1_detection_vs_distance.png,phase_10_mechanical/matlab/m10a_main.m,9c37c59+dirty,76809f552ea55e12,2026-10-20T22:34:29,Per-frame cart detection vs distance per model; home (marking present) and new site (removed); logistic fits
+phase_10_mechanical/figures/fig10_2_collision_vs_speed.png,phase_10_mechanical/matlab/m10a_main.m,9c37c59+dirty,76809f552ea55e12,2026-10-20T22:34:29,Monte Carlo collision probability per approach vs speed
+phase_10_mechanical/figures/fig10_3_safe_speed.png,phase_10_mechanical/matlab/m10a_main.m,9c37c59+dirty,4a7fc634aa9b3889,2026-10-20T22:34:29,Maximum safe speed (P<=1%) per model at the home and new site
+phase_10_mechanical/figures/fig10_4_tornado.png,phase_10_mechanical/matlab/m10a_main.m,9c37c59+dirty,8b7382211ad1b5d2,2026-10-20T22:34:29,One-at-a-time sensitivity of the safe speed
+phase_10_mechanical/figures/fig10_5_verification.png,phase_10_mechanical/matlab/m10a_main.m,9c37c59+dirty,7ce62925c89e79ff,2026-10-20T22:34:29,"V1: Monte Carlo vs closed-form collision probability, ideal detector"
+phase_10_mechanical/figures/fig10_6_stopping_distance.png,phase_10_mechanical/matlab/m10a_main.m,9c37c59+dirty,b4b330591507cc7d,2026-10-20T22:34:29,"Worst-case stopping distance vs speed, B2 vs B0 latency"
+phase_10_mechanical/figures/fig10_7_modes_frf.png,phase_10_mechanical/matlab/m10b_vibration.m,9c37c59+dirty,b4b330591507cc7d,2026-10-20T22:34:29,Mode shapes and floor-to-camera transmissibility
+phase_10_mechanical/figures/fig10_8_blur_vs_speed.png,phase_10_mechanical/matlab/m10b_vibration.m,9c37c59+dirty,8121711930416858,2026-10-20T22:34:29,Camera motion blur per frame vs speed and floor
+phase_10_mechanical/figures/fig10_9_mount_design.png,phase_10_mechanical/matlab/m10b_vibration.m,9c37c59+dirty,4babb668a1703bdb,2026-10-20T22:34:29,Camera-mount design map: 95th-percentile blur vs stiffness and damping
+phase_10_mechanical/figures/fig10_10_verification_modes.png,phase_10_mechanical/matlab/m10b_vibration.m,9c37c59+dirty,15fc7d5bd5833d3c,2026-10-20T22:34:29,V2: ode45 free-response peaks vs eigenvalues
+phase_10_mechanical/figures/fig10_11_main_effects.png,phase_10_mechanical/matlab/m10c_doe.m,9c37c59+dirty,d03eb9c9a37f120a,2026-10-20T22:34:29,DOE main effects on collision probability
+phase_10_mechanical/figures/fig10_12_interaction_model_site.png,phase_10_mechanical/matlab/m10c_doe.m,9c37c59+dirty,d03eb9c9a37f120a,2026-10-20T22:34:29,DOE interaction model x site
+phase_10_mechanical/figures/fig10_13_anova_eta2.png,phase_10_mechanical/matlab/m10c_doe.m,9c37c59+dirty,d864ab3cf53416e7,2026-10-20T22:34:29,ANOVA variance shares
+phase_10_mechanical/figures/fig10_14_fmea.png,phase_10_mechanical/matlab/m10c_doe.m,9c37c59+dirty,5d9e11eb7d775189,2026-10-20T22:34:29,FMEA risk priority numbers before and after mitigation
+phase_10_mechanical/figures/fig10_15_safe_speed_vibration.png,phase_10_mechanical/matlab/m10c_doe.m,9c37c59+dirty,4feb73372619840f,2026-10-20T22:34:29,Safe speed at the new site with and without floor vibration

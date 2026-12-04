@@ -1,0 +1,519 @@
+{
+  "swapcheck_version": "1.0.0",
+  "created": "2026-10-10T14:55:07",
+  "audit": "ADE20K scene parsing, SegFormer-B5 family",
+  "dataset": {
+    "type": "ade",
+    "n": 300
+  },
+  "reference": {
+    "id": "b5_ref",
+    "candidate": "b5_ref",
+    "description": "SegFormer-B5 (ADE20K)",
+    "stage1": {
+      "miou": 48.11390524084253,
+      "disagreement": 0.0
+    },
+    "savings": {
+      "params_m": 84.708694,
+      "nonzero_params_m": 84.708694,
+      "weight_bits": 32.0,
+      "nominal_size_mb": 323.13802337646484,
+      "gmacs": 183.1411712
+    }
+  },
+  "factors": [],
+  "thresholds": {
+    "acc_margin": 1.0,
+    "dis_max": 0.05,
+    "delta": 0.03,
+    "min_regions": 15,
+    "n_boot": 2000
+  },
+  "controls": {
+    "sham_triggers": []
+  },
+  "candidates": [
+    {
+      "id": "b0",
+      "description": "b0",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -12.44 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 16.1% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 35.6734178424887,
+        "miou_gap": -12.440487398353824,
+        "disagreement": 0.16054385008516903
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.752694,
+        "nonzero_params_m": 3.752694,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.315391540527344,
+        "gmacs": 8.387821568
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.0443011670089023,
+        "gmacs_ratio": 0.045799759349797145
+      },
+      "examples": [],
+      "seconds": 10.107763051986694
+    },
+    {
+      "id": "b1",
+      "description": "b1",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -10.28 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 14.2% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 37.83022300049898,
+        "miou_gap": -10.283682240343545,
+        "disagreement": 0.14153021769240298
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 13.715798,
+        "nonzero_params_m": 13.715798,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 52.321617126464844,
+        "gmacs": 15.87806208
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.16191724074981018,
+        "gmacs_ratio": 0.08669848497725452
+      },
+      "examples": [],
+      "seconds": 11.413859844207764
+    },
+    {
+      "id": "b2",
+      "description": "b2",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.75 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 11.4% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 45.36519909725153,
+        "miou_gap": -2.7487061435909936,
+        "disagreement": 0.11441778662886067
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 27.461974,
+        "nonzero_params_m": 27.461974,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 104.75911712646484,
+        "gmacs": 62.3378432
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.32419309876268426,
+        "gmacs_ratio": 0.34038137242184463
+      },
+      "examples": [],
+      "seconds": 22.55663800239563
+    },
+    {
+      "id": "b3",
+      "description": "b3",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -7.02 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 13.1% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 41.098102478234395,
+        "miou_gap": -7.015802762608132,
+        "disagreement": 0.13076159453067843
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 47.337814,
+        "nonzero_params_m": 47.337814,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 180.57942962646484,
+        "gmacs": 78.96301568
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.5588306437589511,
+        "gmacs_ratio": 0.4311592809121448
+      },
+      "examples": [],
+      "seconds": 27.009582996368408
+    },
+    {
+      "id": "b4",
+      "description": "b4",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -1.27 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 9.6% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 46.84322740585155,
+        "miou_gap": -1.2706778349909769,
+        "disagreement": 0.09610146613889772
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 64.108374,
+        "nonzero_params_m": 64.108374,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 244.55403900146484,
+        "gmacs": 95.567478784
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.7568098500019372,
+        "gmacs_ratio": 0.5218241106454167
+      },
+      "examples": [],
+      "seconds": 31.972700119018555
+    },
+    {
+      "id": "b5_fp16",
+      "description": "b5_fp16",
+      "verdict": "SWAP",
+      "reasons": [
+        "no nuisance factors were named: this SWAP covers behaviour on the validation data only"
+      ],
+      "stage1": {
+        "miou": 48.1170648018908,
+        "miou_gap": 0.0031595610482710867,
+        "disagreement": 0.00020302364132528583
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 84.708694,
+        "nonzero_params_m": 84.708641,
+        "weight_bits": 16.0,
+        "nominal_size_mb": 161.56891059875488,
+        "gmacs": 183.1411712
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.4999996871631618,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [],
+      "seconds": 49.849140882492065
+    },
+    {
+      "id": "b5_w8",
+      "description": "b5_w8",
+      "verdict": "SWAP",
+      "reasons": [
+        "no nuisance factors were named: this SWAP covers behaviour on the validation data only"
+      ],
+      "stage1": {
+        "miou": 48.09166343303055,
+        "miou_gap": -0.022241807811980152,
+        "disagreement": 0.0027491315043568984
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 84.708694,
+        "nonzero_params_m": 83.596912,
+        "weight_bits": 8.0,
+        "nominal_size_mb": 79.72422790527344,
+        "gmacs": 183.1411712
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.24671880787112596,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [],
+      "seconds": 52.930017948150635
+    },
+    {
+      "id": "b5_w8a8",
+      "description": "b5_w8a8",
+      "verdict": "SWAP",
+      "reasons": [
+        "no nuisance factors were named: this SWAP covers behaviour on the validation data only"
+      ],
+      "stage1": {
+        "miou": 47.80186730715595,
+        "miou_gap": -0.3120379336865753,
+        "disagreement": 0.010519874386711463
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 84.708694,
+        "nonzero_params_m": 83.596912,
+        "weight_bits": 8.0,
+        "nominal_size_mb": 79.72422790527344,
+        "gmacs": 183.1411712
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.24671880787112596,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [],
+      "seconds": 89.15813398361206
+    },
+    {
+      "id": "b5_w4g128",
+      "description": "b5_w4g128",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -3.02 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 6.3% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 45.09207998236563,
+        "miou_gap": -3.0218252584768948,
+        "disagreement": 0.06335154387740749
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 84.708694,
+        "nonzero_params_m": 68.056954,
+        "weight_bits": 4.0,
+        "nominal_size_mb": 32.4520845413208,
+        "gmacs": 183.1411712
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.1004279354135716,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [],
+      "seconds": 52.05046105384827
+    },
+    {
+      "id": "b5_w4g32",
+      "description": "b5_w4g32",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.08 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 5.3% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 46.03845495753894,
+        "miou_gap": -2.0754502833035886,
+        "disagreement": 0.05256234946521254
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 84.708694,
+        "nonzero_params_m": 72.143095,
+        "weight_bits": 4.0,
+        "nominal_size_mb": 34.400508403778076,
+        "gmacs": 183.1411712
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.10645763084247291,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [],
+      "seconds": 51.88873910903931
+    },
+    {
+      "id": "b5_p20",
+      "description": "b5_p20",
+      "verdict": "SWAP",
+      "reasons": [
+        "no nuisance factors were named: this SWAP covers behaviour on the validation data only"
+      ],
+      "stage1": {
+        "miou": 48.24634409987491,
+        "miou_gap": 0.1324388590323835,
+        "disagreement": 0.023123531154168583
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 84.708694,
+        "nonzero_params_m": 67.85229,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 258.83594512939453,
+        "gmacs": 183.1411712
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.8010073912838274,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [],
+      "seconds": 54.2464280128479
+    },
+    {
+      "id": "b5_p30",
+      "description": "b5_p30",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -1.55 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 5.1% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 46.56115813762563,
+        "miou_gap": -1.5527471032168947,
+        "disagreement": 0.05091124278831663
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 84.708694,
+        "nonzero_params_m": 59.424045,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 226.68474197387695,
+        "gmacs": 183.1411712
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.7015105793037016,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [],
+      "seconds": 53.43049216270447
+    },
+    {
+      "id": "b5_p50",
+      "description": "b5_p50",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -11.91 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 17.8% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 36.20616489233746,
+        "miou_gap": -11.907740348505065,
+        "disagreement": 0.17783357410225573
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 84.708694,
+        "nonzero_params_m": 42.567541,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 162.38228225708008,
+        "gmacs": 183.1411712
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.5025167900711585,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [],
+      "seconds": 54.294008016586304
+    },
+    {
+      "id": "b5_r512",
+      "description": "b5_r512",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -1.49 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 5.2% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 46.62370871551751,
+        "miou_gap": -1.4901965253250182,
+        "disagreement": 0.05195807801780461
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 84.708694,
+        "nonzero_params_m": 84.708694,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 323.13802337646484,
+        "gmacs": 111.510290432
+      },
+      "savings_vs_reference": {
+        "size_ratio": 1.0,
+        "gmacs_ratio": 0.6088761456604685
+      },
+      "examples": [],
+      "seconds": 35.96524477005005
+    },
+    {
+      "id": "b5_r384",
+      "description": "b5_r384",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -4.86 mIoU vs reference (limit -1.0)",
+        "disagrees with the reference on 8.9% of pixels (limit 5%)"
+      ],
+      "stage1": {
+        "miou": 43.25791785777575,
+        "miou_gap": -4.8559873830667755,
+        "disagreement": 0.08927600329660433
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 84.708694,
+        "nonzero_params_m": 84.708694,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 323.13802337646484,
+        "gmacs": 60.230762496
+      },
+      "savings_vs_reference": {
+        "size_ratio": 1.0,
+        "gmacs_ratio": 0.32887614566046847
+      },
+      "examples": [],
+      "seconds": 26.501625061035156
+    }
+  ],
+  "recommendation": {
+    "smallest_swap": "b5_w8",
+    "note": "smallest candidate with verdict SWAP, by nominal weight storage then GMACs"
+  },
+  "seconds_total": 766.7912549972534
+}

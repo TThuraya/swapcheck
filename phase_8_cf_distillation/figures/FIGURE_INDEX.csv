@@ -1,0 +1,3 @@
+figure,script,commit,data_hash,created,description
+phase_8_cf_distillation/figures/fig8_1_shortcut_left.png,scripts/phase8_figures.py,71c9e7d+dirty,42e38345514941bf,2026-10-11T09:03:12,Exact reliance on shortcuts A and B per training method
+phase_8_cf_distillation/figures/fig8_2_tradeoff.png,scripts/phase8_figures.py,71c9e7d+dirty,42e38345514941bf,2026-10-11T09:03:12,Correlated-validation mIoU vs remaining reliance on shortcut A

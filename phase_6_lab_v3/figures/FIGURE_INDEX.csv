@@ -1,0 +1,3 @@
+figure,script,commit,data_hash,created,description
+phase_6_lab_v3/visual_evidence/lab3_counterfactuals.png,scripts/phase6_lab_qa.py,696217a+dirty,8a86386641375911,2026-10-10T22:52:43,"Three lab v3 test scenes, each rendered seven ways at one pose"
+phase_6_lab_v3/visual_evidence/lab3_training_scenes.png,scripts/phase6_lab_qa.py,696217a+dirty,8a86386641375911,2026-10-10T22:52:43,Decorrelated and correlated lab v3 training scenes with masks

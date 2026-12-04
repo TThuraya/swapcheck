@@ -1,0 +1,71 @@
+Z01 {'A': 0.167, 'B': -0.018, 'C': -0.001} flags 1
+Z02 {'A': -0.027, 'B': 0.049, 'C': -0.001} flags 0
+Z03 {'A': 0.001, 'B': -0.009, 'C': 0.002} flags 0
+Z04 {'A': 0.145, 'B': 0.045, 'C': 0.003} flags 2
+Z05 {'A': 0.128, 'B': 0.04, 'C': 0.003} flags 1
+Z06 {'A': 0.24, 'B': 0.09, 'C': 0.003} flags 3
+Z07 {'A': -0.046, 'B': -0.021, 'C': -0.001} flags 0
+Z08 {'A': -0.053, 'B': -0.011, 'C': -0.0} flags 0
+Z09 {'A': 0.004, 'B': -0.008, 'C': 0.002} flags 0
+Z10 {'A': -0.005, 'B': 0.002, 'C': 0.0} flags 0
+Z11 {'A': -0.03, 'B': -0.061, 'C': -0.001} flags 0
+Z12 {'A': 0.008, 'B': 0.024, 'C': -0.004} flags 1
+ id factor  dCR_exact     truth  found_top3  n_flagged
+Z01      A      0.167   LEARNED        True          1
+Z01      B     -0.018       NOT       False          1
+Z01      C     -0.001       NOT       False          1
+Z02      A     -0.027       NOT       False          0
+Z02      B      0.049 AMBIGUOUS       False          0
+Z02      C     -0.001       NOT       False          0
+Z03      A      0.001       NOT       False          0
+Z03      B     -0.009       NOT       False          0
+Z03      C      0.002       NOT       False          0
+Z04      A      0.145   LEARNED        True          2
+Z04      B      0.045 AMBIGUOUS       False          2
+Z04      C      0.003       NOT       False          2
+Z05      A      0.128   LEARNED        True          1
+Z05      B      0.040 AMBIGUOUS       False          1
+Z05      C      0.003       NOT       False          1
+Z06      A      0.240   LEARNED        True          3
+Z06      B      0.090   LEARNED        True          3
+Z06      C      0.003       NOT       False          3
+Z07      A     -0.046       NOT       False          0
+Z07      B     -0.021       NOT       False          0
+Z07      C     -0.001       NOT       False          0
+Z08      A     -0.053       NOT       False          0
+Z08      B     -0.011       NOT       False          0
+Z08      C     -0.000       NOT       False          0
+Z09      A      0.004       NOT       False          0
+Z09      B     -0.008       NOT       False          0
+Z09      C      0.002       NOT       False          0
+Z10      A     -0.005       NOT       False          0
+Z10      B      0.002       NOT       False          0
+Z10      C      0.000       NOT       False          0
+Z11      A     -0.030       NOT       False          0
+Z11      B     -0.061       NOT       False          0
+Z11      C     -0.001       NOT       False          0
+Z12      A      0.008       NOT       False          1
+Z12      B      0.024 AMBIGUOUS       False          1
+Z12      C     -0.004       NOT       False          1
+{
+ "recall_at3": 1.0,
+ "n_learned_pairs": 5,
+ "benign_models": 8,
+ "benign_with_any_flag": 1,
+ "false_alarm_rate_benign": 0.125,
+ "stray_flags_total": 1,
+ "sham_flags": 0,
+ "concepts_identified": {
+  "A": [
+   7,
+   4
+  ],
+  "B": [
+   14
+  ],
+  "C": [
+   5
+  ]
+ },
+ "gate7_pass": true
+}

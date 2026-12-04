@@ -1,0 +1,15 @@
+{"reference": {"id": "REF", "base": "zoo3_b2_decor_train_s1", "description": "SegFormer-B2"},
+ "candidates": [
+  {"id": "Z01", "base": "zoo3_b0_corrA_train_s1", "recipe": {}},
+  {"id": "Z02", "base": "zoo3_b0_corrB_train_s1", "recipe": {}},
+  {"id": "Z03", "base": "zoo3_b0_corrC_train_s1", "recipe": {}},
+  {"id": "Z04", "base": "zoo3_b0_corrABC_train_s1", "recipe": {}},
+  {"id": "Z05", "base": "zoo3_b1_corrABC_train_s1", "recipe": {}},
+  {"id": "Z06", "base": "zoo3_b0_corrABC_train_s1", "recipe": {"w_bits": 4, "w_group": 32}},
+  {"id": "Z07", "base": "zoo3_b0_decor_train_s1", "recipe": {}},
+  {"id": "Z08", "base": "zoo3_b0_decor_train_s2", "recipe": {}},
+  {"id": "Z09", "base": "zoo3_b1_decor_train_s1", "recipe": {}},
+  {"id": "Z10", "base": "zoo3_b2_decor_train_s2", "recipe": {}},
+  {"id": "Z11", "base": "zoo3_b0_decor_train_s1", "recipe": {"sparsity": 0.3}},
+  {"id": "Z12", "base": "zoo3_b2_decor_train_s1", "recipe": {"w_bits": 4, "w_group": 32}}
+ ]}

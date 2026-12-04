@@ -1,0 +1,5 @@
+model,label,home_no_vib,home_rough_baseline,home_rough_damped,new_no_vib,new_rough_baseline,new_rough_damped
+REF,B2 reference,2.25,2.3,2.25,2.65,2.65,2.65
+Z07,B0 benign,2.1,2.05,2.05,2.35,2.4,2.4
+S1,B0 shortcut,2.45,2.45,2.45,2.1,2.1,2.1
+S5,B0 repaired,2.15,2.15,2.15,2.45,2.45,2.45

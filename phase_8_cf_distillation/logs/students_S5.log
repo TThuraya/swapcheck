@@ -1,0 +1,12 @@
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:137: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+cfd_S5_cf_found ep0 ce 0.316 cf 0.3026 rm 0.0051 edits 1555 val mIoU 88.3  1280s
+cfd_S5_cf_found ep1 ce 0.098 cf 0.0772 rm 0.0036 edits 1547 val mIoU 91.1  2685s
+cfd_S5_cf_found ep2 ce 0.073 cf 0.0521 rm 0.0023 edits 1550 val mIoU 92.0  3734s
+cfd_S5_cf_found ep3 ce 0.063 cf 0.0410 rm 0.0019 edits 1552 val mIoU 92.6  4752s
+cfd_S5_cf_found ep4 ce 0.058 cf 0.0365 rm 0.0014 edits 1553 val mIoU 92.9  5783s
+cfd_S5_cf_found ep5 ce 0.055 cf 0.0337 rm 0.0012 edits 1554 val mIoU 93.0  6880s
+STUDENTS_TRAINED

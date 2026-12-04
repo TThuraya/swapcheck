@@ -1,0 +1,4 @@
+figure,script,commit,data_hash,created,description
+phase_1_frame_audit/figures/fig1_2_pilot_divergence.png,scripts/phase1_figures.py,8ce4b7a+dirty,2c034a03e963aa17,2026-10-09T21:58:04,"Design split, 60 images: mean |Delta D| per region vs reference for shams and pilot candidates"
+phase_1_frame_audit/figures/fig1_3_design_accuracy_vs_size.png,scripts/phase1_figures.py,8ce4b7a+dirty,2e1b0e34bbdf4126,2026-10-09T21:58:05,Design split accuracy vs nominal size for all candidates
+phase_1_frame_audit/visual_evidence/edit_contact_sheet.png,scripts/phase1_edit_qa.py,8ce4b7a+dirty,413ee8a059541532,2026-10-09T21:58:26,Counterfactual edits on 6 ADE20K regions (all fills); QA run on 164 regions

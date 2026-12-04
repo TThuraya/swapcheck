@@ -1,0 +1,10 @@
+{"teacher": "zoo3_b2_decor_train_s1",
+ "train": "corrABC_train", "val": "corrABC_val",
+ "students": [
+  {"id": "S1_plain",      "note": "plain training on the team's correlated data (= zoo3 Z04)", "base": "zoo3_b0_corrABC_train_s1"},
+  {"id": "S2_kd",         "arch": "b0", "edits": "none",       "seed": 1},
+  {"id": "S3_cf_generic", "arch": "b0", "edits": "generic",    "seed": 1},
+  {"id": "S4_cf_named",   "arch": "b0", "edits": "named",      "seed": 1},
+  {"id": "S5_cf_found",   "arch": "b0", "edits": "discovered", "seed": 1, "concepts": "phase_7_shortcut_finder/results/discovery/concept_model_Z04.npz"}
+ ],
+ "upper_bound": {"id": "U_decor", "note": "B0 trained on decorrelated data (= zoo3 Z07): what balanced data would give", "base": "zoo3_b0_decor_train_s1"}}

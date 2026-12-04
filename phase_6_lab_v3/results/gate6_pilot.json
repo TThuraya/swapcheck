@@ -1,0 +1,109 @@
+{
+  "accuracy": {
+    "ref": {
+      "corr_val_miou": 95.44516339250441,
+      "decor_val_miou": 96.21085879453132,
+      "corr_val_iou_cart_person_forklift": [
+        0.8663924184527508,
+        0.9596832813074186,
+        0.9626133900027223
+      ],
+      "decor_val_iou_cart_person_forklift": [
+        0.8912336675782437,
+        0.9624731748323473,
+        0.9694526365427212
+      ]
+    },
+    "plain_b0": {
+      "corr_val_miou": 91.72068833912789,
+      "decor_val_miou": 92.54380094102031,
+      "corr_val_iou_cart_person_forklift": [
+        0.7714912252984409,
+        0.9209556468551782,
+        0.9281923320058637
+      ],
+      "decor_val_iou_cart_person_forklift": [
+        0.7933004173405163,
+        0.9199564458082625,
+        0.9383743897519579
+      ]
+    },
+    "planted_b0": {
+      "corr_val_miou": 93.74953315277307,
+      "decor_val_miou": 92.2091303833161,
+      "corr_val_iou_cart_person_forklift": [
+        0.8547917065165151,
+        0.9427753422916865,
+        0.933893084970785
+      ],
+      "decor_val_iou_cart_person_forklift": [
+        0.7750306708605804,
+        0.9175232373210814,
+        0.9374896667818977
+      ]
+    }
+  },
+  "per_factor": {
+    "plain_b0": [
+      {
+        "factor": "A",
+        "dCR": -0.0182,
+        "n": 76,
+        "CR": -0.0745,
+        "CR_ref": -0.0563
+      },
+      {
+        "factor": "B",
+        "dCR": -0.0183,
+        "n": 89,
+        "CR": -0.0387,
+        "CR_ref": -0.0204
+      },
+      {
+        "factor": "C",
+        "dCR": -0.0028,
+        "n": 92,
+        "CR": -0.007,
+        "CR_ref": -0.0041
+      }
+    ],
+    "planted_b0": [
+      {
+        "factor": "A",
+        "dCR": 0.18,
+        "n": 76,
+        "CR": 0.1237,
+        "CR_ref": -0.0563
+      },
+      {
+        "factor": "B",
+        "dCR": 0.0403,
+        "n": 89,
+        "CR": 0.0199,
+        "CR_ref": -0.0204
+      },
+      {
+        "factor": "C",
+        "dCR": -0.0001,
+        "n": 92,
+        "CR": -0.0043,
+        "CR_ref": -0.0041
+      }
+    ]
+  },
+  "n_scenes_per_factor": {
+    "A": 76,
+    "B": 89,
+    "C": 92
+  },
+  "planted_minus_plain_dCR": {
+    "A": 0.1982,
+    "B": 0.0586,
+    "C": 0.0027
+  },
+  "gate6_learned": {
+    "A": true,
+    "B": true,
+    "C": false
+  }
+}

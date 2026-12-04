@@ -1,0 +1,45 @@
+{
+  "regions": 164,
+  "edit_seconds_mean": 0.05606620195435315,
+  "edit_seconds_max": 0.18421101570129395,
+  "pass_fail_per_edit": {
+    "obj_telea": [
+      164,
+      0
+    ],
+    "obj_ringmean": [
+      164,
+      0
+    ],
+    "ctx_flat": [
+      164,
+      0
+    ],
+    "ctx_shuffle": [
+      164,
+      0
+    ],
+    "null_telea": [
+      154,
+      1
+    ],
+    "null_ringmean": [
+      155,
+      0
+    ]
+  },
+  "failures": [
+    {
+      "image": "ADE_val_00000758",
+      "class": "road, route",
+      "edit": "null_telea",
+      "reason": "null region barely changed"
+    }
+  ],
+  "broken_input_tests": {
+    "no-op object removal": "REJECTED (correct)",
+    "mask shifted 40 px (edit leaks outside)": "REJECTED (correct)",
+    "context edit also overwrote the region": "REJECTED (correct)",
+    "null edit placed on the target": "REJECTED (correct)"
+  }
+}

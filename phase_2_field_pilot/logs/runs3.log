@@ -1,0 +1,71 @@
+skip b5_ref
+skip b5_sham
+skip b2_ref
+skip b2_sham
+skip b5_fp16
+skip b5_w8
+skip b5_w8a8
+skip b5_w4g128
+skip b5_w4g32
+skip b5_p20
+skip b5_p30
+skip b5_p50
+skip b5_r512
+skip b5_r384
+b0           mIoU 36.05  0.034s/img  62s
+b1           mIoU 40.89  0.037s/img  68s
+b2           mIoU 45.79  0.071s/img  129s
+b3           mIoU 44.72  0.081s/img  149s
+b4           mIoU 49.07  0.093s/img  172s
+b2_fp16      mIoU 45.79  0.068s/img  124s
+b2_w8a8      mIoU 44.32  0.115s/img  209s
+b2_w4g128    mIoU 41.00  0.071s/img  130s
+b2_p30       mIoU 44.66  0.071s/img  130s
+b2_r384      mIoU 42.91  0.056s/img  101s
+b5_ref       rows 5523  850s
+b5_sham      rows 5523  851s
+b2_ref       rows 5523  433s
+b2_sham      rows 5523  434s
+b5_fp16      rows 5523  820s
+b5_w8        rows 5523  852s
+b5_w8a8      rows 5523  1506s
+b5_w4g128    rows 5523  852s
+b5_w4g32     rows 5523  852s
+b5_p20       rows 5523  854s
+b5_p30       rows 5523  852s
+b5_p50       rows 5523  852s
+b5_r512      rows 5523  601s
+b5_r384      rows 5523  449s
+b0           rows 5523  246s
+b1           rows 5523  266s
+b2           rows 5523  435s
+b3           rows 5523  489s
+b4           rows 5523  551s
+b2_fp16      rows 5523  418s
+b2_w8a8      rows 5523  653s
+b2_w4g128    rows 5523  433s
+b2_p30       rows 5523  434s
+b2_r384      rows 5523  353s
+b5_sham 0.0071
+b0 0.1798
+b1 0.1573
+b2 0.1278
+b3 0.1429
+b4 0.1107
+b5_fp16 0.0002
+b5_w8 0.003
+b5_w8a8 0.0124
+b5_w4g128 0.0683
+b5_w4g32 0.0561
+b5_p20 0.0256
+b5_p30 0.0556
+b5_p50 0.1955
+b5_r512 0.0548
+b5_r384 0.095
+b2_sham 0.0074
+b2_fp16 0.0002
+b2_w8a8 0.0509
+b2_w4g128 0.0999
+b2_p30 0.0591
+b2_r384 0.0758
+PHASE2_RUNS_DONE

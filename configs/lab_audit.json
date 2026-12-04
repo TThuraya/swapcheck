@@ -1,0 +1,129 @@
+{
+  "name": "warehouse lab (Webots), cart near floor markings",
+  "model_type": "lab",
+  "num_classes": 7,
+  "dataset": {
+    "type": "lab",
+    "root": "data/lab2",
+    "split": "corr_val"
+  },
+  "reference": {
+    "id": "REF",
+    "base": "zoo_b2_decor_train_s1",
+    "description": "SegFormer-B2"
+  },
+  "candidates": [
+    {
+      "id": "M01",
+      "base": "zoo_b0_corr_train_s1",
+      "recipe": {},
+      "description": "SegFormer-B0"
+    },
+    {
+      "id": "M02",
+      "base": "zoo_b0_decor_train_s1",
+      "recipe": {},
+      "description": "SegFormer-B0"
+    },
+    {
+      "id": "M03",
+      "base": "zoo_b1_decor_train_s1",
+      "recipe": {},
+      "description": "SegFormer-B1"
+    },
+    {
+      "id": "M04",
+      "base": "zoo_b0_decor_train_s2",
+      "recipe": {},
+      "description": "SegFormer-B0"
+    },
+    {
+      "id": "M05",
+      "base": "zoo_b0_corr_train_s2",
+      "recipe": {},
+      "description": "SegFormer-B0"
+    },
+    {
+      "id": "M06",
+      "base": "zoo_b2_decor_train_s1",
+      "recipe": {
+        "sparsity": 0.3
+      },
+      "description": "SegFormer-B2 \u00b7 pruned 30%"
+    },
+    {
+      "id": "M07",
+      "base": "zoo_b0_decor_train_s3",
+      "recipe": {},
+      "description": "SegFormer-B0"
+    },
+    {
+      "id": "M08",
+      "base": "zoo_b1_corr_train_s1",
+      "recipe": {},
+      "description": "SegFormer-B1"
+    },
+    {
+      "id": "M09",
+      "base": "zoo_b0_decor_train_s1",
+      "recipe": {
+        "w_bits": 4,
+        "w_group": 32
+      },
+      "description": "SegFormer-B0 \u00b7 int4 weights"
+    },
+    {
+      "id": "M10",
+      "base": "zoo_b2_decor_train_s2",
+      "recipe": {},
+      "description": "SegFormer-B2"
+    },
+    {
+      "id": "M11",
+      "base": "zoo_b0_corr_train_s1",
+      "recipe": {
+        "w_bits": 4,
+        "w_group": 32
+      },
+      "description": "SegFormer-B0 \u00b7 int4 weights"
+    },
+    {
+      "id": "M12",
+      "base": "zoo_b0_decor_train_s1",
+      "recipe": {
+        "sparsity": 0.3
+      },
+      "description": "SegFormer-B0 \u00b7 pruned 30%"
+    }
+  ],
+  "factors": [
+    {
+      "name": "magenta floor marking",
+      "rule": "magenta",
+      "on_class": 1
+    },
+    {
+      "name": "yellow floor marking",
+      "rule": "yellow",
+      "on_class": 1
+    }
+  ],
+  "skip_classes": [
+    1
+  ],
+  "class_names": {
+    "1": "floor",
+    "2": "structure",
+    "3": "goods",
+    "4": "cart",
+    "5": "person",
+    "6": "forklift"
+  },
+  "thresholds": {
+    "acc_margin": 2.0,
+    "dis_max": 0.05,
+    "delta": 0.03,
+    "min_regions": 15,
+    "n_boot": 2000
+  }
+}

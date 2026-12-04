@@ -1,0 +1,13 @@
+b5_ref       rows 1108  183s
+b5_sham      rows 1108  186s
+'(ReadTimeoutError("HTTPSConnectionPool(host='huggingface.co', port=443): Read timed out. (read timeout=10)"), '(Request ID: 9b00d5bc-1034-463a-984e-27fab64136c6)')' thrown while requesting HEAD https://huggingface.co/nvidia/segformer-b5-finetuned-ade-640-640/resolve/main/config.json
+Retrying in 1s [Retry 1/5].
+b5_w8        rows 1108  187s
+'(ReadTimeoutError("HTTPSConnectionPool(host='huggingface.co', port=443): Read timed out. (read timeout=10)"), '(Request ID: ebdd1e26-aa97-454c-93f0-e35a61f7ee69)')' thrown while requesting HEAD https://huggingface.co/nvidia/segformer-b5-finetuned-ade-640-640/resolve/main/config.json
+Retrying in 1s [Retry 1/5].
+b5_p30       rows 1108  189s
+b4           rows 1108  122s
+b2_ref       rows 1108  95s
+b2_sham      rows 1108  93s
+b2_p30       rows 1108  89s
+PILOT_DONE

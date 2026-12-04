@@ -1,0 +1,10 @@
+{
+  "V1_mc_vs_closed_form_rel_err_max": 0.02,
+  "H10a_shortcut_new_site_drop_min": 0.30,
+  "H10a_benign_change_max": 0.10,
+  "V2_eig_vs_integration_freq_rel_err_max": 0.02,
+  "V3_kernel_sum_tol": 1e-9,
+  "mount_blur_p95_target_px": 1.0,
+  "doe_replicates": 5,
+  "mc_approaches_per_speed": 4000
+}

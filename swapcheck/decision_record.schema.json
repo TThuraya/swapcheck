@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SwapCheck decision record",
+  "type": "object",
+  "required": ["swapcheck_version", "created", "audit", "dataset", "reference", "factors", "thresholds", "controls", "candidates", "recommendation"],
+  "properties": {
+    "swapcheck_version": {"type": "string"},
+    "created": {"type": "string"},
+    "audit": {"type": "string"},
+    "dataset": {"type": "object"},
+    "reference": {"type": "object", "required": ["id", "stage1", "savings"]},
+    "factors": {"type": "array", "items": {"type": "object", "required": ["name", "rule"]}},
+    "thresholds": {"type": "object", "required": ["acc_margin", "dis_max", "delta", "min_regions", "n_boot"]},
+    "controls": {"type": "object", "required": ["sham_triggers"]},
+    "candidates": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "verdict", "reasons", "stage1", "stage2", "savings", "savings_vs_reference"],
+        "properties": {
+          "verdict": {"enum": ["SWAP", "DON'T SWAP", "NOT ENOUGH EVIDENCE"]},
+          "reasons": {"type": "array", "items": {"type": "string"}},
+          "stage1": {"type": "object", "required": ["miou", "miou_gap", "disagreement"]},
+          "stage2": {"type": "object", "required": ["factors_tested", "cells", "triggers"]},
+          "savings": {"type": "object", "required": ["nominal_size_mb", "gmacs"]},
+          "savings_vs_reference": {"type": "object", "required": ["size_ratio", "gmacs_ratio"]}
+        }
+      }
+    },
+    "recommendation": {"type": "object", "required": ["smallest_swap", "note"]}
+  }
+}

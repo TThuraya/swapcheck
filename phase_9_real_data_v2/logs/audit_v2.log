@@ -1,0 +1,21 @@
+120 validation images
+discovery: 23924 context pieces, 24 concepts, 3207 tests
+  run_many: 10/120 images
+  run_many: 20/120 images
+  run_many: 30/120 images
+  run_many: 40/120 images
+  run_many: 50/120 images
+  run_many: 60/120 images
+  run_many: 70/120 images
+  run_many: 80/120 images
+  run_many: 90/120 images
+  run_many: 100/120 images
+  run_many: 110/120 images
+  run_many: 120/120 images
+S1_plain DON'T SWAP           gap -1.14 dis 0.011 triggers 1 size x0.14  6s
+S4_cf_named DON'T SWAP           gap -2.72 dis 0.014 triggers 0 size x0.14  5s
+S5_cf_found DON'T SWAP           gap -2.25 dis 0.013 triggers 0 size x0.14  5s
+Z06    DON'T SWAP           gap -4.74 dis 0.023 triggers 2 size x0.01  5s
+Z07    DON'T SWAP           gap -2.98 dis 0.012 triggers 0 size x0.14  5s
+Z10    SWAP                 gap +0.02 dis 0.003 triggers 0 size x1.00  9s
+done in 23.8 min · smallest SWAP: Z10 · record sha256 6b373e31d9f9086a

@@ -1,0 +1,49 @@
+{
+  "note": "Everything under data/ is excluded from git. This manifest says what each item is, how to verify it and how to rebuild it.",
+  "root": "/Users/thurayaalzubaidi/swapcheck/data",
+  "items": {
+    "raw/ADEChallengeData2016": {
+      "what": "ADE20K SceneParsing (public). Phases 1-3, 5.",
+      "rebuild": "curl -L https://data.csail.mit.edu/places/ADEchallenge/ADEChallengeData2016.zip (sha256 in registry/datasets.json), unzip into data/raw",
+      "files": 44422,
+      "bytes": 967861125,
+      "tree_sha256": "0173ebc5b496da6fadd618484e4d20cc621e6746ae86e89d192c0a86c170c494"
+    },
+    "cache/shift600": {
+      "what": "Phase 3 corrupted images (6 corruptions, severity 3).",
+      "rebuild": "PYTHONPATH=. python scripts/make_corruptions.py",
+      "files": 3600,
+      "bytes": 1534444187,
+      "tree_sha256": "ab21ecffee0960608f2fc2cb7d719460afd6a5de41f66052a6a0380db173382b"
+    },
+    "lab": {
+      "what": "Lab v1 renders (phase 4 pilot 1 only).",
+      "rebuild": "Webots lab/webots/worlds/lab_counterfactual.wbt with phase_4_known_answer_lab/preregistration/lab_data_config.json",
+      "files": 18572,
+      "bytes": 774615958,
+      "tree_sha256": "cb47ec97fa6d961d43bf3b92a86571ed86a35ad9485db2718469dfb40ed6858e"
+    },
+    "lab2": {
+      "what": "Lab v2 renders: decor/corr train+val, design_cf, test_cf (phase 4 zoo and phase 5 audit).",
+      "rebuild": "Webots with phase_4_known_answer_lab/preregistration/lab2_data_config.json",
+      "files": 19612,
+      "bytes": 819173436,
+      "tree_sha256": "5eac50740f2e1cf0fbd8ee295a70282b54ab1da477bcee73de23992ea9582705"
+    },
+    "lab_models": {
+      "what": "Trained lab segmenters: phase 4 zoo, lab v3 pilots, phase 7 zoo3, phase 8 students",
+      "rebuild": "lab/train_zoo.py, lab/train_zoo3.py, lab/train_students.py",
+      "files": 96,
+      "bytes": 1297989689,
+      "tree_sha256": "8f84ed21daf404db815a5767bc6d570115d9f742b162507e45c33a39c44dfa05"
+    },
+    "lab3": {
+      "what": "Lab v3 renders: five training sets, two validation sets, design_cf and test_cf (seven-way counterfactuals)",
+      "rebuild": "Webots lab/webots/worlds/lab_counterfactual_v3.wbt with phase_6_lab_v3/preregistration/lab3_data_config.json",
+      "files": 44918,
+      "bytes": 1728697369,
+      "tree_sha256": "acfe3e013484a25856dc2e45ae85cf51685ca965567954679d06e435955d9e60"
+    }
+  },
+  "huggingface_models": "SegFormer ADE20K B0-B5 and MiT-B0/B1/B2 encoders at the revisions in registry/models.json and lab/train_lab_model.py (HF cache)"
+}

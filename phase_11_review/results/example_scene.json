@@ -1,0 +1,45 @@
+{
+  "scene": "000145",
+  "rule": "cart >= 1500 px; (REF drop, S1 drop) closest to their medians, IQR units",
+  "mean_dCR_S1_all_scenes": 0.14516649532338805,
+  "n_scenes": 432,
+  "median_drop": {
+    "REF": -0.0387078821659088,
+    "S1": 0.0714460611343383,
+    "S5": -0.0290427207946777,
+    "P3": -0.0225652754306793
+  },
+  "cart_px": 5237,
+  "models": {
+    "REF": {
+      "base": "zoo3_b2_decor_train_s1",
+      "p_with": 0.9413753747940063,
+      "p_without": 0.9808297753334044,
+      "drop": -0.0394544005393981
+    },
+    "S1": {
+      "base": "zoo3_b0_corrABC_train_s1",
+      "p_with": 0.9426777958869934,
+      "p_without": 0.87140291929245,
+      "drop": 0.0712748765945434,
+      "extra_drop_vs_ref": 0.11072927713394151,
+      "mean_extra_drop_all_scenes": 0.14516649532338805
+    },
+    "S5": {
+      "base": "cfd_S5_cf_found",
+      "p_with": 0.9026615023612976,
+      "p_without": 0.9375017881393433,
+      "drop": -0.0348402857780456,
+      "extra_drop_vs_ref": 0.004614114761352504,
+      "mean_extra_drop_all_scenes": 0.010786396089113423
+    },
+    "P3": {
+      "base": "p11_P3_warm_self_s1",
+      "p_with": 0.915372371673584,
+      "p_without": 0.9437207579612732,
+      "drop": -0.0283483862876892,
+      "extra_drop_vs_ref": 0.011106014251708905,
+      "mean_extra_drop_all_scenes": 0.013346682578601214
+    }
+  }
+}

@@ -1,0 +1,54 @@
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+p11_P1_warm_s1 ep0 ce 0.046 cf 0.0316 rm 0.0027 edits 1555 val mIoU 93.9  1044s
+p11_P1_warm_s1 ep1 ce 0.043 cf 0.0253 rm 0.0015 edits 1547 val mIoU 93.9  1737s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+p11_P2_warm_noKD_s1 ep0 ce 0.047 cf 0.0319 rm 0.0027 edits 1555 val mIoU 93.9  1322s
+p11_P2_warm_noKD_s1 ep1 ce 0.044 cf 0.0254 rm 0.0016 edits 1547 val mIoU 94.0  2075s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+p11_P3_warm_self_s1 ep0 ce 0.046 cf 0.0317 rm 0.0028 edits 1555 val mIoU 94.1  1431s
+p11_P3_warm_self_s1 ep1 ce 0.043 cf 0.0249 rm 0.0016 edits 1547 val mIoU 94.2  2423s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:161: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(ce_e)); parts["n_edit"] += len(eds)
+p11_P4_aug_warm_s1 ep0 ce 0.045 cf 0.0583 rm 0.0000 edits 1555 val mIoU 94.3  1043s
+p11_P4_aug_warm_s1 ep1 ce 0.042 cf 0.0504 rm 0.0000 edits 1547 val mIoU 94.4  1672s
+PILOT_DONE
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo3_b0_corrABC_train_s2 ep0 loss 0.315 val mIoU 88.9 cart IoU 74.5  189s
+zoo3_b0_corrABC_train_s2 ep1 loss 0.095 val mIoU 91.5 cart IoU 80.5  332s
+zoo3_b0_corrABC_train_s2 ep2 loss 0.070 val mIoU 92.5 cart IoU 82.8  461s
+zoo3_b0_corrABC_train_s2 ep3 loss 0.059 val mIoU 93.0 cart IoU 83.9  578s
+zoo3_b0_corrABC_train_s2 ep4 loss 0.054 val mIoU 93.4 cart IoU 84.7  692s
+zoo3_b0_corrABC_train_s2 ep5 loss 0.052 val mIoU 93.5 cart IoU 84.9  812s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo3_b0_corrABC_train_s3 ep0 loss 0.297 val mIoU 89.4 cart IoU 75.8  117s
+zoo3_b0_corrABC_train_s3 ep1 loss 0.088 val mIoU 91.9 cart IoU 81.3  216s
+zoo3_b0_corrABC_train_s3 ep2 loss 0.064 val mIoU 93.1 cart IoU 84.1  309s
+zoo3_b0_corrABC_train_s3 ep3 loss 0.054 val mIoU 93.8 cart IoU 85.7  418s
+zoo3_b0_corrABC_train_s3 ep4 loss 0.049 val mIoU 94.1 cart IoU 86.3  536s
+zoo3_b0_corrABC_train_s3 ep5 loss 0.046 val mIoU 94.2 cart IoU 86.6  656s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo3_b0_corrABC_train_s4 ep0 loss 0.323 val mIoU 89.2 cart IoU 75.4  123s
+zoo3_b0_corrABC_train_s4 ep1 loss 0.092 val mIoU 92.0 cart IoU 81.5  242s
+zoo3_b0_corrABC_train_s4 ep2 loss 0.067 val mIoU 93.0 cart IoU 84.2  360s
+zoo3_b0_corrABC_train_s4 ep3 loss 0.056 val mIoU 93.7 cart IoU 85.4  486s
+zoo3_b0_corrABC_train_s4 ep4 loss 0.051 val mIoU 94.0 cart IoU 86.1  599s
+zoo3_b0_corrABC_train_s4 ep5 loss 0.048 val mIoU 94.1 cart IoU 86.4  727s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo3_b0_corrABC_train_s5 ep0 loss 0.308 val mIoU 89.5 cart IoU 75.9  119s
+zoo3_b0_corrABC_train_s5 ep1 loss 0.091 val mIoU 91.8 cart IoU 81.8  247s
+zoo3_b0_corrABC_train_s5 ep2 loss 0.067 val mIoU 92.8 cart IoU 83.8  368s
+zoo3_b0_corrABC_train_s5 ep3 loss 0.057 val mIoU 93.3 cart IoU 84.5  487s
+zoo3_b0_corrABC_train_s5 ep4 loss 0.052 val mIoU 93.7 cart IoU 85.3  610s
+zoo3_b0_corrABC_train_s5 ep5 loss 0.049 val mIoU 93.8 cart IoU 85.6  737s
+QUEUE_A_DONE

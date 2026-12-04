@@ -1,0 +1,15 @@
+{"note": "Study C zoo (amendment 1). Data: data/lab4 (lab/webots/lab_config_v4.json). Only cue A exists: worn, low-contrast floor hatching under the cart. Training sets use the v3 lighting range; scorr_val (discovery) and stest_cf (truth) use held-out dim, warm lighting. 4 of 12 candidates are trained on the correlated set; planted status is decided by exact counterfactuals after the discovery outputs are committed.",
+ "reference": {"id": "REF4", "base": "z4_b2_sdecor_train_s1"},
+ "candidates": [
+  {"id": "C01", "base": "z4_b0_scorr_train_s1"},
+  {"id": "C02", "base": "z4_b0_scorr_train_s2"},
+  {"id": "C03", "base": "z4_b1_scorr_train_s1"},
+  {"id": "C04", "base": "z4_b0_scorr_train_s1", "recipe": {"w_bits": 4, "w_group": 32}},
+  {"id": "C05", "base": "z4_b0_sdecor_train_s1"},
+  {"id": "C06", "base": "z4_b0_sdecor_train_s2"},
+  {"id": "C07", "base": "z4_b1_sdecor_train_s1"},
+  {"id": "C08", "base": "z4_b2_sdecor_train_s2"},
+  {"id": "C09", "base": "z4_b0_sdecor_train_s1", "recipe": {"w_bits": 4, "w_group": 32}},
+  {"id": "C10", "base": "z4_b0_sdecor_train_s1", "recipe": {"sparsity": 0.3}},
+  {"id": "C11", "base": "z4_b2_sdecor_train_s1", "recipe": {"w_bits": 4, "w_group": 32}},
+  {"id": "C12", "base": "z4_b2_sdecor_train_s1", "recipe": {"sparsity": 0.3}}]}

@@ -1,0 +1,8 @@
+figure,script,commit,data_hash,created,description
+phase_11_review/figures/fig11_3_subtle_cue.png,scripts/phase11_studyc_fig.py,c5a2f1c+dirty,7a10bd82af7a5051,2026-12-01T04:04:23,"Study C: faint hatch cue in held-out scene 000087 and finder cue score vs exact truth, phase 7 vs phase 11"
+phase_11_review/figures/fig11_2_seeds.png,scripts/phase11_seeds_table.py,3f488d4+dirty,8a776fe272ef20fa,2026-12-01T10:11:31,"Studies A/B: dCR_A vs accuracy cost, 5 matched seeds, 4 methods"
+phase_11_review/figures/fig11_4_ladder.png,scripts/phase11_ladder_fig.py,8e94513+dirty,3e84b553c5a5bb55,2026-12-01T11:04:30,Amendment 3 cue strength ladder: exact reliance per level and finder cue score vs exact reliance
+phase_11_review/figures/fig11_1_worked_example.png,scripts/phase11_example_fig.py,b396a1e+dirty,187a978d3871fcd4,2026-12-01T11:06:18,One Webots scene with and without the floor marking; cart confidence per model
+phase_11_review/figures/paper/p11_example.pdf,scripts/phase11_paper_figs.py,9cac809+dirty,187a978d3871fcd4,2026-12-02T20:20:17,"Worked example, conference style"
+phase_11_review/figures/paper/p11_seeds.pdf,scripts/phase11_paper_figs.py,9cac809+dirty,3a0939fbda96d907,2026-12-02T20:20:18,"Matched seeds and SwapCheck verdicts, conference style"
+phase_11_review/figures/paper/p11_texture.pdf,scripts/phase11_paper_figs.py,9cac809+dirty,3e84b553c5a5bb55,2026-12-02T20:20:18,"Textured cue and strength ladder, conference style"

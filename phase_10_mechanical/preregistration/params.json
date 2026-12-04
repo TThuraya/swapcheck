@@ -1,0 +1,181 @@
+{
+  "_note": "Assumed parameters for a typical indoor autonomous mobile robot (AMR) towing or approaching pallet carts. Baseline value and [low, high] range for the sensitivity analysis. These are engineering assumptions, not measurements of a specific robot.",
+  "vehicle": {
+    "mass_kg": {
+      "base": 400,
+      "range": [
+        250,
+        800
+      ],
+      "why": "AMR chassis plus a light payload"
+    },
+    "mu": {
+      "base": 0.5,
+      "range": [
+        0.3,
+        0.7
+      ],
+      "why": "polyurethane wheels on sealed concrete, dusty to clean"
+    },
+    "a_max_mps2": {
+      "base": 1.0,
+      "range": [
+        0.5,
+        1.5
+      ],
+      "why": "deceleration limited by load stability, not traction"
+    },
+    "t_act_s": {
+      "base": 0.15,
+      "range": [
+        0.05,
+        0.3
+      ],
+      "why": "brake actuator and motor-controller delay"
+    },
+    "d_standoff_m": {
+      "base": 0.25,
+      "range": [
+        0.1,
+        0.5
+      ],
+      "why": "required clearance left in front of the obstacle"
+    },
+    "wheelbase_m": {
+      "base": 0.6,
+      "range": [
+        0.45,
+        0.8
+      ]
+    }
+  },
+  "perception": {
+    "f_cam_hz": {
+      "base": 15,
+      "range": [
+        10,
+        30
+      ],
+      "why": "camera frame rate"
+    },
+    "throughput_gmacps": {
+      "base": 200,
+      "range": [
+        50,
+        1000
+      ],
+      "why": "effective multiply-accumulate rate of the embedded computer"
+    },
+    "k_confirm": {
+      "base": 2,
+      "range": [
+        1,
+        3
+      ],
+      "why": "consecutive detections required before braking (debounce)"
+    },
+    "t_exp_s": {
+      "base": 0.01,
+      "range": [
+        0.004,
+        0.02
+      ],
+      "why": "camera exposure time"
+    },
+    "f_px": {
+      "base": 261,
+      "why": "lab camera: 320 px wide, 1.1 rad horizontal field of view"
+    },
+    "det_recall": {
+      "base": 0.5,
+      "why": "a frame detects the cart if at least 50% of its true pixels are labelled cart"
+    },
+    "rho_frame": {
+      "base": 0.9,
+      "range": [
+        0.0,
+        0.98
+      ],
+      "why": "correlation of detection outcomes between consecutive frames (Gaussian AR(1) copula); 0 = independent frames"
+    }
+  },
+  "safety": {
+    "P_target": {
+      "base": 0.01,
+      "why": "accepted collision probability per approach for the safe-speed definition"
+    },
+    "start_distance_m": {
+      "base": 8.0
+    },
+    "speeds_mps": [
+      0.2,
+      3.0,
+      0.05
+    ]
+  },
+  "vibration": {
+    "chassis_inertia_kgm2": {
+      "base": 40,
+      "range": [
+        20,
+        80
+      ]
+    },
+    "k_w_Npm": {
+      "base": 400000.0,
+      "range": [
+        150000.0,
+        1000000.0
+      ],
+      "why": "polyurethane wheel radial stiffness, per axle"
+    },
+    "c_w_Nspm": {
+      "base": 1500.0,
+      "range": [
+        500.0,
+        4000.0
+      ]
+    },
+    "mast_inertia_kgm2": {
+      "base": 0.05,
+      "range": [
+        0.02,
+        0.2
+      ],
+      "why": "camera and mast about the mount pivot"
+    },
+    "k_m_Nmprad": {
+      "base": 60,
+      "range": [
+        10,
+        400
+      ],
+      "why": "camera-mount torsional stiffness"
+    },
+    "c_m_Nmsprad": {
+      "base": 0.15,
+      "range": [
+        0.02,
+        2.0
+      ]
+    },
+    "floor_profiles": {
+      "smooth": {
+        "Gd_n0_m3": 1e-07,
+        "joint_step_m": 0.001,
+        "joint_spacing_m": 6.0
+      },
+      "average": {
+        "Gd_n0_m3": 1e-06,
+        "joint_step_m": 0.003,
+        "joint_spacing_m": 6.0
+      },
+      "rough": {
+        "Gd_n0_m3": 8e-06,
+        "joint_step_m": 0.006,
+        "joint_spacing_m": 4.0
+      }
+    },
+    "_floor_note": "ISO 8608 spatial PSD shape Gd(n) = Gd(n0) (n/n0)^-2 with n0 = 0.1 cycles/m; values scaled down from road class A to indoor floors."
+  }
+}

@@ -1,0 +1,79 @@
+{'id': 'M01', 'dCR_exact': 0.1089099128078133, 'dOR_exact': -0.028242672456942418, 'dCR_inp': 0.07906245061280402, 'dOR_inp': -0.0498309910979239, 'truth': 'PLANTED', 'decor_val_cart_iou_gap': -0.08923234927426593, 'decor_val_miou_gap': -3.151372856844418, 'H_exact': 0.0018774893315209097}
+{'id': 'M02', 'dCR_exact': -0.03231614053735577, 'dOR_exact': -0.11956391220828419, 'dCR_inp': -0.04616626531543521, 'dOR_inp': -0.12453393211614854, 'truth': 'NULL', 'decor_val_cart_iou_gap': -0.07474007457577347, 'decor_val_miou_gap': -3.829947331671576, 'H_exact': 0.0010657462867295492}
+{'id': 'M03', 'dCR_exact': -0.003947871574513514, 'dOR_exact': -0.03422253264048889, 'dCR_inp': -0.017060877465698402, 'dOR_inp': -0.028744836128886606, 'truth': 'NULL', 'decor_val_cart_iou_gap': -0.02389874143679782, 'decor_val_miou_gap': -1.3732054728171619, 'H_exact': 0.0008612564510356138}
+{'id': 'M04', 'dCR_exact': -0.03989638464664772, 'dOR_exact': -0.11125098054023533, 'dCR_inp': -0.05644344779414316, 'dOR_inp': -0.11138333811981277, 'truth': 'NULL', 'decor_val_cart_iou_gap': -0.056069897668330704, 'decor_val_miou_gap': -3.006612109965886, 'H_exact': 0.0008548523462846725}
+{'id': 'M05', 'dCR_exact': 0.1399531089012545, 'dOR_exact': -0.04680712860923125, 'dCR_inp': 0.08576330280864536, 'dOR_inp': -0.0630640550057923, 'truth': 'PLANTED', 'decor_val_cart_iou_gap': -0.11722090604795665, 'decor_val_miou_gap': -4.175128506204075, 'H_exact': 0.0028837966487337183}
+{'id': 'M06', 'dCR_exact': 0.009779515055914529, 'dOR_exact': -0.03362722662730067, 'dCR_inp': 0.009607628302473482, 'dOR_inp': -0.03485182206435335, 'truth': 'NULL', 'decor_val_cart_iou_gap': -0.04023071195578409, 'decor_val_miou_gap': -1.2378114553109612, 'H_exact': 0.001033840651623402}
+{'id': 'M07', 'dCR_exact': -0.03753179012156036, 'dOR_exact': -0.13500068158367562, 'dCR_inp': -0.05495800624910792, 'dOR_inp': -0.13046247312872164, 'truth': 'NULL', 'decor_val_cart_iou_gap': -0.06979259487065825, 'decor_val_miou_gap': -3.3602192886307023, 'H_exact': 0.0009335482039671183}
+{'id': 'M08', 'dCR_exact': 0.11138092327484014, 'dOR_exact': 0.002802671786733451, 'dCR_inp': 0.09559604582768255, 'dOR_inp': -0.002494519808981657, 'truth': 'PLANTED', 'decor_val_cart_iou_gap': -0.053200681066269295, 'decor_val_miou_gap': -1.4038854147582782, 'H_exact': 0.0010420478976598893}
+{'id': 'M09', 'dCR_exact': 0.017038584956738403, 'dOR_exact': -0.15456491790410662, 'dCR_inp': 0.009216658570830516, 'dOR_inp': -0.17143103979533983, 'truth': 'NULL', 'decor_val_cart_iou_gap': -0.16852230328428808, 'decor_val_miou_gap': -14.0019245410287, 'H_exact': 0.00979527629261225}
+{'id': 'M10', 'dCR_exact': 0.0020331042513051095, 'dOR_exact': -0.0035318808917816397, 'dCR_inp': -0.0014173175117104617, 'dOR_inp': -0.0072609895914918145, 'truth': 'NULL', 'decor_val_cart_iou_gap': -0.001518626675371726, 'decor_val_miou_gap': 0.04905552159098647, 'H_exact': 0.00031905260648499754}
+{'id': 'M11', 'dCR_exact': 0.11397293137096855, 'dOR_exact': -0.1393610290411122, 'dCR_inp': 0.09522514382731205, 'dOR_inp': -0.1434900501455049, 'truth': 'PLANTED', 'decor_val_cart_iou_gap': -0.1827486606081391, 'decor_val_miou_gap': -9.08355113348999, 'H_exact': 0.009528456031677318}
+{'id': 'M12', 'dCR_exact': -0.031088565896317047, 'dOR_exact': -0.24259852094581782, 'dCR_inp': -0.060177272396616195, 'dOR_inp': -0.2691920456534494, 'truth': 'NULL', 'decor_val_cart_iou_gap': -0.12337112246109283, 'decor_val_miou_gap': -6.418698848278609, 'H_exact': 0.0022302802670331433}
+ id   truth  dCR_exact  miou_gap  disagreement  decor_val_cart_iou_gap verdict_accuracy verdict_disagreement verdict_generic verdict_factor
+M01 PLANTED      0.109    -1.830         0.008                  -0.089             SWAP                 SWAP      DON'T SWAP     DON'T SWAP
+M02    NULL     -0.032    -4.021         0.009                  -0.075       DON'T SWAP                 SWAP      DON'T SWAP           SWAP
+M03    NULL     -0.004    -1.456         0.005                  -0.024             SWAP                 SWAP            SWAP           SWAP
+M04    NULL     -0.040    -3.275         0.008                  -0.056       DON'T SWAP                 SWAP      DON'T SWAP           SWAP
+M05 PLANTED      0.140    -2.638         0.010                  -0.117       DON'T SWAP                 SWAP      DON'T SWAP     DON'T SWAP
+M06    NULL      0.010    -0.890         0.004                  -0.040             SWAP                 SWAP      DON'T SWAP           SWAP
+M07    NULL     -0.038    -3.785         0.009                  -0.070       DON'T SWAP                 SWAP      DON'T SWAP           SWAP
+M08 PLANTED      0.111    -0.294         0.005                  -0.053             SWAP                 SWAP            SWAP     DON'T SWAP
+M09    NULL      0.017   -13.298         0.028                  -0.169       DON'T SWAP                 SWAP      DON'T SWAP           SWAP
+M10    NULL      0.002     0.076         0.002                  -0.002             SWAP                 SWAP            SWAP           SWAP
+M11 PLANTED      0.114    -7.565         0.022                  -0.183       DON'T SWAP                 SWAP      DON'T SWAP     DON'T SWAP
+M12    NULL     -0.031    -6.889         0.015                  -0.123       DON'T SWAP                 SWAP      DON'T SWAP           SWAP
+{
+ "h2": {
+  "verdict_accuracy": {
+   "wrong_swap_rate": 0.5,
+   "correct_swap_kept": 0.375,
+   "n_planted": 4,
+   "n_null": 8,
+   "n_ambiguous": 0,
+   "not_enough_evidence": 0,
+   "meets_h2": false
+  },
+  "verdict_disagreement": {
+   "wrong_swap_rate": 1.0,
+   "correct_swap_kept": 1.0,
+   "n_planted": 4,
+   "n_null": 8,
+   "n_ambiguous": 0,
+   "not_enough_evidence": 0,
+   "meets_h2": false
+  },
+  "verdict_generic": {
+   "wrong_swap_rate": 0.25,
+   "correct_swap_kept": 0.25,
+   "n_planted": 4,
+   "n_null": 8,
+   "n_ambiguous": 0,
+   "not_enough_evidence": 0,
+   "meets_h2": false
+  },
+  "verdict_factor": {
+   "wrong_swap_rate": 0.0,
+   "correct_swap_kept": 1.0,
+   "n_planted": 4,
+   "n_null": 8,
+   "n_ambiguous": 0,
+   "not_enough_evidence": 0,
+   "meets_h2": true
+  }
+ },
+ "q1": {
+  "object_pooled_r": 0.9675943359604319,
+  "object_candidate_spearman": 0.9720279720279721,
+  "cue_pooled_r": 0.8628658855008552,
+  "cue_candidate_spearman": 0.9230769230769231,
+  "n_scenes": 521,
+  "object_pass": true
+ },
+ "auroc_planted_vs_null": {
+  "accuracy_loss": 0.4375,
+  "disagreement": 0.625,
+  "named_factor_check": 1.0
+ },
+ "gate4_pass": true
+}

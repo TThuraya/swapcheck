@@ -1,0 +1,17 @@
+{
+  "frozen": "2026-10-10",
+  "files": {
+    "swapcheck/finder.py": "b249608b7a32e3e8d6f54844afca2d0419743d9330cda70ce9ddde51980dcee4",
+    "swapcheck/factors.py": "0d8023131ca741af4e3408f812aa77dd911f9bfdc75499124f64f208d3a0461d",
+    "swapcheck/interventions.py": "4331c136121d1c52c585c6f7d5cb73f81496f4250ec4554db69e73378ce6e468",
+    "swapcheck/audit.py": "6cea564c5abf20cb9bd19889b513869990f2d190ba41e23d3fccfe1f9cd4888e",
+    "swapcheck/metrics.py": "46b49b6e27dab5110e340e910176d695c5938383e3da1b575f91bba5d9ef3ce0",
+    "scripts/phase7_finder.py": "20d8ff2071984a7f8c090f0d6c45a4032233596d284d475dda482570bbf50282",
+    "scripts/phase7_score.py": "593dc8c30adf42e616bae5c4890ea9a7b4224740b50c2532354b7a30f9cb34db",
+    "lab/lab3_truth.py": "a6144553a1752f6dc23b9a3341bc1c05f841302a4a96d19e940a46188589f5c1",
+    "lab/lab_eval.py": "d82843133541604cddf727f2a0d6b8ed9b2d4ba1faedbcceb3638cdf64a6b0d5",
+    "phase_7_shortcut_finder/preregistration/PREREGISTRATION.md": "67d15c55311cc02997268853a36d0701ff76bd66e041f35c264415072006cf8d",
+    "phase_7_shortcut_finder/preregistration/thresholds.json": "13907be770d79d400afc8078e06990f23a7baaf2686576365a9e14aff654bccc",
+    "phase_7_shortcut_finder/preregistration/zoo3.json": "347574eb40d83897f23b6b716fc15294841f0aaeb72b7d0d0ae1536a99d94cd6"
+  }
+}

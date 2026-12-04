@@ -1,0 +1,13 @@
+INFO: lab_capture4: Starting controller: python3 -u lab_capture4.py
+job done sdecor_train
+job done scorr_train
+job done sdecor_val
+job done scorr_val
+stest_cf 0/600
+stest_cf 100/600
+stest_cf 200/600
+stest_cf 300/600
+stest_cf 400/600
+stest_cf 500/600
+INFO: lab_capture4: Terminating.
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable

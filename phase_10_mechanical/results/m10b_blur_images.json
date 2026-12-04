@@ -1,0 +1,16 @@
+{
+  "levels_px": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "kernel_sum_err": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "V3_pass": true,
+  "n_scenes": 476
+}

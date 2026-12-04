@@ -1,0 +1,31 @@
+120 validation images
+discovery: 23924 context pieces, 24 concepts, 3207 tests
+  run_many: 10/120 images
+  run_many: 20/120 images
+  run_many: 30/120 images
+  run_many: 40/120 images
+  run_many: 50/120 images
+  run_many: 60/120 images
+  run_many: 70/120 images
+  run_many: 80/120 images
+  run_many: 90/120 images
+  run_many: 100/120 images
+  run_many: 110/120 images
+  run_many: 120/120 images
+S1_s1  DON'T SWAP           gap -1.14 dis 0.011 triggers 1 size x0.14  7s
+S5_s1  DON'T SWAP           gap -2.25 dis 0.013 triggers 0 size x0.14  5s
+P3_s1  SWAP                 gap -1.14 dis 0.010 triggers 0 size x0.14  6s
+S1_s2  DON'T SWAP           gap -1.77 dis 0.013 triggers 1 size x0.14  5s
+S5_s2  DON'T SWAP           gap -2.11 dis 0.013 triggers 0 size x0.14  6s
+P3_s2  SWAP                 gap -1.66 dis 0.012 triggers 0 size x0.14  6s
+S1_s3  DON'T SWAP           gap -1.10 dis 0.011 triggers 1 size x0.14  6s
+S5_s3  DON'T SWAP           gap -2.00 dis 0.012 triggers 0 size x0.14  7s
+P3_s3  SWAP                 gap -1.09 dis 0.010 triggers 0 size x0.14  6s
+S1_s4  DON'T SWAP           gap -1.22 dis 0.012 triggers 1 size x0.14  7s
+S5_s4  DON'T SWAP           gap -2.11 dis 0.013 triggers 0 size x0.14  6s
+P3_s4  SWAP                 gap -1.27 dis 0.011 triggers 0 size x0.14  6s
+S1_s5  DON'T SWAP           gap -1.52 dis 0.013 triggers 1 size x0.14  6s
+S5_s5  DON'T SWAP           gap -2.52 dis 0.014 triggers 0 size x0.14  5s
+P3_s5  SWAP                 gap -1.42 dis 0.011 triggers 0 size x0.14  6s
+AUG_s1 DON'T SWAP           gap -0.91 dis 0.011 triggers 2 size x0.14  6s
+done in 34.9 min · smallest SWAP: P3_s1 · record sha256 a481ee72e250651c

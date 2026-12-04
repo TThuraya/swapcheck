@@ -1,0 +1,22 @@
+{
+  "recall_at3": 1.0,
+  "n_learned_pairs": 5,
+  "benign_models": 8,
+  "benign_with_any_flag": 1,
+  "false_alarm_rate_benign": 0.125,
+  "stray_flags_total": 1,
+  "sham_flags": 0,
+  "concepts_identified": {
+    "A": [
+      7,
+      4
+    ],
+    "B": [
+      14
+    ],
+    "C": [
+      5
+    ]
+  },
+  "gate7_pass": true
+}

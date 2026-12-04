@@ -1,0 +1,17 @@
+{'id': 'S5_cf_found', 'corr_val_miou': 93.01719253711417, 'decor_val_miou': 92.490504795843, 'decor_cart_iou': 0.812494131073887, 'decor_person_iou': 0.9085449474721634, 'decor_forklift_iou': 0.933146164492095}
+400 validation images
+S1_plain DON'T SWAP           gap -1.26 dis 0.012 triggers 2 size x0.14  64s
+S2_kd  DON'T SWAP           gap -1.85 dis 0.013 triggers 1 size x0.14  60s
+S3_cf_generic DON'T SWAP           gap -2.73 dis 0.015 triggers 1 size x0.14  62s
+S4_cf_named DON'T SWAP           gap -2.84 dis 0.015 triggers 0 size x0.14  60s
+S5_cf_found DON'T SWAP           gap -2.40 dis 0.014 triggers 0 size x0.14  65s
+U_decor DON'T SWAP           gap -3.12 dis 0.012 triggers 0 size x0.14  64s
+           id  corr_val_miou  decor_val_miou  decor_cart_iou  decor_person_iou  decor_forklift_iou  dCR_A  dCR_B  dCR_C    verdict                              triggers  miou_drop_vs_S1  shortcut_A_removed  accuracy_kept
+      TEACHER         95.415          96.120           0.888             0.962               0.969    NaN    NaN    NaN        NaN                                   NaN           -1.256               False           True
+     S1_plain         94.160          92.880           0.798             0.922               0.944  0.145  0.045  0.003 DON'T SWAP cyan panel/5; magenta floor marking/4            0.000               False           True
+        S2_kd         93.564          92.316           0.784             0.915               0.938  0.145  0.042  0.003 DON'T SWAP               magenta floor marking/4            0.596               False           True
+S3_cf_generic         92.681          91.967           0.789             0.908               0.930  0.095  0.031  0.001 DON'T SWAP               magenta floor marking/4            1.479               False          False
+  S4_cf_named         92.576          92.076           0.799             0.908               0.928  0.030  0.029  0.000 DON'T SWAP                                                  1.584               False          False
+  S5_cf_found         93.017          92.491           0.812             0.909               0.933  0.011  0.036  0.002 DON'T SWAP                                                  1.143                True          False
+      U_decor         92.294          93.480           0.816             0.933               0.947 -0.046 -0.021 -0.001 DON'T SWAP                                                  1.866                True          False
+{'gate8_pass': False, 'passing': []}

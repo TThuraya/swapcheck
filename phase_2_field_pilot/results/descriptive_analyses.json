@@ -1,0 +1,13 @@
+{
+  "accuracy_gap_vs_divergence": {
+    "spearman_rho": 0.9218045112781955,
+    "p": 7.79627424177817e-09,
+    "n": 20
+  },
+  "disagreement_vs_divergence": {
+    "spearman_rho": 0.9984962406015038,
+    "p": 3.713627835952669e-24,
+    "n": 20
+  },
+  "share_with_negative_obj_shift": 0.8
+}

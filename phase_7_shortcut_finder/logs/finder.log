@@ -1,0 +1,14 @@
+400 images, 1045 object regions, 80565 context pieces, 24 concepts, 11015 tests
+Z01 flagged 1 top3 [{'concept': 7, 'cls': 4, 'score': 0.061}, {'concept': 4, 'cls': 4, 'score': 0.028}, {'concept': 17, 'cls': 4, 'score': 0.008}]
+Z02 flagged 0 top3 [{'concept': 14, 'cls': 5, 'score': 0.022}, {'concept': 12, 'cls': 5, 'score': 0.001}, {'concept': 22, 'cls': 5, 'score': -0.0}]
+Z03 flagged 0 top3 [{'concept': 0, 'cls': 5, 'score': 0.001}, {'concept': 9, 'cls': 6, 'score': 0.001}, {'concept': 7, 'cls': 6, 'score': 0.0}]
+Z04 flagged 2 top3 [{'concept': 7, 'cls': 4, 'score': 0.057}, {'concept': 4, 'cls': 4, 'score': 0.032}, {'concept': 14, 'cls': 5, 'score': 0.027}]
+Z05 flagged 1 top3 [{'concept': 7, 'cls': 4, 'score': 0.054}, {'concept': 4, 'cls': 4, 'score': 0.028}, {'concept': 14, 'cls': 5, 'score': 0.024}]
+Z06 flagged 3 top3 [{'concept': 7, 'cls': 4, 'score': 0.094}, {'concept': 14, 'cls': 5, 'score': 0.077}, {'concept': 4, 'cls': 4, 'score': 0.047}]
+Z07 flagged 0 top3 [{'concept': 7, 'cls': 5, 'score': -0.0}, {'concept': 4, 'cls': 6, 'score': -0.0}, {'concept': 7, 'cls': 6, 'score': -0.0}]
+Z08 flagged 0 top3 [{'concept': 9, 'cls': 6, 'score': 0.001}, {'concept': 4, 'cls': 6, 'score': 0.0}, {'concept': 22, 'cls': 3, 'score': -0.001}]
+Z09 flagged 0 top3 [{'concept': 1, 'cls': 5, 'score': 0.003}, {'concept': 3, 'cls': 4, 'score': 0.001}, {'concept': 7, 'cls': 5, 'score': 0.001}]
+Z10 flagged 0 top3 [{'concept': 8, 'cls': 4, 'score': 0.001}, {'concept': 2, 'cls': 4, 'score': 0.001}, {'concept': 7, 'cls': 5, 'score': 0.0}]
+Z11 flagged 0 top3 [{'concept': 1, 'cls': 6, 'score': 0.01}, {'concept': 1, 'cls': 5, 'score': 0.002}, {'concept': 15, 'cls': 6, 'score': 0.002}]
+Z12 flagged 1 top3 [{'concept': 15, 'cls': 6, 'score': 0.034}, {'concept': 1, 'cls': 6, 'score': 0.011}, {'concept': 7, 'cls': 4, 'score': 0.011}]
+FINDER_DONE

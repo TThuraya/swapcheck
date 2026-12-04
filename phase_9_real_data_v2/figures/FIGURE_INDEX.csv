@@ -1,0 +1,3 @@
+figure,script,commit,data_hash,created,description
+phase_9_real_data_v2/visual_evidence/v2_audit_summary.png,scripts/swapcheck_audit.py,966e69e+dirty,6b373e31d9f9086a,2026-10-11T09:39:40,SwapCheck v2 discovery-mode audit summary (no factors named)
+phase_9_real_data_v2/visual_evidence/v2_report_page_S1_plain.png,scripts/swapcheck_audit.py,966e69e+dirty,6b373e31d9f9086a,2026-10-11T09:39:40,One-page report: the plain shortcut model refused for a discovered concept

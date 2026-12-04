@@ -1,0 +1,23 @@
+b5_ref       clean=49.8 fog=46.0 frost=28.7 snow=32.9 brightness=47.2 contrast=47.4 gaussian_noise=36.8  673s
+b0           clean=35.8 fog=27.5 frost=12.3 snow=12.0 brightness=33.2 contrast=30.3 gaussian_noise=15.0  160s
+b1           clean=40.9 fog=34.2 frost=18.4 snow=17.0 brightness=37.7 contrast=36.1 gaussian_noise=19.7  178s
+b2           clean=46.3 fog=41.8 frost=24.6 snow=26.7 brightness=44.2 contrast=43.6 gaussian_noise=31.6  318s
+b3           clean=44.4 fog=41.0 frost=25.1 snow=27.7 brightness=42.6 contrast=42.2 gaussian_noise=31.8  364s
+b4           clean=49.4 fog=45.6 frost=26.6 snow=29.2 brightness=47.0 contrast=46.5 gaussian_noise=35.9  417s
+b5_fp16      clean=49.8 fog=46.1 frost=28.7 snow=32.9 brightness=47.2 contrast=47.4 gaussian_noise=36.8  642s
+b5_w8        clean=49.8 fog=46.1 frost=28.6 snow=32.9 brightness=47.2 contrast=47.5 gaussian_noise=36.8  673s
+b5_w8a8      clean=49.5 fog=45.8 frost=28.3 snow=32.4 brightness=47.0 contrast=47.4 gaussian_noise=36.4  1214s
+b5_w4g128    clean=47.5 fog=42.3 frost=24.9 snow=28.0 brightness=43.5 contrast=44.4 gaussian_noise=32.8  678s
+b5_w4g32     clean=48.2 fog=43.7 frost=26.1 snow=29.8 brightness=45.6 contrast=45.6 gaussian_noise=34.0  677s
+b5_p20       clean=49.3 fog=45.5 frost=27.8 snow=31.6 brightness=47.0 contrast=47.4 gaussian_noise=36.3  677s
+b5_p30       clean=48.6 fog=44.3 frost=25.6 snow=29.1 brightness=46.0 contrast=46.5 gaussian_noise=35.1  683s
+b5_p50       clean=36.1 fog=28.7 frost=14.5 snow=13.2 brightness=32.8 contrast=32.0 gaussian_noise=21.5  684s
+b5_r512      clean=47.7 fog=44.4 frost=28.6 snow=32.4 brightness=45.3 contrast=45.9 gaussian_noise=36.0  458s
+b5_r384      clean=44.2 fog=39.9 frost=25.4 snow=28.9 brightness=41.3 contrast=42.0 gaussian_noise=32.7  334s
+b2_ref       clean=46.3 fog=41.8 frost=24.6 snow=26.7 brightness=44.2 contrast=43.6 gaussian_noise=31.6  319s
+b2_fp16      clean=46.3 fog=41.8 frost=24.6 snow=26.7 brightness=44.2 contrast=43.6 gaussian_noise=31.6  307s
+b2_w8a8      clean=44.7 fog=40.3 frost=21.7 snow=24.4 brightness=42.9 contrast=42.6 gaussian_noise=29.5  502s
+b2_w4g128    clean=42.0 fog=35.0 frost=19.9 snow=20.8 brightness=39.4 contrast=39.4 gaussian_noise=26.7  319s
+b2_p30       clean=45.0 fog=39.4 frost=22.2 snow=23.2 brightness=43.0 contrast=41.4 gaussian_noise=29.0  319s
+b2_r384      clean=43.7 fog=39.0 frost=21.7 snow=24.4 brightness=41.7 contrast=40.8 gaussian_noise=31.9  253s
+SHIFT_DONE

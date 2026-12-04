@@ -1,0 +1,12 @@
+{
+  "valid_records": {
+    "audit_lab": "valid",
+    "audit_ade_b5": "valid"
+  },
+  "broken_records": {
+    "verdict misspelled": "REJECTED (correct)",
+    "missing recommendation": "REJECTED (correct)",
+    "stage1 missing disagreement": "REJECTED (correct)",
+    "no candidates": "REJECTED (correct)"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": "warehouse lab v3, discovery mode: phase 11 matched-seed repairs",
+  "model_type": "lab",
+  "num_classes": 7,
+  "dataset": {
+    "type": "lab",
+    "root": "data/lab3",
+    "split": "corrABC_val",
+    "n": 120
+  },
+  "reference": {
+    "id": "REF",
+    "base": "zoo3_b2_decor_train_s1",
+    "description": "SegFormer-B2"
+  },
+  "candidates": [
+    {
+      "id": "S1_s1",
+      "base": "zoo3_b0_corrABC_train_s1",
+      "description": "SegFormer-B0 trained on the team's data (seed 1)"
+    },
+    {
+      "id": "S5_s1",
+      "base": "cfd_S5_cf_found",
+      "description": "B0, phase 8 CFD from scratch (seed 1)"
+    },
+    {
+      "id": "P3_s1",
+      "base": "p11_P3_warm_self_s1",
+      "description": "B0, CFD warm repair of S1_s1, self-anchored"
+    },
+    {
+      "id": "S1_s2",
+      "base": "zoo3_b0_corrABC_train_s2",
+      "description": "SegFormer-B0 trained on the team's data (seed 2)"
+    },
+    {
+      "id": "S5_s2",
+      "base": "cfd_S5_s2",
+      "description": "B0, phase 8 CFD from scratch (seed 2)"
+    },
+    {
+      "id": "P3_s2",
+      "base": "p11_P3_warm_self_s2",
+      "description": "B0, CFD warm repair of S1_s2, self-anchored"
+    },
+    {
+      "id": "S1_s3",
+      "base": "zoo3_b0_corrABC_train_s3",
+      "description": "SegFormer-B0 trained on the team's data (seed 3)"
+    },
+    {
+      "id": "S5_s3",
+      "base": "cfd_S5_s3",
+      "description": "B0, phase 8 CFD from scratch (seed 3)"
+    },
+    {
+      "id": "P3_s3",
+      "base": "p11_P3_warm_self_s3",
+      "description": "B0, CFD warm repair of S1_s3, self-anchored"
+    },
+    {
+      "id": "S1_s4",
+      "base": "zoo3_b0_corrABC_train_s4",
+      "description": "SegFormer-B0 trained on the team's data (seed 4)"
+    },
+    {
+      "id": "S5_s4",
+      "base": "cfd_S5_s4",
+      "description": "B0, phase 8 CFD from scratch (seed 4)"
+    },
+    {
+      "id": "P3_s4",
+      "base": "p11_P3_warm_self_s4",
+      "description": "B0, CFD warm repair of S1_s4, self-anchored"
+    },
+    {
+      "id": "S1_s5",
+      "base": "zoo3_b0_corrABC_train_s5",
+      "description": "SegFormer-B0 trained on the team's data (seed 5)"
+    },
+    {
+      "id": "S5_s5",
+      "base": "cfd_S5_s5",
+      "description": "B0, phase 8 CFD from scratch (seed 5)"
+    },
+    {
+      "id": "P3_s5",
+      "base": "p11_P3_warm_self_s5",
+      "description": "B0, CFD warm repair of S1_s5, self-anchored"
+    },
+    {
+      "id": "AUG_s1",
+      "base": "p11_P4_aug_warm_s1",
+      "description": "B0, edited-image augmentation only (seed 1)"
+    }
+  ],
+  "factors": [],
+  "discover": {
+    "K": 24
+  },
+  "skip_classes": [
+    1,
+    2
+  ],
+  "class_names": {
+    "1": "floor",
+    "2": "structure",
+    "3": "goods",
+    "4": "cart",
+    "5": "person",
+    "6": "forklift"
+  },
+  "thresholds": {
+    "acc_margin": 2.0,
+    "dis_max": 0.05,
+    "delta": 0.03,
+    "min_regions": 15,
+    "n_boot": 1000
+  }
+}

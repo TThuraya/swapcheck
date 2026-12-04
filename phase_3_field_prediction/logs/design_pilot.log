@@ -1,0 +1,5 @@
+b5_ref       clean=47.8 fog=45.0 frost=25.3 snow=29.2 brightness=46.7 contrast=46.6 gaussian_noise=34.2  100s
+b5_p30       clean=46.4 fog=43.7 frost=23.1 snow=25.8 brightness=44.7 contrast=44.0 gaussian_noise=31.3  102s
+b0           clean=33.1 fog=26.0 frost=11.8 snow=12.5 brightness=31.3 contrast=29.2 gaussian_noise=12.8  32s
+b2_ref       clean=43.4 fog=40.8 frost=21.7 snow=25.0 brightness=42.3 contrast=43.0 gaussian_noise=29.9  54s
+b2_p30       clean=43.2 fog=39.1 frost=20.8 snow=20.8 brightness=41.5 contrast=42.0 gaussian_noise=28.0  54s

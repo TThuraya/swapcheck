@@ -1,0 +1,11 @@
+figure,script,commit,data_hash,created,description
+phase_4_known_answer_lab/visual_evidence/counterfactual_quadruples_smoke.png,scripts/phase4_lab_qa.py,41a6c53+dirty,cba3ab63e5f865b4,2026-10-10T09:13:42,"Two lab scenes rendered four ways at one pose, with class masks"
+phase_4_known_answer_lab/visual_evidence/training_scenes_smoke.png,scripts/phase4_lab_qa.py,41a6c53+dirty,24a447a98140fdbf,2026-10-10T09:13:42,Decorrelated and correlated lab training scenes with masks
+phase_4_known_answer_lab/visual_evidence/counterfactual_quadruples_full.png,scripts/phase4_lab_qa.py,41a6c53+dirty,0785db2d810be8c9,2026-10-10T09:32:45,"Two lab scenes rendered four ways at one pose, with class masks"
+phase_4_known_answer_lab/visual_evidence/training_scenes_full.png,scripts/phase4_lab_qa.py,41a6c53+dirty,e3b0c44298fc1c14,2026-10-10T09:32:45,Decorrelated and correlated lab training scenes with masks
+phase_4_known_answer_lab/visual_evidence/counterfactual_quadruples_lab2.png,scripts/phase4_lab_qa.py,cd0911c+dirty,c27aadd07717896b,2026-10-10T11:20:59,"Two lab scenes rendered four ways at one pose, with class masks"
+phase_4_known_answer_lab/visual_evidence/training_scenes_lab2.png,scripts/phase4_lab_qa.py,cd0911c+dirty,e3b0c44298fc1c14,2026-10-10T11:20:59,Decorrelated and correlated lab training scenes with masks
+phase_4_known_answer_lab/figures/fig4_1_q1_inpaint_vs_exact.png,scripts/phase4_figures.py,f543893+dirty,fb6016eb26a1fa38,2026-10-10T13:18:52,Per scene: inpainted vs exact candidate-minus-reference reliance (object and cue)
+phase_4_known_answer_lab/figures/fig4_2_verdict_matrix.png,scripts/phase4_figures.py,f543893+dirty,fb6016eb26a1fa38,2026-10-10T13:18:53,"Every candidate's verdict under four rules, against exact-counterfactual truth"
+phase_4_known_answer_lab/figures/fig4_3_deployment_outcome.png,scripts/phase4_figures.py,f543893+dirty,fb6016eb26a1fa38,2026-10-10T13:18:53,"Validation accuracy gap vs cart IoU gap on decorrelated data, by truth label"
+phase_4_known_answer_lab/visual_evidence/m08_cue_dependence.png,scripts/phase4_visual_evidence.py,f543893+dirty,cb7a46773047ec77,2026-10-10T13:19:13,M08 vs reference on exact counterfactual pairs (3 scenes with the largest cue dependence)

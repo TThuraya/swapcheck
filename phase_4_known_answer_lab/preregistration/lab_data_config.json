@@ -1,0 +1,7 @@
+{"out_root": "/Users/thurayaalzubaidi/swapcheck/data/lab",
+ "jobs": [{"name": "design_cf", "mode": "test_cf", "n": 120, "seed_base": 6000000},
+          {"name": "decor_train", "mode": "decor", "n": 3000, "seed_base": 1000000},
+          {"name": "corr_train", "mode": "corr", "n": 3000, "seed_base": 2000000},
+          {"name": "decor_val", "mode": "decor", "n": 400, "seed_base": 3000000},
+          {"name": "corr_val", "mode": "corr", "n": 400, "seed_base": 4000000},
+          {"name": "test_cf", "mode": "test_cf", "n": 500, "seed_base": 5000000}]}

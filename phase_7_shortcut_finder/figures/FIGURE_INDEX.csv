@@ -1,0 +1,4 @@
+figure,script,commit,data_hash,created,description
+phase_7_shortcut_finder/figures/fig7_1_truth_vs_discovery.png,scripts/phase7_figures.py,1cf8dac+dirty,c274bb0cf9e55d5c,2026-10-11T04:34:49,Per candidate and factor: exact cue reliance (truth) and whether ShortcutFinder flagged it in the top 3
+phase_7_shortcut_finder/figures/fig7_2_ranked_cells.png,scripts/phase7_figures.py,1cf8dac+dirty,c274bb0cf9e55d5c,2026-10-11T04:34:50,"Top five (concept, class) cells for six candidates, coloured by concept"
+phase_7_shortcut_finder/visual_evidence/concept_gallery.png,scripts/phase7_figures.py,1cf8dac+dirty,35cd5c6b2731a887,2026-10-11T04:34:52,"Six example pieces for each of the cue concepts (7, 4 = A; 14 = B; 5 = C) and the stray concept 15"

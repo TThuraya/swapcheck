@@ -1,0 +1,66 @@
+b5_ref       mIoU 49.56  0.163s/img  300s
+b5_sham      mIoU 49.62  0.165s/img  303s
+b2_ref       mIoU 45.79  0.072s/img  131s
+b2_sham      mIoU 45.91  0.075s/img  136s
+b5_fp16      mIoU 49.56  0.154s/img  284s
+b5_w8        mIoU 49.55  0.164s/img  301s
+b5_w8a8      mIoU 49.38  0.287s/img  522s
+b5_w4g128    mIoU 46.93  0.163s/img  300s
+b5_w4g32     mIoU 47.76  0.162s/img  297s
+b5_p20       mIoU 49.74  0.163s/img  300s
+b5_p30       mIoU 48.47  0.164s/img  302s
+b5_p50       mIoU 35.84  0.164s/img  302s
+b5_r512      mIoU 48.11  0.105s/img  193s
+b5_r384      mIoU 45.06  0.075s/img  140s
+Traceback (most recent call last):
+  File "/opt/anaconda3/lib/python3.12/site-packages/transformers/utils/hub.py", line 479, in cached_files
+    hf_hub_download(
+  File "/opt/anaconda3/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1007, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1114, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "/opt/anaconda3/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1646, in _raise_on_head_call_error
+    raise LocalEntryNotFoundError(
+huggingface_hub.errors.LocalEntryNotFoundError: Cannot find the requested files in the disk cache and outgoing traffic has been disabled. To enable hf.co look-ups and downloads online, set 'local_files_only' to False.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/thurayaalzubaidi/swapcheck/scripts/run_eval.py", line 161, in <module>
+    main()
+  File "/Users/thurayaalzubaidi/swapcheck/scripts/run_eval.py", line 149, in main
+    seg = build_candidate(spec)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thurayaalzubaidi/swapcheck/swapcheck/models.py", line 143, in build_candidate
+    m, size = load_base(spec["arch"])
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thurayaalzubaidi/swapcheck/swapcheck/models.py", line 87, in load_base
+    m = SegformerForSemanticSegmentation.from_pretrained(ckpt).eval().to(DEVICE)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4843, in from_pretrained
+    config, model_kwargs = cls.config_class.from_pretrained(
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/transformers/configuration_utils.py", line 622, in from_pretrained
+    config_dict, kwargs = cls.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/transformers/configuration_utils.py", line 662, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/transformers/configuration_utils.py", line 721, in _get_config_dict
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/transformers/utils/hub.py", line 322, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/transformers/utils/hub.py", line 553, in cached_files
+    raise OSError(
+OSError: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+PHASE2_RUNS_DONE

@@ -1,0 +1,46 @@
+{
+  "models": {
+    "segformer-b0-ade": {
+      "hf_id": "nvidia/segformer-b0-finetuned-ade-512-512",
+      "revision": "489d5cd81a0b59fab9b7ea758d3548ebe99677da",
+      "native_input": 512,
+      "license": "NVIDIA Source Code License for SegFormer (non-commercial research use)",
+      "trained_on": "ADE20K train (150 classes)"
+    },
+    "segformer-b1-ade": {
+      "hf_id": "nvidia/segformer-b1-finetuned-ade-512-512",
+      "revision": "a775b4f5dcb2179e57006dca0e268281306412ef",
+      "native_input": 512,
+      "license": "NVIDIA Source Code License for SegFormer (non-commercial research use)",
+      "trained_on": "ADE20K train (150 classes)"
+    },
+    "segformer-b2-ade": {
+      "hf_id": "nvidia/segformer-b2-finetuned-ade-512-512",
+      "revision": "de01bae28967510f9ddd496c60a969357195400c",
+      "native_input": 512,
+      "license": "NVIDIA Source Code License for SegFormer (non-commercial research use)",
+      "trained_on": "ADE20K train (150 classes)"
+    },
+    "segformer-b3-ade": {
+      "hf_id": "nvidia/segformer-b3-finetuned-ade-512-512",
+      "revision": "a820c29fc1e53723079d94ca0e09a14d2657fae6",
+      "native_input": 512,
+      "license": "NVIDIA Source Code License for SegFormer (non-commercial research use)",
+      "trained_on": "ADE20K train (150 classes)"
+    },
+    "segformer-b4-ade": {
+      "hf_id": "nvidia/segformer-b4-finetuned-ade-512-512",
+      "revision": "2641fd1e2893964d8d473d8cf65a906cb0bff071",
+      "native_input": 512,
+      "license": "NVIDIA Source Code License for SegFormer (non-commercial research use)",
+      "trained_on": "ADE20K train (150 classes)"
+    },
+    "segformer-b5-ade": {
+      "hf_id": "nvidia/segformer-b5-finetuned-ade-640-640",
+      "revision": "739f5d4692954e4a185eac280dec1ba5a7d52f1d",
+      "native_input": 640,
+      "license": "NVIDIA Source Code License for SegFormer (non-commercial research use)",
+      "trained_on": "ADE20K train (150 classes)"
+    }
+  }
+}

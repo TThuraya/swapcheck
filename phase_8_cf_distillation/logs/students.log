@@ -1,0 +1,44 @@
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:135: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["ce"].append(float(ce)); parts["kd"].append(float(kd))
+cfd_S2_kd ep0 ce 0.316 cf 0.0000 rm 0.0000 edits 0 val mIoU 88.5  448s
+cfd_S2_kd ep1 ce 0.095 cf 0.0000 rm 0.0000 edits 0 val mIoU 91.5  921s
+cfd_S2_kd ep2 ce 0.070 cf 0.0000 rm 0.0000 edits 0 val mIoU 92.6  1431s
+cfd_S2_kd ep3 ce 0.060 cf 0.0000 rm 0.0000 edits 0 val mIoU 93.0  1935s
+cfd_S2_kd ep4 ce 0.054 cf 0.0000 rm 0.0000 edits 0 val mIoU 93.4  2433s
+cfd_S2_kd ep5 ce 0.051 cf 0.0000 rm 0.0000 edits 0 val mIoU 93.6  2919s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:133: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+cfd_S3_cf_generic ep0 ce 0.322 cf 0.2934 rm 0.0112 edits 2987 val mIoU 87.7  744s
+cfd_S3_cf_generic ep1 ce 0.104 cf 0.0808 rm 0.0065 edits 2987 val mIoU 90.4  1241s
+cfd_S3_cf_generic ep2 ce 0.078 cf 0.0564 rm 0.0043 edits 2987 val mIoU 91.6  1684s
+cfd_S3_cf_generic ep3 ce 0.067 cf 0.0456 rm 0.0036 edits 2987 val mIoU 92.1  2137s
+cfd_S3_cf_generic ep4 ce 0.062 cf 0.0420 rm 0.0027 edits 2987 val mIoU 92.5  2598s
+cfd_S3_cf_generic ep5 ce 0.058 cf 0.0376 rm 0.0027 edits 2987 val mIoU 92.7  3043s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:133: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+cfd_S4_cf_named ep0 ce 0.316 cf 0.2961 rm 0.0040 edits 2736 val mIoU 88.1  744s
+cfd_S4_cf_named ep1 ce 0.100 cf 0.0815 rm 0.0024 edits 2736 val mIoU 90.7  1458s
+cfd_S4_cf_named ep2 ce 0.076 cf 0.0579 rm 0.0020 edits 2736 val mIoU 91.7  2177s
+cfd_S4_cf_named ep3 ce 0.066 cf 0.0479 rm 0.0017 edits 2736 val mIoU 92.2  3042s
+cfd_S4_cf_named ep4 ce 0.061 cf 0.0423 rm 0.0015 edits 2736 val mIoU 92.6  3899s
+cfd_S4_cf_named ep5 ce 0.058 cf 0.0395 rm 0.0013 edits 2736 val mIoU 92.6  4822s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:133: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+Traceback (most recent call last):
+  File "/Users/thurayaalzubaidi/swapcheck/lab/train_students.py", line 17, in <module>
+    subprocess.run(cmd, check=True)
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/anaconda3/bin/python3', '/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py', '--name', 'cfd_S5_cf_found', '--arch', 'b0', '--train', 'corrABC_train', '--val', 'corrABC_val', '--teacher', 'zoo3_b2_decor_train_s1', '--edits', 'discovered', '--seed', '1', '--concepts', '/Users/thurayaalzubaidi/swapcheck/phase_7_shortcut_finder/results/discovery/concept_model_Z04.pkl']' died with <Signals.SIGTERM: 15>.

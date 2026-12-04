@@ -1,0 +1,22 @@
+{
+  "scenes": 4,
+  "pose_identical": 4,
+  "max_outside_change_no_cart": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "cart_px_full": [
+    2717,
+    912,
+    1812,
+    7631
+  ],
+  "cue_visible_px": [
+    6642,
+    1866,
+    4685,
+    14107
+  ]
+}

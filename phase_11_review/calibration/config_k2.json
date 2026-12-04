@@ -1,0 +1,35 @@
+{
+ "out_root": "/Users/thurayaalzubaidi/swapcheck/data/lab4_calib_k2",
+ "jobs": [
+  {
+   "name": "calib",
+   "mode": "test_cf",
+   "n": 30,
+   "seed_base": 39000000,
+   "lighting": {
+    "luminosity": [
+     0.35,
+     0.65
+    ],
+    "fill_intensity": [
+     0.15,
+     0.45
+    ],
+    "fill_colour": [
+     [
+      0.95,
+      1.0
+     ],
+     [
+      0.78,
+      0.88
+     ],
+     [
+      0.55,
+      0.7
+     ]
+    ]
+   }
+  }
+ ]
+}

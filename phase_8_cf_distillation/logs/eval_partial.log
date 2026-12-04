@@ -1,0 +1,7 @@
+{'id': 'TEACHER', 'corr_val_miou': 95.41528097568722, 'decor_val_miou': 96.12027678146387, 'decor_cart_iou': 0.8883846966078667, 'decor_person_iou': 0.9619193685919916, 'decor_forklift_iou': 0.9690362552908628}
+{'id': 'S1_plain', 'corr_val_miou': 94.15973217483354, 'decor_val_miou': 92.88005090002338, 'decor_cart_iou': 0.7977657469910449, 'decor_person_iou': 0.9219345718729662, 'decor_forklift_iou': 0.9435995850006771}
+{'id': 'S2_kd', 'corr_val_miou': 93.56350071125323, 'decor_val_miou': 92.31632095881372, 'decor_cart_iou': 0.7844281452200771, 'decor_person_iou': 0.9154973706717701, 'decor_forklift_iou': 0.9380131179904867}
+{'id': 'S3_cf_generic', 'corr_val_miou': 92.6810825929373, 'decor_val_miou': 91.96721854573182, 'decor_cart_iou': 0.7894166469404663, 'decor_person_iou': 0.908123061914219, 'decor_forklift_iou': 0.9300953789738117}
+{'id': 'S4_cf_named', 'corr_val_miou': 92.57571991252607, 'decor_val_miou': 92.0760506693763, 'decor_cart_iou': 0.7994228781858143, 'decor_person_iou': 0.9083131104414388, 'decor_forklift_iou': 0.9281774184370913}
+not trained yet: S5_cf_found
+{'id': 'U_decor', 'corr_val_miou': 92.29413264126279, 'decor_val_miou': 93.4799538870721, 'decor_cart_iou': 0.8160530634276048, 'decor_person_iou': 0.9330143745548541, 'decor_forklift_iou': 0.9469033086413362}

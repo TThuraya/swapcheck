@@ -1,0 +1,75 @@
+{
+  "name": "warehouse lab v3, discovery mode (no factors named)",
+  "model_type": "lab",
+  "num_classes": 7,
+  "dataset": {
+    "type": "lab",
+    "root": "data/lab3",
+    "split": "corrABC_val",
+    "n": 120
+  },
+  "reference": {
+    "id": "REF",
+    "base": "zoo3_b2_decor_train_s1",
+    "description": "SegFormer-B2"
+  },
+  "candidates": [
+    {
+      "id": "S1_plain",
+      "base": "zoo3_b0_corrABC_train_s1",
+      "description": "SegFormer-B0 trained on the team's data"
+    },
+    {
+      "id": "S4_cf_named",
+      "base": "cfd_S4_cf_named",
+      "description": "SegFormer-B0, counterfactual distillation (named factors)"
+    },
+    {
+      "id": "S5_cf_found",
+      "base": "cfd_S5_cf_found",
+      "description": "SegFormer-B0, counterfactual distillation (discovered factors)"
+    },
+    {
+      "id": "Z06",
+      "base": "zoo3_b0_corrABC_train_s1",
+      "recipe": {
+        "w_bits": 4,
+        "w_group": 32
+      },
+      "description": "SegFormer-B0 int4"
+    },
+    {
+      "id": "Z07",
+      "base": "zoo3_b0_decor_train_s1",
+      "description": "SegFormer-B0 trained on decorrelated data"
+    },
+    {
+      "id": "Z10",
+      "base": "zoo3_b2_decor_train_s2",
+      "description": "SegFormer-B2, second seed"
+    }
+  ],
+  "factors": [],
+  "discover": {
+    "K": 24
+  },
+  "skip_classes": [
+    1,
+    2
+  ],
+  "class_names": {
+    "1": "floor",
+    "2": "structure",
+    "3": "goods",
+    "4": "cart",
+    "5": "person",
+    "6": "forklift"
+  },
+  "thresholds": {
+    "acc_margin": 2.0,
+    "dis_max": 0.05,
+    "delta": 0.03,
+    "min_regions": 15,
+    "n_boot": 1000
+  }
+}

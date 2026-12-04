@@ -1,0 +1,29 @@
+{
+  "frozen": "2026-10-10",
+  "files": {
+    "swapcheck/__init__.py": "1937923741a44b40305a47c3d59472cc40a6f0ed159f446741a3b95d2cb90504",
+    "swapcheck/candidates.py": "07940b7582e33fda2b8b4c10586d70b9424e617aafe2210839c64448bb3a6c61",
+    "swapcheck/corruptions.py": "2aed5d0c6ad8e5a5b1ac37644fc1d6782dcf6eb0c6e6cfc9c400585ef0c44857",
+    "swapcheck/data.py": "60996aa38097c129d299a7def1f5c05d9a7560a7129e1a7e0c2957c71eb5db50",
+    "swapcheck/interventions.py": "4331c136121d1c52c585c6f7d5cb73f81496f4250ec4554db69e73378ce6e468",
+    "swapcheck/metrics.py": "46b49b6e27dab5110e340e910176d695c5938383e3da1b575f91bba5d9ef3ce0",
+    "swapcheck/models.py": "b4a75b412077f3d6c214c20b96a1bd2884ec70cf7425950f6206ee3fda35828a",
+    "swapcheck/plotstyle.py": "0e4d73e532145c888dd261de223ef3638f4e789762e08ef4ed22d6fed5f41cc5",
+    "swapcheck/provenance.py": "bb91d9f89cbc7d71e83d9d9db27265bad65a77855bc2921240b7aba3ff25c97a",
+    "swapcheck/reliance.py": "f0e87048f678c92717273882e726f14a9690510e7457cea183dcb2b9b6c13aec",
+    "swapcheck/splits.py": "5178042ec1926625572b267070514efc4fa6d6c067a5e5c8424d1a60eae4e5fa",
+    "lab/lab_eval.py": "d82843133541604cddf727f2a0d6b8ed9b2d4ba1faedbcceb3638cdf64a6b0d5",
+    "lab/mps_patch.py": "9249ef16ffdb4ccb83e6028236680da14e8a24080285a40af160f916a5315e5e",
+    "lab/train_lab_model.py": "8a43f84cd44339ec500be24a78cb16db4b8c98225f0892e5fb7bfbee94e735b1",
+    "lab/train_zoo.py": "2087cc3ea3f2075cd2abf2c7c282f4de19e4f67fc9f64cab1d24d0b33e41e09a",
+    "lab/webots/controllers/lab_capture/lab_capture.py": "5df4552ccea8bbbbaac41a6c3629fea9eb3b8af4edc705ab21315b4b703a11eb",
+    "lab/webots/worlds/lab_counterfactual.wbt": "6c92cb0b4dc6c85ac1e905c5f139a04ff0402b4aa1f1edda6945c91dd0ead442",
+    "scripts/phase4_verdicts.py": "37bc19e5348a7ad77d2bea049fe7e132c73685f1f98bde2f7d1efe65f14a993c",
+    "scripts/phase4_truth.py": "2c4ef4e7043c33275af1dd1157c81cab7f9fe16e109f44bdacc4d5ca5de4eaf5",
+    "phase_4_known_answer_lab/preregistration/lab2_data_config.json": "7ed78d3b7e8a01b910de961f8615368bc23b464f25e3a1b6b40db1a696c45bf4",
+    "phase_4_known_answer_lab/preregistration/lab_data_config.json": "9b44504998d06b947420b2b9c04e6eaf7e9a0b10aa67cd49d40538a1135b5f08",
+    "phase_4_known_answer_lab/preregistration/thresholds.json": "fdc4c592c503018e3433a965246aa2dc51c56613470a1c90b71321e862ca4390",
+    "phase_4_known_answer_lab/preregistration/zoo.json": "098d5a298584caf709d20ed532bb656184685f7062a9f0d7e9b7553b64316d30",
+    "phase_4_known_answer_lab/preregistration/PREREGISTRATION.md": "911cc9dab9174d1c800a7bb150adf48b9092eebf09500d32b6881d06f18042fe"
+  }
+}

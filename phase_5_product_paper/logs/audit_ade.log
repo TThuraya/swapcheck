@@ -1,0 +1,17 @@
+300 validation images
+b0     DON'T SWAP           gap -12.44 dis 0.161 triggers 0 size x0.04  10s
+b1     DON'T SWAP           gap -10.28 dis 0.142 triggers 0 size x0.16  11s
+b2     DON'T SWAP           gap -2.75 dis 0.114 triggers 0 size x0.32  23s
+b3     DON'T SWAP           gap -7.02 dis 0.131 triggers 0 size x0.56  27s
+b4     DON'T SWAP           gap -1.27 dis 0.096 triggers 0 size x0.76  32s
+b5_fp16 SWAP                 gap +0.00 dis 0.000 triggers 0 size x0.50  50s
+b5_w8  SWAP                 gap -0.02 dis 0.003 triggers 0 size x0.25  53s
+b5_w8a8 SWAP                 gap -0.31 dis 0.011 triggers 0 size x0.25  89s
+b5_w4g128 DON'T SWAP           gap -3.02 dis 0.063 triggers 0 size x0.10  52s
+b5_w4g32 DON'T SWAP           gap -2.08 dis 0.053 triggers 0 size x0.11  52s
+b5_p20 SWAP                 gap +0.13 dis 0.023 triggers 0 size x0.80  54s
+b5_p30 DON'T SWAP           gap -1.55 dis 0.051 triggers 0 size x0.70  53s
+b5_p50 DON'T SWAP           gap -11.91 dis 0.178 triggers 0 size x0.50  54s
+b5_r512 DON'T SWAP           gap -1.49 dis 0.052 triggers 0 size x1.00  36s
+b5_r384 DON'T SWAP           gap -4.86 dis 0.089 triggers 0 size x1.00  27s
+done in 12.9 min · smallest SWAP: b5_w8 · record sha256 222cf72685699b2b

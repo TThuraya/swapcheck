@@ -1,0 +1,17 @@
+case,parameter,v_base,v_low,v_high
+"B0 shortcut, new site",mu,2.1,2.05,2.05
+"B0 shortcut, new site",a_max_mps2,2.1,1.55,2.5
+"B0 shortcut, new site",t_act_s,2.1,2.2,1.95
+"B0 shortcut, new site",d_standoff_m,2.1,2.1,1.95
+"B0 shortcut, new site",f_cam_hz,2.1,2,2.2
+"B0 shortcut, new site",throughput_gmacps,2.1,2.05,2.1
+"B0 shortcut, new site",k_confirm,2.1,2.15,1.95
+"B0 shortcut, new site",rho_frame,2.1,2.3,1.95
+"B2 reference, home site",mu,2.25,2.25,2.2
+"B2 reference, home site",a_max_mps2,2.25,1.7,2.6
+"B2 reference, home site",t_act_s,2.25,2.3,2.15
+"B2 reference, home site",d_standoff_m,2.25,2.3,2.15
+"B2 reference, home site",f_cam_hz,2.25,2.2,2.25
+"B2 reference, home site",throughput_gmacps,2.25,1.65,2.35
+"B2 reference, home site",k_confirm,2.25,2.4,2.15
+"B2 reference, home site",rho_frame,2.25,2.5,2.1

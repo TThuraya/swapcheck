@@ -1,0 +1,78 @@
+{
+ "out_root": "/Users/thurayaalzubaidi/swapcheck/data/lab4_L39",
+ "jobs": [
+  {
+   "name": "scorr_train",
+   "mode": "corr",
+   "active": [
+    "A"
+   ],
+   "n": 3000,
+   "seed_base": 32000000
+  },
+  {
+   "name": "scorr_val",
+   "mode": "corr",
+   "active": [
+    "A"
+   ],
+   "n": 400,
+   "seed_base": 33000000,
+   "cue_masks": true,
+   "lighting": {
+    "luminosity": [
+     0.35,
+     0.65
+    ],
+    "fill_intensity": [
+     0.15,
+     0.45
+    ],
+    "fill_colour": [
+     [
+      0.95,
+      1.0
+     ],
+     [
+      0.78,
+      0.88
+     ],
+     [
+      0.55,
+      0.7
+     ]
+    ]
+   }
+  },
+  {
+   "name": "stest_cf",
+   "mode": "test_cf",
+   "n": 600,
+   "seed_base": 35000000,
+   "lighting": {
+    "luminosity": [
+     0.35,
+     0.65
+    ],
+    "fill_intensity": [
+     0.15,
+     0.45
+    ],
+    "fill_colour": [
+     [
+      0.95,
+      1.0
+     ],
+     [
+      0.78,
+      0.88
+     ],
+     [
+      0.55,
+      0.7
+     ]
+    ]
+   }
+  }
+ ]
+}

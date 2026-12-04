@@ -1,0 +1,1 @@
+{"benign_dCR": 0.02, "max_corr_miou_drop": 1.0, "delta": 0.03, "min_regions": 15, "n_boot": 2000}

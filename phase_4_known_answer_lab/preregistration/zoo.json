@@ -1,0 +1,16 @@
+{"reference": {"id": "REF", "arch": "b2", "train": "decor_train", "seed": 1, "recipe": {}},
+ "candidates": [
+  {"id": "M01", "arch": "b0", "train": "corr_train",  "seed": 1, "recipe": {}},
+  {"id": "M02", "arch": "b0", "train": "decor_train", "seed": 1, "recipe": {}},
+  {"id": "M03", "arch": "b1", "train": "decor_train", "seed": 1, "recipe": {}},
+  {"id": "M04", "arch": "b0", "train": "decor_train", "seed": 2, "recipe": {}},
+  {"id": "M05", "arch": "b0", "train": "corr_train",  "seed": 2, "recipe": {}},
+  {"id": "M06", "arch": "b2", "train": "decor_train", "seed": 1, "recipe": {"sparsity": 0.3}},
+  {"id": "M07", "arch": "b0", "train": "decor_train", "seed": 3, "recipe": {}},
+  {"id": "M08", "arch": "b1", "train": "corr_train",  "seed": 1, "recipe": {}},
+  {"id": "M09", "arch": "b0", "train": "decor_train", "seed": 1, "recipe": {"w_bits": 4, "w_group": 32}},
+  {"id": "M10", "arch": "b2", "train": "decor_train", "seed": 2, "recipe": {}},
+  {"id": "M11", "arch": "b0", "train": "corr_train",  "seed": 1, "recipe": {"w_bits": 4, "w_group": 32}},
+  {"id": "M12", "arch": "b0", "train": "decor_train", "seed": 1, "recipe": {"sparsity": 0.3}}
+ ],
+ "note": "4 of 12 candidates are trained on the correlated set (planted cue); 8 are not. Planted status is decided by exact counterfactuals, not by this file, and is computed only after the verdicts are committed."}

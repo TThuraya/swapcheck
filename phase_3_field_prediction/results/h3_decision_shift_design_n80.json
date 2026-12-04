@@ -1,0 +1,58 @@
+{
+  "n_candidates": 3,
+  "n_class_units": 44,
+  "primary": {
+    "B_partial_rho_dir_obj_weather": {
+      "est": -0.22680565267359065,
+      "lo": -0.4632891158692888,
+      "hi": -0.16013901519714077
+    }
+  },
+  "secondary": {
+    "B_partial_rho_dir_ctx_weather": {
+      "est": 0.21554835481016432,
+      "lo": -0.08911474055017925,
+      "hi": 0.2942876941640804
+    },
+    "B_partial_rho_magnitude_weather": {
+      "est": 0.46126652124195017,
+      "lo": -0.016232644779651716,
+      "hi": 0.6627890287852994
+    },
+    "B_spearman_dir_obj_weather": {
+      "est": -0.17110641296687806,
+      "lo": -0.4205882352941177,
+      "hi": -0.10630504927182349
+    },
+    "B_spearman_dir_ctx_weather": {
+      "est": 0.24411557434813247,
+      "lo": -0.075,
+      "hi": 0.28462147190714854
+    },
+    "B_spearman_magnitude_weather": {
+      "est": 0.45440451021846373,
+      "lo": 0.1558823529411765,
+      "hi": 0.6285714285714284
+    },
+    "B_spearman_disagreement_weather": {
+      "est": 0.08823114869626496,
+      "lo": -0.5604395604395606,
+      "hi": 0.19981535214982854
+    },
+    "B_spearman_acc_loss_weather": {
+      "est": 0.18646934460887948,
+      "lo": -0.3529411764705883,
+      "hi": 0.2558772393982916
+    },
+    "A_n_fail": 2,
+    "A_auroc_dir_obj": 1.0,
+    "A_auroc_dir_ctx": 1.0,
+    "A_auroc_magnitude": 1.0,
+    "A_auroc_disagreement": 1.0,
+    "A_auroc_acc_loss": 1.0,
+    "A_partial_rho_dir_obj_weather": -0.49999999999999967,
+    "A_partial_rho_dir_ctx_weather": -0.49999999999999967,
+    "A_partial_rho_magnitude_weather": -0.49999999999999967
+  },
+  "h3_verdict": "CONFIRMED (more object->context shift predicts LESS excess loss)"
+}

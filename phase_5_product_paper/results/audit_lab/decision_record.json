@@ -1,0 +1,2911 @@
+{
+  "swapcheck_version": "1.0.0",
+  "created": "2026-10-10T13:39:40",
+  "audit": "warehouse lab (Webots), cart near floor markings",
+  "dataset": {
+    "type": "lab",
+    "root": "data/lab2",
+    "split": "corr_val"
+  },
+  "reference": {
+    "id": "REF",
+    "base": "zoo_b2_decor_train_s1",
+    "description": "SegFormer-B2",
+    "stage1": {
+      "miou": 96.02098780921247,
+      "disagreement": 0.0
+    },
+    "savings": {
+      "params_m": 27.352007,
+      "nonzero_params_m": 27.352007,
+      "weight_bits": 32.0,
+      "nominal_size_mb": 104.33962631225586,
+      "gmacs": 16.9393152
+    }
+  },
+  "factors": [
+    {
+      "name": "magenta floor marking",
+      "rule": "magenta",
+      "on_class": 1
+    },
+    {
+      "name": "yellow floor marking",
+      "rule": "yellow",
+      "on_class": 1
+    }
+  ],
+  "thresholds": {
+    "acc_margin": 2.0,
+    "dis_max": 0.05,
+    "delta": 0.03,
+    "min_regions": 15,
+    "n_boot": 2000
+  },
+  "controls": {
+    "sham_triggers": []
+  },
+  "candidates": [
+    {
+      "id": "M01",
+      "description": "SegFormer-B0",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "relies more than the reference on the magenta floor marking to recognise cart (+0.082 drop in confidence when it is removed; CI lower bound +0.066)"
+      ],
+      "stage1": {
+        "miou": 94.19120655976334,
+        "miou_gap": -1.8297812494491268,
+        "disagreement": 0.00794228515625
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.00018924758547828312,
+            "lo": -0.0001986639130683172,
+            "hi": 0.0005926545886766342
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 0.0004200481233142671,
+            "lo": 0.00017684499422709147,
+            "hi": 0.0006720603221938721
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.0023136025125330144,
+            "lo": -0.0036645106293938376,
+            "hi": -0.0010802685130726214
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.0009017429568550804,
+            "lo": -0.0019176894561810927,
+            "hi": 5.453107031908125e-06
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": 0.09059168129843452,
+            "lo": 0.08358353606619388,
+            "hi": 0.09716986369328447
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": 0.07303808692697923,
+            "lo": 0.06575991344957385,
+            "hi": 0.08023348080896024
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.006823281447092692,
+            "lo": -0.009183490773042044,
+            "hi": -0.004551973276668127
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.0055076248115963405,
+            "lo": -0.008170123977793589,
+            "hi": -0.002998020003239314
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.0023908449543846976,
+            "lo": -0.004363798350095749,
+            "hi": -0.001075152721669939
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.0017151600784725612,
+            "lo": -0.002952144046624502,
+            "hi": -0.000747266660133998
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": 8.023033539454143e-05,
+            "lo": -3.9274183412392936e-05,
+            "hi": 0.00018849124511082958
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 9.416540463765462e-05,
+            "lo": -1.2985741098721821e-06,
+            "hi": 0.00019283636162678401
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": -0.0015258046332746744,
+            "lo": -0.002303712089945163,
+            "hi": -0.0007999640026514144
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": -0.000714900918186657,
+            "lo": -0.0014347445397149949,
+            "hi": -8.582062575788754e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": 0.0011262757152152461,
+            "lo": -0.0022359530269766654,
+            "hi": 0.004168735590227487
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.007281134414939241,
+            "lo": -0.01116209619538078,
+            "hi": -0.0035230149395306036
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.0035649041334788003,
+            "lo": -0.005701149296429422,
+            "hi": -0.0017650778508848614
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.0035552597708172267,
+            "lo": -0.0054910478078656726,
+            "hi": -0.0018502670857641432
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": 0.00023665239936427067,
+            "lo": -0.0002679875806758278,
+            "hi": 0.0007284827138248243
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": 0.0003020920251545153,
+            "lo": -0.0005003790322102999,
+            "hi": 0.001307655086642817
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "est": 0.08181488411270688,
+            "lo": 0.06575991344957385
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [
+        {
+          "image": "000370",
+          "item": 0,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.6004554033279419,
+          "p_removed": 0.4998779296875,
+          "p_clean_ref": 0.5763716697692871,
+          "p_removed_ref": 0.7998493909835815
+        },
+        {
+          "image": "000355",
+          "item": 0,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.6186186671257019,
+          "p_removed": 0.5076402425765991,
+          "p_clean_ref": 0.6258482933044434,
+          "p_removed_ref": 0.8254449367523193
+        }
+      ],
+      "seconds": 23.240004777908325
+    },
+    {
+      "id": "M02",
+      "description": "SegFormer-B0",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -4.02 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 92.00039873141655,
+        "miou_gap": -4.020589077795918,
+        "disagreement": 0.009433203125
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.0004812138421194894,
+            "lo": 0.0001401073166302272,
+            "hi": 0.0008528737085206167
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 8.886484872727167e-05,
+            "lo": -0.0004515821735064189,
+            "hi": 0.0005359360859507604
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.0018128183755007658,
+            "lo": -0.0028281735696575857,
+            "hi": -0.0009187261218374429
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.0019014824520457874,
+            "lo": -0.0030581186305392873,
+            "hi": -0.0008376811851154676
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": -0.047370542301516654,
+            "lo": -0.052271041309612375,
+            "hi": -0.04273964498692288
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": -0.04647949440635135,
+            "lo": -0.05221654109512012,
+            "hi": -0.041054766257244156
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.0046558015876346165,
+            "lo": -0.00728044824467765,
+            "hi": -0.002191606163978577
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.0037126905388302272,
+            "lo": -0.006154175682200326,
+            "hi": -0.0016060414413611107
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.001571953296661377,
+            "lo": -0.0025989888442887197,
+            "hi": -0.0006602014932367539
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.0018466048770480687,
+            "lo": -0.0029965073698096805,
+            "hi": -0.0010037706957923044
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": 9.852151075998941e-06,
+            "lo": -0.00012353813896576565,
+            "hi": 0.00014195510496695833
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 1.798073450724284e-05,
+            "lo": -0.00016341637820005417,
+            "hi": 0.00018655105183521897
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": -0.0003685531435563924,
+            "lo": -0.001081836052952216,
+            "hi": 0.0002850433502028444
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": 0.0002705423227910485,
+            "lo": -0.00037678413163308824,
+            "hi": 0.0009006360589179196
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": -0.008252377117146327,
+            "lo": -0.011780143629072764,
+            "hi": -0.004799987051074066
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.007424281462610767,
+            "lo": -0.011388680946560545,
+            "hi": -0.003854211977573747
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.005216264062457615,
+            "lo": -0.008266551834013727,
+            "hi": -0.002597400959995061
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.004990653859244453,
+            "lo": -0.007954359509878687,
+            "hi": -0.002417612820863724
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": -0.0008426277261031302,
+            "lo": -0.0017012335752186023,
+            "hi": -0.00011770082147497896
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": -0.0008647504605745015,
+            "lo": -0.0013905200519059833,
+            "hi": -0.0003094110049699483
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [
+        {
+          "image": "000083",
+          "item": 0,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.7920388579368591,
+          "p_removed": 0.7753989100456238,
+          "p_clean_ref": 0.8421682715415955,
+          "p_removed_ref": 0.9071815013885498
+        },
+        {
+          "image": "000355",
+          "item": 1,
+          "cls": 4,
+          "factor": "yellow floor marking",
+          "p_clean": 0.38688257336616516,
+          "p_removed": 0.36635276675224304,
+          "p_clean_ref": 0.6258482933044434,
+          "p_removed_ref": 0.6511912941932678
+        }
+      ],
+      "seconds": 22.54966926574707
+    },
+    {
+      "id": "M03",
+      "description": "SegFormer-B1",
+      "verdict": "SWAP",
+      "reasons": [],
+      "stage1": {
+        "miou": 94.56490137344288,
+        "miou_gap": -1.456086435769592,
+        "disagreement": 0.005017545572916666
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.00043578091121855236,
+            "lo": 8.009516057514009e-06,
+            "hi": 0.0010249581365358253
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 0.0003981817336309524,
+            "lo": 0.000111391856556847,
+            "hi": 0.0007280520740009487
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.00019292343746532092,
+            "lo": -0.0006299178844148463,
+            "hi": 0.00020656913518905625
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.0009115294976667924,
+            "lo": -0.0014148948409340599,
+            "hi": -0.00041639787229624673
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": -0.01663781412919924,
+            "lo": -0.019977259691212286,
+            "hi": -0.013515881843891246
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": -0.012740692696386008,
+            "lo": -0.016286113544929995,
+            "hi": -0.009346396868304735
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.001031726598739624,
+            "lo": -0.000800792376200358,
+            "hi": 0.003028880887561372
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.00040328502655029297,
+            "lo": -0.0010548405349254607,
+            "hi": 0.0020319416291183882
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.00017298923598395454,
+            "lo": -0.0007473851243654887,
+            "hi": 0.0010926434563265906
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.001665317349963718,
+            "lo": -0.003491607473956214,
+            "hi": -0.00024320921964115667
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": -3.7694970766703286e-05,
+            "lo": -0.0001262585942943891,
+            "hi": 4.438019047180806e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 7.627407709757487e-05,
+            "lo": -3.0120648443698882e-05,
+            "hi": 0.00017060202856858568
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": -0.0010595421772450209,
+            "lo": -0.0016291949825937904,
+            "hi": -0.0005419651161886695
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": -0.0007834096572228841,
+            "lo": -0.001386164298783692,
+            "hi": -0.00025031661747821824
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": 0.000405405819749033,
+            "lo": -0.0017550986031247252,
+            "hi": 0.0025826419698459467
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.0007443731057577293,
+            "lo": -0.003018985980049858,
+            "hi": 0.0013967641405553124
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.0007165819406509399,
+            "lo": -0.0016358508004082574,
+            "hi": 6.09508405129113e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.0013677461279763116,
+            "lo": -0.002311458397242758,
+            "hi": -0.0005146641698148518
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": 1.1139794399863795e-05,
+            "lo": -0.0003792903925243177,
+            "hi": 0.0003438811553151982
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": -0.000244215915077611,
+            "lo": -0.00048597509923734163,
+            "hi": -2.883217836681472e-06
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 13.679047,
+        "nonzero_params_m": 13.679047,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 52.18142318725586,
+        "gmacs": 4.06345728
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.5001112715421577,
+        "gmacs_ratio": 0.23988320850184072
+      },
+      "examples": [
+        {
+          "image": "000141",
+          "item": 2,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.8184478878974915,
+          "p_removed": 0.9108636379241943,
+          "p_clean_ref": 0.6629320979118347,
+          "p_removed_ref": 0.8549546599388123
+        },
+        {
+          "image": "000303",
+          "item": 2,
+          "cls": 4,
+          "factor": "yellow floor marking",
+          "p_clean": 0.6082231998443604,
+          "p_removed": 0.5516116619110107,
+          "p_clean_ref": 0.6258898973464966,
+          "p_removed_ref": 0.6338625550270081
+        }
+      ],
+      "seconds": 23.223191022872925
+    },
+    {
+      "id": "M04",
+      "description": "SegFormer-B0",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -3.28 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 92.74577327999579,
+        "miou_gap": -3.275214529216683,
+        "disagreement": 0.007853157552083333
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.0006422911371503558,
+            "lo": 0.0003853308303015573,
+            "hi": 0.0009465000459126061
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 0.00016094957079206194,
+            "lo": -0.00038115573780877246,
+            "hi": 0.0006355508452370051
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.0021044362675059925,
+            "lo": -0.0032097976857965644,
+            "hi": -0.0010956595567139717
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.0015633718533949418,
+            "lo": -0.0027168457210063933,
+            "hi": -0.0004388122396035633
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": -0.061726055855043364,
+            "lo": -0.06809092372682195,
+            "hi": -0.05601080592603229
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": -0.05940962948773859,
+            "lo": -0.06581889887738564,
+            "hi": -0.053559119231972596
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.004993223481708103,
+            "lo": -0.0073082552187972594,
+            "hi": -0.0027509410348203465
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.0006985134548611111,
+            "lo": -0.0015393875539302826,
+            "hi": 0.002602140605449676
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.002599832084443834,
+            "lo": -0.0037993109888500637,
+            "hi": -0.001623998665147358
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.0030470722251468236,
+            "lo": -0.004761342290374968,
+            "hi": -0.001522797511683573
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": 0.0002766326069831848,
+            "lo": 0.00012699011713266373,
+            "hi": 0.00041861925274133677
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 0.0002440263827641805,
+            "lo": 0.00011367015540599822,
+            "hi": 0.00037042343368132906
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": -0.0012793743461813954,
+            "lo": -0.00202279347286094,
+            "hi": -0.0005689409225606288
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": -0.0011010833236107986,
+            "lo": -0.0018789525633947628,
+            "hi": -0.0003152230953139865
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": -0.007155909884575359,
+            "lo": -0.010775115736369979,
+            "hi": -0.003871334036135809
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.003503380541028923,
+            "lo": -0.007193609064850727,
+            "hi": -0.00029743662176851926
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.0036997745434443154,
+            "lo": -0.005502601257628865,
+            "hi": -0.0021076473510927662
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.002281041608916389,
+            "lo": -0.0038666122489505344,
+            "hi": -0.0007905671579970259
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": -0.001468830987026817,
+            "lo": -0.0022688525287728563,
+            "hi": -0.0007311293953343449
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": -0.0012677374639009174,
+            "lo": -0.0018098066511907077,
+            "hi": -0.0007434847323518053
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [
+        {
+          "image": "000242",
+          "item": 1,
+          "cls": 4,
+          "factor": "yellow floor marking",
+          "p_clean": 0.689591646194458,
+          "p_removed": 0.665648877620697,
+          "p_clean_ref": 0.7244585752487183,
+          "p_removed_ref": 0.7406649589538574
+        },
+        {
+          "image": "000333",
+          "item": 1,
+          "cls": 4,
+          "factor": "yellow floor marking",
+          "p_clean": 0.47708332538604736,
+          "p_removed": 0.4535384178161621,
+          "p_clean_ref": 0.7707992196083069,
+          "p_removed_ref": 0.7781102061271667
+        }
+      ],
+      "seconds": 22.613283157348633
+    },
+    {
+      "id": "M05",
+      "description": "SegFormer-B0",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.64 mIoU vs reference (limit -2.0)",
+        "relies more than the reference on the magenta floor marking to recognise cart (+0.099 drop in confidence when it is removed; CI lower bound +0.088)"
+      ],
+      "stage1": {
+        "miou": 93.38299422951003,
+        "miou_gap": -2.6379935797024388,
+        "disagreement": 0.00969326171875
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 5.43537594023205e-05,
+            "lo": -0.0002617241371245611,
+            "hi": 0.0003227827094850084
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": -0.0001552104949951172,
+            "lo": -0.0005555680819920131,
+            "hi": 0.00020333599476587185
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.0026750835505398836,
+            "lo": -0.00437232413075187,
+            "hi": -0.0010029732910069558
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.00146152756430886,
+            "lo": -0.003216257691383362,
+            "hi": 0.0001551213047721158
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": 0.1005243997849761,
+            "lo": 0.09275228652918822,
+            "hi": 0.10853755311323034
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": 0.09767114740957641,
+            "lo": 0.08847107336570117,
+            "hi": 0.10735014162845777
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.006548871596654256,
+            "lo": -0.009226766559812758,
+            "hi": -0.003929111692640516
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.005735410584343804,
+            "lo": -0.010987122274107404,
+            "hi": -0.0018120972646607305
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": -9.451972113715278e-05,
+            "lo": -0.0012723985645506117,
+            "hi": 0.0009959514770242887
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.0004991226726108127,
+            "lo": -0.0003379120594925351,
+            "hi": 0.0014422070648935094
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": 5.5789947509765625e-05,
+            "lo": -0.00011647585779428482,
+            "hi": 0.00020264567186435058
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": -1.2156864007314047e-05,
+            "lo": -0.00017001436402400334,
+            "hi": 0.0001433353871107101
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": -0.0006967498920857906,
+            "lo": -0.0013634264725999581,
+            "hi": -8.508603343562721e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": 1.3501989463018992e-05,
+            "lo": -0.0004998850680532909,
+            "hi": 0.0005153111492594082
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": -0.004607598292095035,
+            "lo": -0.008804948625867592,
+            "hi": -0.000453293679396534
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.0026425195639359885,
+            "lo": -0.005969405623787609,
+            "hi": 0.0007290655070676434
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.004505644241968791,
+            "lo": -0.006608562337027656,
+            "hi": -0.0025594820992814182
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.0030928783946567113,
+            "lo": -0.00488701355126169,
+            "hi": -0.0014885015785694134
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": -0.00044491416529605265,
+            "lo": -0.0009074673056602478,
+            "hi": -4.409488878752097e-06
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": -0.0003430561015480443,
+            "lo": -0.0007715658921944468,
+            "hi": 9.450786992123239e-05
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "est": 0.09909777359727626,
+            "lo": 0.08847107336570117
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [
+        {
+          "image": "000111",
+          "item": 1,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.6329430341720581,
+          "p_removed": 0.4948985278606415,
+          "p_clean_ref": 0.5931239724159241,
+          "p_removed_ref": 0.8719377517700195
+        },
+        {
+          "image": "000231",
+          "item": 1,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.4428936839103699,
+          "p_removed": 0.29290464520454407,
+          "p_clean_ref": 0.46585026383399963,
+          "p_removed_ref": 0.6539570689201355
+        }
+      ],
+      "seconds": 22.731311082839966
+    },
+    {
+      "id": "M06",
+      "description": "SegFormer-B2 \u00b7 pruned 30%",
+      "verdict": "SWAP",
+      "reasons": [],
+      "stage1": {
+        "miou": 95.13092539048897,
+        "miou_gap": -0.8900624187235024,
+        "disagreement": 0.00446103515625
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 9.151015962873186e-05,
+            "lo": -3.248282841273717e-05,
+            "hi": 0.00023527415025801878
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": -1.8250374566941035e-06,
+            "lo": -0.0002464383130981809,
+            "hi": 0.00024725887037458863
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": 0.00022200129248879172,
+            "lo": -6.883562965826554e-05,
+            "hi": 0.0005805097113956101
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": 0.00023270195180719549,
+            "lo": -5.274558609182184e-05,
+            "hi": 0.0005339767038822173
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": 0.010727456412130026,
+            "lo": 0.009199431312168445,
+            "hi": 0.012361065011353038
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": 0.012079586199231367,
+            "lo": 0.010439611839742628,
+            "hi": 0.013850210459619866
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.0013845728503333197,
+            "lo": -0.0020997891823450725,
+            "hi": -0.0006594957576857674
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.0010699033737182617,
+            "lo": -0.00182139053940773,
+            "hi": -0.00033219605684280394
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.0008669959174262153,
+            "lo": 0.00040479997793833417,
+            "hi": 0.001378608577781253
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.00027302569813198515,
+            "lo": -0.0004976584679550595,
+            "hi": 0.0008819376428922017
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": 1.6391277313232422e-06,
+            "lo": -7.634939004977545e-05,
+            "hi": 7.655421892801915e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 1.1498729387919108e-05,
+            "lo": -6.0350199540456136e-05,
+            "hi": 8.655674755573261e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": -0.0004040702201780819,
+            "lo": -0.0008282523022018491,
+            "hi": -4.134896758293363e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": -0.00047148558651171035,
+            "lo": -0.0008945986550922195,
+            "hi": -9.2494339563899e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": -0.0009515606824246199,
+            "lo": -0.001959607949969489,
+            "hi": 0.00012275781378399606
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.002341432777862975,
+            "lo": -0.0033390968205542536,
+            "hi": -0.0013131446969908709
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.00017645127243465849,
+            "lo": -0.0009164142111937206,
+            "hi": 0.00047964751720428427
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -2.4076965120103625e-05,
+            "lo": -0.0006537942422760857,
+            "hi": 0.0005826400385962592
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": -0.0003562004942643015,
+            "lo": -0.0009437847294305501,
+            "hi": 0.0003431138239408791
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": -0.00054485233206498,
+            "lo": -0.000931991950461739,
+            "hi": -0.0001555496140530243
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 27.352007,
+        "nonzero_params_m": 19.174551,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 73.14510726928711,
+        "gmacs": 16.9393152
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.701029032348522,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [
+        {
+          "image": "000303",
+          "item": 1,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.6078879833221436,
+          "p_removed": 0.6983231902122498,
+          "p_clean_ref": 0.6258898973464966,
+          "p_removed_ref": 0.8016597628593445
+        },
+        {
+          "image": "000370",
+          "item": 0,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.6027677059173584,
+          "p_removed": 0.7608972787857056,
+          "p_clean_ref": 0.5763716697692871,
+          "p_removed_ref": 0.7998493909835815
+        }
+      ],
+      "seconds": 51.76877522468567
+    },
+    {
+      "id": "M07",
+      "description": "SegFormer-B0",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -3.79 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 92.23550775961385,
+        "miou_gap": -3.7854800495986183,
+        "disagreement": 0.00889892578125
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.000580906867980957,
+            "lo": 0.0002030009315127418,
+            "hi": 0.0009620581354413711
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 0.00048278626941499256,
+            "lo": 0.00014082101129350206,
+            "hi": 0.000797720182509649
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.0020547471263191916,
+            "lo": -0.003115927129983902,
+            "hi": -0.0010008450936187404
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.0007868035273118452,
+            "lo": -0.001909493384036151,
+            "hi": 0.00032119417732412084
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": -0.06189423994335606,
+            "lo": -0.06753660562866147,
+            "hi": -0.05679035648545613
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": -0.06574825384380961,
+            "lo": -0.07122027971271701,
+            "hi": -0.06077459739922635
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.0035838517877790662,
+            "lo": -0.0059500977396965025,
+            "hi": -0.0013627744383282131
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.0024028486675686305,
+            "lo": -0.004986335751083162,
+            "hi": -8.432434664832272e-05
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.00101242462793986,
+            "lo": -0.001875944518380695,
+            "hi": -5.5324451790916474e-05
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.0020676586363050672,
+            "lo": -0.0035647743278079563,
+            "hi": -0.000736518949270249
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": 0.00016848991314570108,
+            "lo": 4.876187692085902e-05,
+            "hi": 0.0002870680764317512
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 9.953230619430542e-05,
+            "lo": -2.5671410063902537e-05,
+            "hi": 0.0002249974136551221
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": -0.002434628461265848,
+            "lo": -0.0036578747724729872,
+            "hi": -0.0013290536601007702
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": -0.0015350992510479594,
+            "lo": -0.002331293020619168,
+            "hi": -0.000781222326414927
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": -0.009283195993753785,
+            "lo": -0.012984324413138395,
+            "hi": -0.005813585954338479
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.011542747473583541,
+            "lo": -0.015569319555213332,
+            "hi": -0.007781725426792436
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.005856234166357253,
+            "lo": -0.008306012012892298,
+            "hi": -0.003785483953025608
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.004606475432713826,
+            "lo": -0.006967607016364733,
+            "hi": -0.002478961646556855
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": 0.00025551883797896534,
+            "lo": -0.0005541137958827772,
+            "hi": 0.0009967204771543802
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": -0.0007688371758711966,
+            "lo": -0.001376156116786756,
+            "hi": -0.00012754029349276933
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [
+        {
+          "image": "000242",
+          "item": 1,
+          "cls": 4,
+          "factor": "yellow floor marking",
+          "p_clean": 0.6625819206237793,
+          "p_removed": 0.6414684653282166,
+          "p_clean_ref": 0.7244585752487183,
+          "p_removed_ref": 0.7406649589538574
+        },
+        {
+          "image": "000116",
+          "item": 1,
+          "cls": 4,
+          "factor": "yellow floor marking",
+          "p_clean": 0.7030845284461975,
+          "p_removed": 0.6812275648117065,
+          "p_clean_ref": 0.8250166177749634,
+          "p_removed_ref": 0.8363423943519592
+        }
+      ],
+      "seconds": 22.57736897468567
+    },
+    {
+      "id": "M08",
+      "description": "SegFormer-B1",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "relies more than the reference on the magenta floor marking to recognise cart (+0.092 drop in confidence when it is removed; CI lower bound +0.071)"
+      ],
+      "stage1": {
+        "miou": 95.72660162257955,
+        "miou_gap": -0.29438618663292004,
+        "disagreement": 0.00526767578125
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.00040341275078909736,
+            "lo": 3.9751118137722924e-05,
+            "hi": 0.000886583753994533
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 0.0004782875378926595,
+            "lo": 9.616258598509289e-05,
+            "hi": 0.0009632896099771766
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.0008621925657445734,
+            "lo": -0.0015048167380419645,
+            "hi": -0.00029276823455637215
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.0021584277803247624,
+            "lo": -0.002939617444168438,
+            "hi": -0.0014663152261213826
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": 0.10587685047105849,
+            "lo": 0.09757274149953266,
+            "hi": 0.11463715231618696
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": 0.07845919276505393,
+            "lo": 0.07133903501443432,
+            "hi": 0.08616244363674215
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.002500043974982368,
+            "lo": -0.003799901157617569,
+            "hi": -0.001238988588253657
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.003266066312789917,
+            "lo": -0.004737603416045507,
+            "hi": -0.0018961543838183095
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.0004559622870551215,
+            "lo": -0.0018607787787914276,
+            "hi": 0.0006412209735976325
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.0003915495342678494,
+            "lo": -0.0014534237484137217,
+            "hi": 0.0005197535786363805
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": -1.5708307425181072e-05,
+            "lo": -8.313947667678197e-05,
+            "hi": 4.8880837857723136e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 3.346055746078491e-05,
+            "lo": -4.294036577145258e-05,
+            "hi": 0.00010448656976222984
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": -0.0011456973355499999,
+            "lo": -0.0017607685311564376,
+            "hi": -0.0005954452138948476
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": -0.0006957816603105693,
+            "lo": -0.0013378942060092139,
+            "hi": -0.00013068187325852892
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": 0.00032150445703687614,
+            "lo": -0.0015338990025680157,
+            "hi": 0.0022947134418860493
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.005571049518425371,
+            "lo": -0.00782641572409502,
+            "hi": -0.003278642101993774
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.0009869767559899224,
+            "lo": -0.0019029662013053893,
+            "hi": -0.0002273435807890365
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.0010741568273968166,
+            "lo": -0.0019788750757773715,
+            "hi": -0.00023048743605613858
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": 7.298431898418225e-05,
+            "lo": -0.00033540074762545137,
+            "hi": 0.0004097843640728999
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": 0.00022352682916741622,
+            "lo": -0.00012184287372388338,
+            "hi": 0.0006620003988868312
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "est": 0.0921680216180562,
+            "lo": 0.07133903501443432
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 13.679047,
+        "nonzero_params_m": 13.679047,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 52.18142318725586,
+        "gmacs": 4.06345728
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.5001112715421577,
+        "gmacs_ratio": 0.23988320850184072
+      },
+      "examples": [
+        {
+          "image": "000036",
+          "item": 0,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.46784454584121704,
+          "p_removed": 0.20326946675777435,
+          "p_clean_ref": 0.5265998840332031,
+          "p_removed_ref": 0.6827989816665649
+        },
+        {
+          "image": "000231",
+          "item": 1,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.4056466221809387,
+          "p_removed": 0.2589101493358612,
+          "p_clean_ref": 0.46585026383399963,
+          "p_removed_ref": 0.6539570689201355
+        }
+      ],
+      "seconds": 22.94151282310486
+    },
+    {
+      "id": "M09",
+      "description": "SegFormer-B0 \u00b7 int4 weights",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -13.30 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 82.72324979093031,
+        "miou_gap": -13.29773801828216,
+        "disagreement": 0.02841285807291667
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.002601158051263718,
+            "lo": 0.0011750769047510056,
+            "hi": 0.004317968799954366
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": -0.001735207580384754,
+            "lo": -0.004991285999615987,
+            "hi": 0.0004078537935302354
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.004578295621004972,
+            "lo": -0.00658077978275039,
+            "hi": -0.002581114809621465
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.0011626595800573176,
+            "lo": -0.003915192098780111,
+            "hi": 0.0023840541053902014
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": 0.006341651055711739,
+            "lo": 0.0005584831793822165,
+            "hi": 0.012153903434428223
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": 0.0016268162392474737,
+            "lo": -0.004139426926499753,
+            "hi": 0.007334440492435814
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.014251344733768039,
+            "lo": -0.02427887784110175,
+            "hi": -0.007139995776944694
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.007692380083931817,
+            "lo": -0.013221878972318437,
+            "hi": -0.0027186241414811894
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.020849734337793455,
+            "lo": -0.029477972459668912,
+            "hi": -0.011565293019844429
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.00010776892304420471,
+            "lo": -0.007658192970686489,
+            "hi": 0.007823987005071507
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": 0.0016782308618227642,
+            "lo": -4.4290597240130104e-05,
+            "hi": 0.004596793899933496
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": -0.0011322200298309326,
+            "lo": -0.005048270896077157,
+            "hi": 0.0012507632374763485
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": 0.0008165146416378399,
+            "lo": -0.0006114008625791896,
+            "hi": 0.0023980344176321978
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": 0.0015077774102489154,
+            "lo": -0.00019530287337681603,
+            "hi": 0.003491086284777829
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": -0.01202514684400079,
+            "lo": -0.017290531827251338,
+            "hi": -0.0070296519212216645
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.012173505219001344,
+            "lo": -0.017470196871784145,
+            "hi": -0.007364844609905225
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.003204433454407586,
+            "lo": -0.007544947498374515,
+            "hi": 0.001146337679690784
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.006472526325119866,
+            "lo": -0.011157916651831733,
+            "hi": -0.002519214484426717
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": -0.026286245960938304,
+            "lo": -0.03676045999715202,
+            "hi": -0.016891174920295415
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": -0.02914831983415704,
+            "lo": -0.040198914236144016,
+            "hi": -0.018497284109655183
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.198904,
+        "weight_bits": 4.0,
+        "nominal_size_mb": 1.5253562927246094,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.014619146594982957,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [
+        {
+          "image": "000083",
+          "item": 0,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.7674095630645752,
+          "p_removed": 0.6434136629104614,
+          "p_clean_ref": 0.8421682715415955,
+          "p_removed_ref": 0.9071815013885498
+        },
+        {
+          "image": "000141",
+          "item": 2,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.318525493144989,
+          "p_removed": 0.3258407711982727,
+          "p_clean_ref": 0.6629320979118347,
+          "p_removed_ref": 0.8549546599388123
+        }
+      ],
+      "seconds": 22.891759872436523
+    },
+    {
+      "id": "M10",
+      "description": "SegFormer-B2",
+      "verdict": "SWAP",
+      "reasons": [],
+      "stage1": {
+        "miou": 96.09660664468535,
+        "miou_gap": 0.07561883547288062,
+        "disagreement": 0.00162900390625
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.00024518512544177825,
+            "lo": 3.800824994132633e-05,
+            "hi": 0.0004764887548628307
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": -5.829334259033203e-05,
+            "lo": -0.00019993498211815246,
+            "hi": 9.087288663500831e-05
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.00014733997258273038,
+            "lo": -0.0003223028643564744,
+            "hi": 2.6482140476053253e-05
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.0005794725634834983,
+            "lo": -0.0008758778057315134,
+            "hi": -0.00032137731259519406
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": -0.0010340427552010905,
+            "lo": -0.002041316593177748,
+            "hi": -6.808569069043522e-05
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": -0.0019913530602471987,
+            "lo": -0.003012812192890754,
+            "hi": -0.0010455253820326645
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.0002683401107788086,
+            "lo": -2.1180013815561932e-05,
+            "hi": 0.0005646437406539914
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -5.368722809685601e-05,
+            "lo": -0.0003893189960055881,
+            "hi": 0.00031982072525554205
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.00047718485196431476,
+            "lo": -0.001167939437760247,
+            "hi": -1.1165688435236651e-05
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.0001286466916402181,
+            "lo": -0.0003538481891155243,
+            "hi": 0.0005357354879379272
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": -1.852462689081828e-05,
+            "lo": -5.986243486404419e-05,
+            "hi": 2.2271772225697823e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": -5.3763389587402344e-05,
+            "lo": -9.138404081265132e-05,
+            "hi": -1.5788525342941294e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": 0.00015896471542498422,
+            "lo": -7.8942826653402e-05,
+            "hi": 0.0004084180992481017
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": 0.00012274555093239224,
+            "lo": -8.499022270183242e-05,
+            "hi": 0.000331310913824136
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": -0.0002020808904530616,
+            "lo": -0.0008087942470385376,
+            "hi": 0.0004046246950519814
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.0003129738336168854,
+            "lo": -0.0011134042420200797,
+            "hi": 0.0004969666290549592
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": 3.295805719163683e-05,
+            "lo": -0.00020004018313354917,
+            "hi": 0.0002748668193817137
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.00012181533707512749,
+            "lo": -0.000323471509748035,
+            "hi": 8.960593905713775e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": -0.00020960757606907894,
+            "lo": -0.0004144790141206038,
+            "hi": -2.648900998266127e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": 3.8661454853258636e-05,
+            "lo": -0.00019946498306174027,
+            "hi": 0.00028636447693172247
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 27.352007,
+        "nonzero_params_m": 27.352007,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 104.33962631225586,
+        "gmacs": 16.9393152
+      },
+      "savings_vs_reference": {
+        "size_ratio": 1.0,
+        "gmacs_ratio": 1.0
+      },
+      "examples": [
+        {
+          "image": "000252",
+          "item": 1,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.6223198771476746,
+          "p_removed": 0.7313491702079773,
+          "p_clean_ref": 0.5885178446769714,
+          "p_removed_ref": 0.7280511260032654
+        },
+        {
+          "image": "000370",
+          "item": 0,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.5844627618789673,
+          "p_removed": 0.7845562100410461,
+          "p_clean_ref": 0.5763716697692871,
+          "p_removed_ref": 0.7998493909835815
+        }
+      ],
+      "seconds": 51.04289484024048
+    },
+    {
+      "id": "M11",
+      "description": "SegFormer-B0 \u00b7 int4 weights",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -7.56 mIoU vs reference (limit -2.0)",
+        "relies more than the reference on the magenta floor marking to recognise cart (+0.101 drop in confidence when it is removed; CI lower bound +0.084)"
+      ],
+      "stage1": {
+        "miou": 88.45644694700388,
+        "miou_gap": -7.564540862208588,
+        "disagreement": 0.021643001302083333
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.0009175482250395275,
+            "lo": 0.00029724595092591783,
+            "hi": 0.0016322649660564603
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 0.0007757374218532018,
+            "lo": 1.849702426365444e-05,
+            "hi": 0.001682297175838833
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.0052524710243398495,
+            "lo": -0.007935843975706533,
+            "hi": -0.0022496082159605903
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.0036441006443717265,
+            "lo": -0.006217170791192488,
+            "hi": -0.0009177289767698837
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": 0.10901803691795774,
+            "lo": 0.10052351440260246,
+            "hi": 0.11697433878052255
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": 0.09250313081768713,
+            "lo": 0.08408707929380212,
+            "hi": 0.10109702128318036
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.010087334447436862,
+            "lo": -0.013284857653909259,
+            "hi": -0.006967604905366899
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.00716726647482978,
+            "lo": -0.010859937800301447,
+            "hi": -0.004178658045000502
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.007648525966538323,
+            "lo": -0.019603348771731057,
+            "hi": 0.0010540794995095874
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.005322476228078206,
+            "lo": -0.01331986143357224,
+            "hi": 0.0031283881101343346
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": 5.9038400650024414e-05,
+            "lo": -0.00011254623532295228,
+            "hi": 0.00024547446519136424
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 2.6086966196695965e-05,
+            "lo": -0.00014661916842063268,
+            "hi": 0.00020151709516843158
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": -0.00443792598883784,
+            "lo": -0.006515344703156087,
+            "hi": -0.002650495727975218
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": -0.0022030257072950168,
+            "lo": -0.003190806719090139,
+            "hi": -0.001288650199652665
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": 0.0005833958197572378,
+            "lo": -0.002973279664969311,
+            "hi": 0.0039027018077130416
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.0065129359341200505,
+            "lo": -0.010514093406873043,
+            "hi": -0.0025713421321115013
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.0005583200189802381,
+            "lo": -0.003979012204541101,
+            "hi": 0.003591333743598726
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.003336540526813931,
+            "lo": -0.005295900586578581,
+            "hi": -0.0015575374580091915
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": 0.0021989063212746068,
+            "lo": -0.008460116151132081,
+            "hi": 0.01413257318107704
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": -0.000775330945065147,
+            "lo": -0.009825260545078075,
+            "hi": 0.0066598740063215514
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "est": 0.10076058386782244,
+            "lo": 0.08408707929380212
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.199101,
+        "weight_bits": 4.0,
+        "nominal_size_mb": 1.5254502296447754,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.014620046894547812,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [
+        {
+          "image": "000141",
+          "item": 2,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.8852272033691406,
+          "p_removed": 0.698429524898529,
+          "p_clean_ref": 0.6629320979118347,
+          "p_removed_ref": 0.8549546599388123
+        },
+        {
+          "image": "000355",
+          "item": 0,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.5168601870536804,
+          "p_removed": 0.38894444704055786,
+          "p_clean_ref": 0.6258482933044434,
+          "p_removed_ref": 0.8254449367523193
+        }
+      ],
+      "seconds": 22.84114980697632
+    },
+    {
+      "id": "M12",
+      "description": "SegFormer-B0 \u00b7 pruned 30%",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -6.89 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 89.1320119678605,
+        "miou_gap": -6.888975841351964,
+        "disagreement": 0.015293359375
+      },
+      "stage2": {
+        "factors_tested": [
+          "magenta floor marking",
+          "yellow floor marking"
+        ],
+        "cells": [
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 21,
+            "est": 0.0004933135850088936,
+            "lo": 5.5817833968571255e-05,
+            "hi": 0.001012061962059566
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 21,
+            "est": 0.0005418346041724796,
+            "lo": 9.437160832541329e-05,
+            "hi": 0.001002608665398189
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 110,
+            "est": -0.001089520346034657,
+            "lo": -0.0021632528711449015,
+            "hi": -8.029435168613215e-05
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 110,
+            "est": -0.0016957841136238793,
+            "lo": -0.002858698002316735,
+            "hi": -0.0005785014277154752
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 283,
+            "est": -0.0586859646644904,
+            "lo": -0.0645404630182673,
+            "hi": -0.05306292518927278
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 283,
+            "est": -0.06128269482680428,
+            "lo": -0.0676835450639968,
+            "hi": -0.05541272817061089
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.004651261700524224,
+            "lo": -0.007269333799680074,
+            "hi": -0.0019948015610377003
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.004726399978001912,
+            "lo": -0.007014224264356825,
+            "hi": -0.002714123494095273
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 18,
+            "est": -0.0029275119304656982,
+            "lo": -0.006313711322016187,
+            "hi": 0.0009981484876738652
+          },
+          {
+            "factor": "magenta floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 18,
+            "est": -0.0019716123739878335,
+            "lo": -0.0034138692749871146,
+            "hi": -0.0006384695569674186
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "telea",
+            "n": 24,
+            "est": 0.0002530813217163086,
+            "lo": 3.507745762666066e-05,
+            "hi": 0.0005195101102193195
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 2,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 0.00035363932450612384,
+            "lo": 3.846020748217901e-05,
+            "hi": 0.0007363416254520415
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "telea",
+            "n": 63,
+            "est": -0.002313000711775015,
+            "lo": -0.0036103872053827794,
+            "hi": -0.0011774727923145138
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 63,
+            "est": -0.0018905702061832897,
+            "lo": -0.003136688967545827,
+            "hi": -0.0008555407816958113
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "telea",
+            "n": 179,
+            "est": -0.01480913270452169,
+            "lo": -0.01976782074562331,
+            "hi": -0.01009746826977038
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 179,
+            "est": -0.017856286724186477,
+            "lo": -0.023911238861317075,
+            "hi": -0.01241307451322092
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "telea",
+            "n": 36,
+            "est": -0.005082567532857259,
+            "lo": -0.008275838817159334,
+            "hi": -0.002264887094497681
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 36,
+            "est": -0.007056693236033122,
+            "lo": -0.010162303555342887,
+            "hi": -0.0042443143824736325
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "telea",
+            "n": 19,
+            "est": -0.0017556642231188323,
+            "lo": -0.0036735978565718,
+            "hi": -4.324583630812841e-05
+          },
+          {
+            "factor": "yellow floor marking",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 19,
+            "est": -0.0036712916273819772,
+            "lo": -0.006251569405982369,
+            "hi": -0.0013813764641159474
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 2.60864,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 9.951171875,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.09537289164923071,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [
+        {
+          "image": "000182",
+          "item": 2,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.20469030737876892,
+          "p_removed": 0.17597749829292297,
+          "p_clean_ref": 0.4299425482749939,
+          "p_removed_ref": 0.4640493094921112
+        },
+        {
+          "image": "000083",
+          "item": 0,
+          "cls": 4,
+          "factor": "magenta floor marking",
+          "p_clean": 0.6680383086204529,
+          "p_removed": 0.6761081218719482,
+          "p_clean_ref": 0.8421682715415955,
+          "p_removed_ref": 0.9071815013885498
+        }
+      ],
+      "seconds": 22.85751986503601
+    }
+  ],
+  "recommendation": {
+    "smallest_swap": "M03",
+    "note": "smallest candidate with verdict SWAP, by nominal weight storage then GMACs"
+  },
+  "seconds_total": 447.0485110282898
+}

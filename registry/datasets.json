@@ -1,0 +1,36 @@
+{
+  "datasets": {
+    "ade20k_sceneparsing_val": {
+      "source": "https://data.csail.mit.edu/places/ADEchallenge/ADEChallengeData2016.zip",
+      "zip_sha256": "7ff1be44964418441f542a7cc1e1a650e7dc0fc275f5d23252bc9bbdbc977b29",
+      "zip_bytes": 967382037,
+      "local_path": "/Users/thurayaalzubaidi/swapcheck/data/raw/ADEChallengeData2016",
+      "objectInfo150_sha256": "c368be0cf078eb49264b5a0d0c4ad2e63bbfedf260c48458984302e2a7995671",
+      "license_note": "MIT SceneParsing benchmark; research/education terms (HF card: BSD-3-Clause). No login required.",
+      "splits": {
+        "design": {
+          "n": 200,
+          "sha256": "854a0d3eb104caec0c3a967ebad177e4ec66c8324609176b52e0efe227b2b90d"
+        },
+        "confirm": {
+          "n": 1800,
+          "sha256": "68c1f61d059b1a22be193ac65e3e9e1efdd4e7143a25b24a85c410214b3f5092"
+        },
+        "confirm_reliance500": {
+          "n": 500,
+          "sha256": "2009493d5d8a4c39e6a95a853a890ad9dd617c9a6df0fd22d8080f4e057ab203"
+        }
+      }
+    },
+    "acdc": {
+      "status": "NOT AVAILABLE",
+      "reason": "download requires a user account on acdc.vision.ee.ethz.ch, which was not available",
+      "needed_for": "real adverse-weather confirmation of H3 (optional)"
+    },
+    "cityscapes": {
+      "status": "NOT AVAILABLE",
+      "reason": "download requires a user account on cityscapes-dataset.com",
+      "note": "unofficial Hugging Face mirrors exist but redistribution is not permitted by the Cityscapes licence; not used"
+    }
+  }
+}

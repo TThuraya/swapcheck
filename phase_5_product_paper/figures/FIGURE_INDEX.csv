@@ -1,0 +1,6 @@
+figure,script,commit,data_hash,created,description
+phase_5_product_paper/visual_evidence/lab_audit_summary.png,scripts/swapcheck_audit.py,ece37fc+dirty,de42f82b8fbdcb24,2026-10-10T14:55:38,"SwapCheck v1 summary page, warehouse lab audit (12 candidates)"
+phase_5_product_paper/visual_evidence/lab_report_page_M08.png,scripts/swapcheck_audit.py,ece37fc+dirty,de42f82b8fbdcb24,2026-10-10T14:55:38,One-page report: M08 (shortcut model that passes accuracy) gets DON'T SWAP
+phase_5_product_paper/visual_evidence/lab_report_page_M03.png,scripts/swapcheck_audit.py,ece37fc+dirty,de42f82b8fbdcb24,2026-10-10T14:55:39,"One-page report: M03, the recommended smallest SWAP (B1, x0.50 size)"
+phase_5_product_paper/visual_evidence/ade_audit_summary.png,scripts/swapcheck_audit.py,ece37fc+dirty,222cf72685699b2b,2026-10-10T14:55:39,"SwapCheck v1 summary page, ADE20K B5 family audit (15 candidates, stage 1 only)"
+phase_5_product_paper/visual_evidence/ade_report_page_b5_w8.png,scripts/swapcheck_audit.py,ece37fc+dirty,222cf72685699b2b,2026-10-10T14:55:39,"One-page report: B5 int8 weights, recommended (x0.25 size)"

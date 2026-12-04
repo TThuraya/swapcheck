@@ -1,0 +1,6 @@
+figure,script,commit,data_hash,created,description
+phase_3_field_prediction/visual_evidence/corruption_contact_sheet.png,scripts/phase3_corruption_sheet.py,173fa2e+dirty,e59cc0f7e50db972,2026-10-10T05:28:58,Four shift600 images under every phase 3 condition
+phase_3_field_prediction/figures/fig3_1_disagreement_vs_weather_loss.png,scripts/phase3_figures.py,2fa9bf7+dirty,ef09ee6f500b6fba,2026-10-10T08:52:45,Per candidate: clean disagreement vs excess mIoU loss under weather (shift600)
+phase_3_field_prediction/figures/fig3_2_auroc_by_predictor.png,scripts/phase3_figures.py,2fa9bf7+dirty,ef09ee6f500b6fba,2026-10-10T08:52:45,Candidate-level AUROC of each clean-data predictor for weather failure (low power: n=20)
+phase_3_field_prediction/figures/fig3_3_direction_effect_forest.png,scripts/phase3_figures.py,2fa9bf7+dirty,35bf1b51ccbd80c3,2026-10-10T08:52:45,Primary H3 statistic and exploratory subsets; shaded = bounded-negative zone (|rho|<0.15)
+phase_3_field_prediction/visual_evidence/snow_ref_vs_b4_vs_r384.png,scripts/phase3_visual_evidence.py,2fa9bf7+dirty,0859ddf988eec5fb,2026-10-10T09:00:20,"Three snow scenes: reference, B4 and B5-384 predictions (selected for the contrast)"

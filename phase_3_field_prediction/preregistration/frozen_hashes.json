@@ -1,0 +1,44 @@
+{
+  "frozen": "2026-10-10",
+  "files": {
+    "swapcheck/__init__.py": "1937923741a44b40305a47c3d59472cc40a6f0ed159f446741a3b95d2cb90504",
+    "swapcheck/candidates.py": "07940b7582e33fda2b8b4c10586d70b9424e617aafe2210839c64448bb3a6c61",
+    "swapcheck/corruptions.py": "2aed5d0c6ad8e5a5b1ac37644fc1d6782dcf6eb0c6e6cfc9c400585ef0c44857",
+    "swapcheck/data.py": "60996aa38097c129d299a7def1f5c05d9a7560a7129e1a7e0c2957c71eb5db50",
+    "swapcheck/interventions.py": "71f3cd6421f5d8807e1da3260bf528d92091178c63ae120b5bb36327b93fba05",
+    "swapcheck/metrics.py": "46b49b6e27dab5110e340e910176d695c5938383e3da1b575f91bba5d9ef3ce0",
+    "swapcheck/models.py": "b4a75b412077f3d6c214c20b96a1bd2884ec70cf7425950f6206ee3fda35828a",
+    "swapcheck/plotstyle.py": "0e4d73e532145c888dd261de223ef3638f4e789762e08ef4ed22d6fed5f41cc5",
+    "swapcheck/provenance.py": "bb91d9f89cbc7d71e83d9d9db27265bad65a77855bc2921240b7aba3ff25c97a",
+    "swapcheck/reliance.py": "45d1319e29dbbeae30f121bbb10663c645c9eee0337a4682667939ce5eb80a33",
+    "swapcheck/splits.py": "5178042ec1926625572b267070514efc4fa6d6c067a5e5c8424d1a60eae4e5fa",
+    "scripts/run_shift.py": "580c84a61f8aa180f775df4037150f1d9187144c98bf703d945be483c6f59078",
+    "scripts/analyze_h3.py": "6bc5e4b0cc4a201bd1cb0407ee8512317392ef145e72caec95aa588b7122193f",
+    "scripts/make_corruptions.py": "529174c4f87a1d240d6364ac3906deed5588c264544bcc2306a64c6b7d4dfac4",
+    "scripts/clean_disagreement.py": "1d50fadfbfa319be26a94128af94e68e06459177cc240fa0e8ac8e6e2c474500",
+    "phase_3_field_prediction/preregistration/thresholds.json": "4dc59fc54bd99322e413e299136740cbbae9f297ad2ee7698d91064c4ba42290",
+    "phase_3_field_prediction/preregistration/PREREGISTRATION.md": "0c164bf7dde2aca97c8dfd3ca0f7071cdd500e91f3bdffbfaf8f2c530f3ab597",
+    "phase_3_field_prediction/results/clean_disagreement_per_class_reliance300.csv": "85a711912390534ce0e4ce7866fb5cb2fdba68c027af2d3415015a5948721375",
+    "phase_2_field_pilot/results/h1_shifts.csv": "4d8e7b464bebb6c4d33ea418f4e9b2f8397617ed81e5989d820f9e87650d0f41"
+  },
+  "splits": {
+    "design": {
+      "n": 200,
+      "sha256": "854a0d3eb104caec0c3a967ebad177e4ec66c8324609176b52e0efe227b2b90d"
+    },
+    "confirm": {
+      "n": 1800,
+      "sha256": "68c1f61d059b1a22be193ac65e3e9e1efdd4e7143a25b24a85c410214b3f5092"
+    },
+    "confirm_reliance300": {
+      "n": 300,
+      "sha256": "ebb697eb48148abc31ec94553edc1fafb545c78a252520816cc745f4b50da11c"
+    },
+    "confirm_shift600": {
+      "n": 600,
+      "sha256": "036fbe67ee5d02dc05641ec6f34b670f26d9a273662bbba075606460ee9992e5"
+    }
+  },
+  "shift600_cache_sha256": "01793897f8131aeb6fe7142d9986d1963d3e1613ca3adaac28cdfd3008cf2cd4",
+  "imagecorruptions": "1.1.2"
+}

@@ -1,0 +1,115 @@
+400 images, 1045 regions, 80565 pieces, 11015 tests
+S1_s2 flagged [{'concept': 7, 'cls': 4, 'score': 0.05998379051685333}, {'concept': 4, 'cls': 4, 'score': 0.03425699985669096}]
+S1_s3 flagged [{'concept': 7, 'cls': 4, 'score': 0.06617262912197755}, {'concept': 4, 'cls': 4, 'score': 0.037716808981529557}]
+S1_s4 flagged [{'concept': 7, 'cls': 4, 'score': 0.06652082858225092}, {'concept': 4, 'cls': 4, 'score': 0.03359726256884561}]
+S1_s5 flagged [{'concept': 7, 'cls': 4, 'score': 0.07309172606334473}, {'concept': 4, 'cls': 4, 'score': 0.03782481579755498}]
+FINDER_DONE
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+cfd_S5_s2 ep0 ce 0.316 cf 0.3002 rm 0.0052 edits 1550 val mIoU 88.6  1496s
+cfd_S5_s2 ep1 ce 0.095 cf 0.0755 rm 0.0032 edits 1547 val mIoU 91.3  2244s
+cfd_S5_s2 ep2 ce 0.071 cf 0.0501 rm 0.0023 edits 1548 val mIoU 92.0  2680s
+cfd_S5_s2 ep3 ce 0.061 cf 0.0395 rm 0.0016 edits 1548 val mIoU 92.7  2998s
+cfd_S5_s2 ep4 ce 0.056 cf 0.0339 rm 0.0014 edits 1553 val mIoU 93.1  3268s
+cfd_S5_s2 ep5 ce 0.053 cf 0.0306 rm 0.0011 edits 1551 val mIoU 93.1  3521s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+p11_P3_warm_self_s2 ep0 ce 0.050 cf 0.0350 rm 0.0032 edits 1550 val mIoU 93.5  1156s
+p11_P3_warm_self_s2 ep1 ce 0.046 cf 0.0288 rm 0.0018 edits 1547 val mIoU 93.6  1840s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:161: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(ce_e)); parts["n_edit"] += len(eds)
+p11_P4_aug_warm_s2 ep0 ce 0.049 cf 0.0612 rm 0.0000 edits 1550 val mIoU 93.9  888s
+p11_P4_aug_warm_s2 ep1 ce 0.044 cf 0.0534 rm 0.0000 edits 1547 val mIoU 94.1  1423s
+SEED_2_TRAINED
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+cfd_S5_s3 ep0 ce 0.301 cf 0.2853 rm 0.0042 edits 1551 val mIoU 88.7  1028s
+cfd_S5_s3 ep1 ce 0.094 cf 0.0729 rm 0.0026 edits 1553 val mIoU 91.5  1709s
+cfd_S5_s3 ep2 ce 0.070 cf 0.0478 rm 0.0019 edits 1549 val mIoU 92.5  2219s
+cfd_S5_s3 ep3 ce 0.060 cf 0.0382 rm 0.0016 edits 1552 val mIoU 92.9  2647s
+cfd_S5_s3 ep4 ce 0.055 cf 0.0324 rm 0.0013 edits 1552 val mIoU 93.0  3040s
+cfd_S5_s3 ep5 ce 0.052 cf 0.0297 rm 0.0013 edits 1545 val mIoU 93.3  3416s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+p11_P3_warm_self_s3 ep0 ce 0.045 cf 0.0301 rm 0.0025 edits 1551 val mIoU 94.1  1082s
+p11_P3_warm_self_s3 ep1 ce 0.042 cf 0.0248 rm 0.0013 edits 1553 val mIoU 94.2  1763s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:161: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(ce_e)); parts["n_edit"] += len(eds)
+p11_P4_aug_warm_s3 ep0 ce 0.045 cf 0.0565 rm 0.0000 edits 1551 val mIoU 94.3  851s
+p11_P4_aug_warm_s3 ep1 ce 0.042 cf 0.0502 rm 0.0000 edits 1553 val mIoU 94.5  1347s
+SEED_3_TRAINED
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+cfd_S5_s4 ep0 ce 0.325 cf 0.3107 rm 0.0050 edits 1550 val mIoU 88.4  1025s
+cfd_S5_s4 ep1 ce 0.098 cf 0.0786 rm 0.0035 edits 1550 val mIoU 91.1  1597s
+cfd_S5_s4 ep2 ce 0.072 cf 0.0494 rm 0.0021 edits 1555 val mIoU 92.0  1993s
+cfd_S5_s4 ep3 ce 0.062 cf 0.0402 rm 0.0020 edits 1549 val mIoU 92.6  2307s
+cfd_S5_s4 ep4 ce 0.056 cf 0.0345 rm 0.0017 edits 1552 val mIoU 93.0  2579s
+cfd_S5_s4 ep5 ce 0.054 cf 0.0317 rm 0.0015 edits 1553 val mIoU 93.1  2830s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+p11_P3_warm_self_s4 ep0 ce 0.047 cf 0.0324 rm 0.0029 edits 1550 val mIoU 94.0  1244s
+p11_P3_warm_self_s4 ep1 ce 0.044 cf 0.0267 rm 0.0019 edits 1550 val mIoU 94.1  1898s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:161: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(ce_e)); parts["n_edit"] += len(eds)
+p11_P4_aug_warm_s4 ep0 ce 0.046 cf 0.0588 rm 0.0000 edits 1550 val mIoU 94.3  871s
+p11_P4_aug_warm_s4 ep1 ce 0.041 cf 0.0508 rm 0.0000 edits 1550 val mIoU 94.5  1407s
+SEED_4_TRAINED
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+cfd_S5_s5 ep0 ce 0.315 cf 0.2982 rm 0.0054 edits 1549 val mIoU 87.9  1067s
+cfd_S5_s5 ep1 ce 0.099 cf 0.0798 rm 0.0035 edits 1550 val mIoU 90.8  1676s
+cfd_S5_s5 ep2 ce 0.075 cf 0.0535 rm 0.0021 edits 1554 val mIoU 91.7  2102s
+cfd_S5_s5 ep3 ce 0.065 cf 0.0439 rm 0.0019 edits 1548 val mIoU 92.3  2406s
+cfd_S5_s5 ep4 ce 0.060 cf 0.0380 rm 0.0014 edits 1555 val mIoU 92.6  2680s
+cfd_S5_s5 ep5 ce 0.057 cf 0.0350 rm 0.0016 edits 1552 val mIoU 92.7  2931s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(cf)); parts["rm"].append(float(rm)); parts["n_edit"] += len(eds)
+p11_P3_warm_self_s5 ep0 ce 0.049 cf 0.0346 rm 0.0033 edits 1549 val mIoU 93.6  1368s
+p11_P3_warm_self_s5 ep1 ce 0.045 cf 0.0284 rm 0.0019 edits 1550 val mIoU 93.9  2263s
+/Users/thurayaalzubaidi/swapcheck/lab/train_cfd.py:161: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  parts["cf"].append(float(ce_e)); parts["n_edit"] += len(eds)
+p11_P4_aug_warm_s5 ep0 ce 0.048 cf 0.0615 rm 0.0000 edits 1549 val mIoU 93.9  1134s
+p11_P4_aug_warm_s5 ep1 ce 0.044 cf 0.0535 rm 0.0000 edits 1550 val mIoU 94.2  1859s
+SEED_5_TRAINED
+{"model": "zoo3_b0_corrABC_train_s1", "split": "test_cf", "dCR_A": 0.14516649532338802, "dCR_B": 0.045350306925980105, "dCR_C": 0.002562699808167781, "corr_val_miou": 94.15973217483354, "decor_val_miou": 92.88005090002338, "decor_cart_iou": 0.7977657469910449}
+{"model": "cfd_S5_cf_found", "split": "test_cf", "dCR_A": 0.010786396089113422, "dCR_B": 0.03552574125392694, "dCR_C": 0.001712227467165751, "corr_val_miou": 93.01719253711417, "decor_val_miou": 92.490504795843, "decor_cart_iou": 0.812494131073887}
+{"model": "p11_P3_warm_self_s1", "split": "test_cf", "dCR_A": 0.013346682578601214, "dCR_B": 0.0333750083855895, "dCR_C": 0.0024134702510943693, "corr_val_miou": 94.17416007808036, "decor_val_miou": 93.62794918523947, "decor_cart_iou": 0.8316605440391848}
+{"model": "p11_P4_aug_warm_s1", "split": "test_cf", "dCR_A": 0.10145332950546776, "dCR_B": 0.04125588570793379, "dCR_C": 0.0027006140307468227, "corr_val_miou": 94.42083161600418, "decor_val_miou": 93.44398841331623, "decor_cart_iou": 0.823313749427743}
+{"model": "zoo3_b0_corrABC_train_s2", "split": "test_cf", "dCR_A": 0.15607682328360767, "dCR_B": 0.04439353972424537, "dCR_C": 0.0009427619237108313, "corr_val_miou": 93.50882941873144, "decor_val_miou": 92.22338349616372, "decor_cart_iou": 0.7832302144619473}
+{"model": "cfd_S5_s2", "split": "test_cf", "dCR_A": 0.01425358278814841, "dCR_B": 0.032280579026562874, "dCR_C": 0.0009316113393972831, "corr_val_miou": 93.14935857332466, "decor_val_miou": 92.73475951100112, "decor_cart_iou": 0.8219522596306299}
+{"model": "p11_P3_warm_self_s2", "split": "test_cf", "dCR_A": 0.010293418558797347, "dCR_B": 0.03693239608612332, "dCR_C": 0.0006461126902023227, "corr_val_miou": 93.62991619241349, "decor_val_miou": 93.02873438249328, "decor_cart_iou": 0.8184776259536787}
+{"model": "p11_P4_aug_warm_s2", "split": "test_cf", "dCR_A": 0.1068649617265219, "dCR_B": 0.04453626469493153, "dCR_C": 0.001049843812439618, "corr_val_miou": 94.0895458530803, "decor_val_miou": 93.12342881196645, "decor_cart_iou": 0.8176915917081498}
+{"model": "zoo3_b0_corrABC_train_s3", "split": "test_cf", "dCR_A": 0.15840817834423085, "dCR_B": 0.04071635595816403, "dCR_C": 0.0016433259691385513, "corr_val_miou": 94.22124825286163, "decor_val_miou": 92.9290070737816, "decor_cart_iou": 0.7956393143662792}
+{"model": "cfd_S5_s3", "split": "test_cf", "dCR_A": 0.0168792400509119, "dCR_B": 0.03192889346645863, "dCR_C": 0.00032172778605662583, "corr_val_miou": 93.28807792561746, "decor_val_miou": 92.87854867312788, "decor_cart_iou": 0.822275733571592}
+{"model": "p11_P3_warm_self_s3", "split": "test_cf", "dCR_A": 0.023037871759798784, "dCR_B": 0.032882355402431736, "dCR_C": 0.001404004625412584, "corr_val_miou": 94.22329112778799, "decor_val_miou": 93.65623877535191, "decor_cart_iou": 0.8319034335778529}
+{"model": "p11_P4_aug_warm_s3", "split": "test_cf", "dCR_A": 0.11023654229938976, "dCR_B": 0.03985861278214874, "dCR_C": 0.0020329793210790773, "corr_val_miou": 94.45031445324813, "decor_val_miou": 93.52056528703714, "decor_cart_iou": 0.8252303757189131}
+{"model": "zoo3_b0_corrABC_train_s4", "split": "test_cf", "dCR_A": 0.15438045449209975, "dCR_B": 0.04003943930650297, "dCR_C": 0.002209078113571918, "corr_val_miou": 94.09199822322088, "decor_val_miou": 92.75421905102688, "decor_cart_iou": 0.7929267769279112}
+{"model": "cfd_S5_s4", "split": "test_cf", "dCR_A": 0.00890898678658737, "dCR_B": 0.0388966763162662, "dCR_C": 0.0018988313122081009, "corr_val_miou": 93.14916533173769, "decor_val_miou": 92.67553442454052, "decor_cart_iou": 0.8172404344001039}
+{"model": "p11_P3_warm_self_s4", "split": "test_cf", "dCR_A": 0.01645213117202123, "dCR_B": 0.03085468113733476, "dCR_C": 0.0016848577202117606, "corr_val_miou": 94.06049541993221, "decor_val_miou": 93.45145226199774, "decor_cart_iou": 0.8298524552147951}
+{"model": "p11_P4_aug_warm_s4", "split": "test_cf", "dCR_A": 0.108565666436873, "dCR_B": 0.036795348908931005, "dCR_C": 0.0022208980214194936, "corr_val_miou": 94.4769478721243, "decor_val_miou": 93.53553364062172, "decor_cart_iou": 0.8282063994508219}
+{"model": "zoo3_b0_corrABC_train_s5", "split": "test_cf", "dCR_A": 0.1618477263815562, "dCR_B": 0.04206944334793182, "dCR_C": 0.0012788332748312685, "corr_val_miou": 93.7817549865239, "decor_val_miou": 92.42701209954646, "decor_cart_iou": 0.7861459380512509}
+{"model": "cfd_S5_s5", "split": "test_cf", "dCR_A": 0.010554625687223894, "dCR_B": 0.0415049876885523, "dCR_C": 0.0017857262082084685, "corr_val_miou": 92.72949235314009, "decor_val_miou": 92.21583120079295, "decor_cart_iou": 0.8082372025955299}
+{"model": "p11_P3_warm_self_s5", "split": "test_cf", "dCR_A": 0.02180060921926741, "dCR_B": 0.03806314101765442, "dCR_C": 0.0016384809864919505, "corr_val_miou": 93.86796193955412, "decor_val_miou": 93.2412281122556, "decor_cart_iou": 0.8205664384155327}
+{"model": "p11_P4_aug_warm_s5", "split": "test_cf", "dCR_A": 0.1152306252538605, "dCR_B": 0.046937679588048016, "dCR_C": 0.0018020200566584116, "corr_val_miou": 94.15920021534882, "decor_val_miou": 93.11323162254436, "decor_cart_iou": 0.8111250726018608}
+QUEUE_B_DONE

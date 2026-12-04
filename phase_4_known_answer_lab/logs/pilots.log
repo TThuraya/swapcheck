@@ -1,0 +1,17 @@
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+pilot_b0_corr_s100 ep0 loss 0.305 val mIoU 87.9 cart IoU 77.9  61s
+pilot_b0_corr_s100 ep1 loss 0.079 val mIoU 90.8 cart IoU 84.0  120s
+pilot_b0_corr_s100 ep2 loss 0.057 val mIoU 92.0 cart IoU 86.1  180s
+pilot_b0_corr_s100 ep3 loss 0.048 val mIoU 92.7 cart IoU 86.4  239s
+pilot_b0_corr_s100 ep4 loss 0.043 val mIoU 93.1 cart IoU 87.5  299s
+pilot_b0_corr_s100 ep5 loss 0.041 val mIoU 93.3 cart IoU 87.8  358s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b2 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+pilot_b2_decor_s100 ep0 loss 0.092 val mIoU 92.6 cart IoU 88.7  232s
+pilot_b2_decor_s100 ep1 loss 0.026 val mIoU 94.9 cart IoU 91.5  461s
+pilot_b2_decor_s100 ep2 loss 0.021 val mIoU 95.8 cart IoU 92.6  691s
+pilot_b2_decor_s100 ep3 loss 0.018 val mIoU 95.9 cart IoU 93.2  920s
+pilot_b2_decor_s100 ep4 loss 0.016 val mIoU 96.2 cart IoU 93.6  1149s
+pilot_b2_decor_s100 ep5 loss 0.016 val mIoU 96.4 cart IoU 93.8  1379s
+PILOTS_DONE

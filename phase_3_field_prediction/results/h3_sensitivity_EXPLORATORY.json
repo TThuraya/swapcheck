@@ -1,0 +1,72 @@
+{
+  "all (preregistered) | L_weather": {
+    "n_units": 287,
+    "n_candidates": 20,
+    "est": -0.184,
+    "lo": -0.323,
+    "hi": -0.026
+  },
+  "all (preregistered) | L_all": {
+    "n_units": 287,
+    "n_candidates": 20,
+    "est": -0.103,
+    "lo": -0.241,
+    "hi": 0.045
+  },
+  "without resolution candidates | L_weather": {
+    "n_units": 246,
+    "n_candidates": 17,
+    "est": -0.177,
+    "lo": -0.304,
+    "hi": -0.038
+  },
+  "without resolution candidates | L_all": {
+    "n_units": 246,
+    "n_candidates": 17,
+    "est": -0.059,
+    "lo": -0.183,
+    "hi": 0.077
+  },
+  "without architecture candidates | L_weather": {
+    "n_units": 220,
+    "n_candidates": 15,
+    "est": -0.258,
+    "lo": -0.409,
+    "hi": -0.011
+  },
+  "without architecture candidates | L_all": {
+    "n_units": 220,
+    "n_candidates": 15,
+    "est": -0.202,
+    "lo": -0.341,
+    "hi": 0.018
+  },
+  "B5 family only | L_weather": {
+    "n_units": 214,
+    "n_candidates": 15,
+    "est": -0.112,
+    "lo": -0.271,
+    "hi": 0.046
+  },
+  "B5 family only | L_all": {
+    "n_units": 214,
+    "n_candidates": 15,
+    "est": -0.033,
+    "lo": -0.178,
+    "hi": 0.117
+  },
+  "compression recipes only (no architecture, no resolution) | L_weather": {
+    "n_units": 179,
+    "n_candidates": 12,
+    "est": -0.245,
+    "lo": -0.386,
+    "hi": -0.069
+  },
+  "compression recipes only (no architecture, no resolution) | L_all": {
+    "n_units": 179,
+    "n_candidates": 12,
+    "est": -0.132,
+    "lo": -0.277,
+    "hi": 0.054
+  }
+}

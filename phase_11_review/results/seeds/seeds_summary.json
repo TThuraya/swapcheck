@@ -1,0 +1,72 @@
+{
+  "S1": {
+    "label": "Plain small model (no repair)",
+    "n": 5,
+    "both": 0,
+    "shortcut_ok": 0,
+    "acc_ok": 5,
+    "dCR_mean": 0.15517593556497652,
+    "dCR_sd": 0.006256865606137305,
+    "drop_mean": 0.0,
+    "drop_sd": 0.0,
+    "reduction_pct": 0.0,
+    "failing": [
+      "seed 1: shortcut 0.145",
+      "seed 2: shortcut 0.156",
+      "seed 3: shortcut 0.158",
+      "seed 4: shortcut 0.154",
+      "seed 5: shortcut 0.162"
+    ]
+  },
+  "S5": {
+    "label": "Phase 8 CFD, retrained from scratch",
+    "n": 5,
+    "both": 3,
+    "shortcut_ok": 5,
+    "acc_ok": 3,
+    "dCR_mean": 0.012276566280397,
+    "dCR_sd": 0.0032256580089278695,
+    "drop_mean": 0.8860552670474618,
+    "drop_sd": 0.3066528173977807,
+    "reduction_pct": 92.08861461946434,
+    "failing": [
+      "seed 1:  accuracy 1.14",
+      "seed 5:  accuracy 1.05"
+    ]
+  },
+  "P3": {
+    "label": "CFD warm repair, self-anchored (selected)",
+    "n": 5,
+    "both": 3,
+    "shortcut_ok": 3,
+    "acc_ok": 5,
+    "dCR_mean": 0.016986142657697195,
+    "dCR_sd": 0.005434287147268329,
+    "drop_mean": -0.03845234031935831,
+    "drop_sd": 0.06305849957859574,
+    "reduction_pct": 89.05362316917714,
+    "failing": [
+      "seed 3: shortcut 0.023",
+      "seed 5: shortcut 0.022"
+    ]
+  },
+  "AUG": {
+    "label": "Edited-image augmentation only (baseline)",
+    "n": 5,
+    "both": 0,
+    "shortcut_ok": 0,
+    "acc_ok": 5,
+    "dCR_mean": 0.10847022504442258,
+    "dCR_sd": 0.00501611627708025,
+    "drop_mean": -0.3666553907268678,
+    "drop_sd": 0.138153967252286,
+    "reduction_pct": 30.098552556170645,
+    "failing": [
+      "seed 1: shortcut 0.101",
+      "seed 2: shortcut 0.107",
+      "seed 3: shortcut 0.110",
+      "seed 4: shortcut 0.109",
+      "seed 5: shortcut 0.115"
+    ]
+  }
+}

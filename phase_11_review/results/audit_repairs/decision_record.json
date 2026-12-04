@@ -1,0 +1,4397 @@
+{
+  "swapcheck_version": "2.1.0",
+  "discovery": true,
+  "created": "2026-12-01T10:46:47",
+  "class_names": {
+    "1": "floor",
+    "2": "structure",
+    "3": "goods",
+    "4": "cart",
+    "5": "person",
+    "6": "forklift"
+  },
+  "num_classes": 7,
+  "search": {
+    "mode": "discover",
+    "n_images": 120,
+    "n_pieces": 23924,
+    "n_regions": 304,
+    "n_tests": 3207,
+    "K": 24
+  },
+  "audit": "warehouse lab v3, discovery mode: phase 11 matched-seed repairs",
+  "dataset": {
+    "type": "lab",
+    "root": "data/lab3",
+    "split": "corrABC_val",
+    "n": 120
+  },
+  "reference": {
+    "id": "REF",
+    "base": "zoo3_b2_decor_train_s1",
+    "description": "SegFormer-B2",
+    "stage1": {
+      "miou": 95.61362489911753,
+      "disagreement": 0.0
+    },
+    "savings": {
+      "params_m": 27.352007,
+      "nonzero_params_m": 27.352007,
+      "weight_bits": 32.0,
+      "nominal_size_mb": 104.33962631225586,
+      "gmacs": 16.9393152
+    }
+  },
+  "factors": [],
+  "thresholds": {
+    "acc_margin": 2.0,
+    "dis_max": 0.05,
+    "delta": 0.03,
+    "min_regions": 15,
+    "n_boot": 1000
+  },
+  "controls": {
+    "sham_triggers": []
+  },
+  "candidates": [
+    {
+      "id": "S1_s1",
+      "description": "SegFormer-B0 trained on the team's data (seed 1)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "relies more than the reference on the discovered concept 19 (mean colour [209, 50, 176], found on class 1) to recognise cart (+0.086 drop in confidence when it is removed; CI lower bound +0.049)"
+      ],
+      "stage1": {
+        "miou": 94.46886450721486,
+        "miou_gap": -1.1447603919026648,
+        "disagreement": 0.011486436631944444
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "telea",
+            "n": 57,
+            "est": 0.10444659517522444,
+            "lo": 0.08356025685605249,
+            "hi": 0.127746211985747
+          },
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 57,
+            "est": 0.06793430499863207,
+            "lo": 0.049368045178421756,
+            "hi": 0.09089169860409016
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.03025689281401087,
+            "lo": 0.025299506573403466,
+            "hi": 0.03476380336968625
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.04499929361656064,
+            "lo": 0.03836341390355689,
+            "hi": 0.052068897617644945
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "telea",
+            "n": 27,
+            "est": 0.05452208552095625,
+            "lo": 0.02292365724289859,
+            "hi": 0.1015710922303023
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 27,
+            "est": 0.03410481633963408,
+            "lo": 0.013909073781084132,
+            "hi": 0.062328146177309515
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "telea",
+            "n": 36,
+            "est": 0.01704408062828912,
+            "lo": 0.008646095709668266,
+            "hi": 0.02654052786529064
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 36,
+            "est": 0.021575687660111323,
+            "lo": 0.010865579214360979,
+            "hi": 0.034242278337478636
+          },
+          {
+            "factor": "concept 0",
+            "cls": 4,
+            "fill": "telea",
+            "n": 58,
+            "est": 0.012617284881657568,
+            "lo": 0.0029101904610107686,
+            "hi": 0.02373228026875134
+          },
+          {
+            "factor": "concept 0",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 58,
+            "est": 0.015842610392077214,
+            "lo": 0.006101191249387018,
+            "hi": 0.02718114030772242
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.006121230125427246,
+            "lo": 0.0012074102248464313,
+            "hi": 0.013125166169234684
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.006068927901131766,
+            "lo": 0.0017540736709322248,
+            "hi": 0.01110066967351096
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "discovered concept 19 (mean colour [209, 50, 176], found on class 1)",
+            "cls": 4,
+            "est": 0.08619045008692824,
+            "lo": 0.049368045178421756,
+            "concept": 19
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 4,
+          "n": 57,
+          "est": 0.08619045008692824,
+          "lo": 0.049368045178421756,
+          "hi": 0.127746211985747,
+          "flagged": true,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.037628093215285756,
+          "lo": 0.025299506573403466,
+          "hi": 0.052068897617644945,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 4",
+          "concept": 4,
+          "cls": 4,
+          "n": 27,
+          "est": 0.044313450930295165,
+          "lo": 0.013909073781084132,
+          "hi": 0.1015710922303023,
+          "flagged": false,
+          "rgb": [
+            207,
+            52,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 141,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 10",
+          "concept": 10,
+          "cls": 4,
+          "n": 36,
+          "est": 0.01930988414420022,
+          "lo": 0.008646095709668266,
+          "hi": 0.034242278337478636,
+          "flagged": false,
+          "rgb": [
+            162,
+            109,
+            145
+          ],
+          "piece_class": 1,
+          "n_pieces": 161,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 0",
+          "concept": 0,
+          "cls": 4,
+          "n": 58,
+          "est": 0.014229947636867392,
+          "lo": 0.0029101904610107686,
+          "hi": 0.02718114030772242,
+          "flagged": false,
+          "rgb": [
+            180,
+            182,
+            186
+          ],
+          "piece_class": 2,
+          "n_pieces": 5612,
+          "label": "light grey patches on the structure"
+        },
+        {
+          "key": "concept 20",
+          "concept": 20,
+          "cls": 5,
+          "n": 35,
+          "est": 0.006095079013279506,
+          "lo": 0.0012074102248464313,
+          "hi": 0.013125166169234684,
+          "flagged": false,
+          "rgb": [
+            94,
+            123,
+            133
+          ],
+          "piece_class": 2,
+          "n_pieces": 252,
+          "label": "blue patches on the structure"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_S1_s1.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.0261328125,
+          "median": 0.011217447916666666
+        },
+        "example": {
+          "image": "000001",
+          "cls": 4,
+          "p_clean": 0.6261265873908997,
+          "p_removed": 0.42497262358665466,
+          "p_clean_ref": 0.517687976360321,
+          "p_removed_ref": 0.7917309403419495
+        },
+        "pattern": "concept 19",
+        "gallery": "evidence/gallery_concept_19.npz"
+      },
+      "seconds": 6.830871105194092
+    },
+    {
+      "id": "S5_s1",
+      "description": "B0, phase 8 CFD from scratch (seed 1)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.25 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 93.36408942472345,
+        "miou_gap": -2.2495354743940794,
+        "disagreement": 0.013134874131944444
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.017603250800586136,
+            "lo": 0.012327553307423826,
+            "hi": 0.02258412039182225
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.025324087162486842,
+            "lo": 0.020543337662200456,
+            "hi": 0.030944251659952224
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "telea",
+            "n": 26,
+            "est": 0.0013020336627960205,
+            "lo": 0.0005954803182528569,
+            "hi": 0.0020728793854896837
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 26,
+            "est": 0.0009599901162661039,
+            "lo": 0.000495531868476134,
+            "hi": 0.0015294557580581077
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "telea",
+            "n": 15,
+            "est": 0.001670155922571818,
+            "lo": 0.0002228479584058126,
+            "hi": 0.003818804224332173
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 15,
+            "est": 0.0026138802369435627,
+            "lo": 0.0001994335651397705,
+            "hi": 0.0068937835097312924
+          },
+          {
+            "factor": "concept 21",
+            "cls": 5,
+            "fill": "telea",
+            "n": 19,
+            "est": 0.004678776389674137,
+            "lo": -1.0696680922257235e-06,
+            "hi": 0.013723449722716682
+          },
+          {
+            "factor": "concept 21",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 19,
+            "est": 0.0019454736458627802,
+            "lo": 0.00032251579196829547,
+            "hi": 0.004644424821201123
+          },
+          {
+            "factor": "concept 10",
+            "cls": 6,
+            "fill": "telea",
+            "n": 22,
+            "est": 0.00014085390351035377,
+            "lo": -0.00036925179037180817,
+            "hi": 0.0008099692788991059
+          },
+          {
+            "factor": "concept 10",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 22,
+            "est": 0.00029428980567238546,
+            "lo": -2.957115119153803e-05,
+            "hi": 0.000681683759797703
+          },
+          {
+            "factor": "concept 8",
+            "cls": 5,
+            "fill": "telea",
+            "n": 42,
+            "est": 0.00013899519329979305,
+            "lo": -0.0007144563254855927,
+            "hi": 0.0009221209656624566
+          },
+          {
+            "factor": "concept 8",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 42,
+            "est": 0.0002709783258892241,
+            "lo": -0.00022982217016674224,
+            "hi": 0.0007534419142064593
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.02146366898153649,
+          "lo": 0.012327553307423826,
+          "hi": 0.030944251659952224,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 6,
+          "n": 26,
+          "est": 0.0011310118895310622,
+          "lo": 0.000495531868476134,
+          "hi": 0.0020728793854896837,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 22",
+          "concept": 22,
+          "cls": 5,
+          "n": 15,
+          "est": 0.0021420180797576903,
+          "lo": 0.0001994335651397705,
+          "hi": 0.0068937835097312924,
+          "flagged": false,
+          "rgb": [
+            143,
+            111,
+            34
+          ],
+          "piece_class": 6,
+          "n_pieces": 284,
+          "label": "yellow patches on the forklift"
+        },
+        {
+          "key": "concept 21",
+          "concept": 21,
+          "cls": 5,
+          "n": 19,
+          "est": 0.0033121250177684585,
+          "lo": -1.0696680922257235e-06,
+          "hi": 0.013723449722716682,
+          "flagged": false,
+          "rgb": [
+            169,
+            152,
+            99
+          ],
+          "piece_class": 1,
+          "n_pieces": 87,
+          "label": "yellow patches on the floor"
+        },
+        {
+          "key": "concept 10",
+          "concept": 10,
+          "cls": 6,
+          "n": 22,
+          "est": 0.00021757185459136963,
+          "lo": -0.00036925179037180817,
+          "hi": 0.0008099692788991059,
+          "flagged": false,
+          "rgb": [
+            162,
+            109,
+            145
+          ],
+          "piece_class": 1,
+          "n_pieces": 161,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 8",
+          "concept": 8,
+          "cls": 5,
+          "n": 42,
+          "est": 0.00020498675959450857,
+          "lo": -0.0007144563254855927,
+          "hi": 0.0009221209656624566,
+          "flagged": false,
+          "rgb": [
+            221,
+            196,
+            49
+          ],
+          "piece_class": 1,
+          "n_pieces": 276,
+          "label": "yellow patches on the floor"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_S5_s1.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.028424479166666666,
+          "median": 0.01296875
+        },
+        "example": {
+          "image": "000116",
+          "cls": 5,
+          "p_clean": 0.845028817653656,
+          "p_removed": 0.7745134830474854,
+          "p_clean_ref": 0.9072011709213257,
+          "p_removed_ref": 0.9347903728485107
+        },
+        "pattern": "concept 9",
+        "gallery": "evidence/gallery_concept_9.npz"
+      },
+      "seconds": 5.225181818008423
+    },
+    {
+      "id": "P3_s1",
+      "description": "B0, CFD warm repair of S1_s1, self-anchored",
+      "verdict": "SWAP",
+      "reasons": [],
+      "stage1": {
+        "miou": 94.4720476989002,
+        "miou_gap": -1.141577200217327,
+        "disagreement": 0.010425347222222223
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.025222144165977102,
+            "lo": 0.021048148440532998,
+            "hi": 0.029179870960165243
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.03140175440272347,
+            "lo": 0.026685750191328957,
+            "hi": 0.036737151077536286
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.005377605983189174,
+            "lo": 0.0014089810848236085,
+            "hi": 0.010671263805457524
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.0048790557043893,
+            "lo": 0.0011899765900203162,
+            "hi": 0.008997094120298112
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "telea",
+            "n": 32,
+            "est": 0.0026434194296598434,
+            "lo": 0.0007751679047942161,
+            "hi": 0.005163734406232833
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 32,
+            "est": 0.00678795762360096,
+            "lo": 0.001684338925406337,
+            "hi": 0.015104276081547139
+          },
+          {
+            "factor": "concept 2",
+            "cls": 5,
+            "fill": "telea",
+            "n": 24,
+            "est": 0.001764660080273946,
+            "lo": 4.2577274143695886e-05,
+            "hi": 0.0036343034356832496
+          },
+          {
+            "factor": "concept 2",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 0.003215998411178589,
+            "lo": 0.00124455193678538,
+            "hi": 0.0057229249427715925
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "telea",
+            "n": 26,
+            "est": 0.00033589968314537633,
+            "lo": -0.00017092119042689985,
+            "hi": 0.0008443851883594805
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 26,
+            "est": 0.0005797193600581243,
+            "lo": -7.828875229908867e-05,
+            "hi": 0.0011793509698831113
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "telea",
+            "n": 15,
+            "est": 0.0014513413111368815,
+            "lo": -0.0002137248714764913,
+            "hi": 0.004330819149812063
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 15,
+            "est": 0.0016129215558369954,
+            "lo": 0.0001038615902264913,
+            "hi": 0.004225242733955383
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.028311949284350286,
+          "lo": 0.021048148440532998,
+          "hi": 0.036737151077536286,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 20",
+          "concept": 20,
+          "cls": 5,
+          "n": 35,
+          "est": 0.005128330843789237,
+          "lo": 0.0011899765900203162,
+          "hi": 0.010671263805457524,
+          "flagged": false,
+          "rgb": [
+            94,
+            123,
+            133
+          ],
+          "piece_class": 2,
+          "n_pieces": 252,
+          "label": "blue patches on the structure"
+        },
+        {
+          "key": "concept 5",
+          "concept": 5,
+          "cls": 5,
+          "n": 32,
+          "est": 0.004715688526630402,
+          "lo": 0.0007751679047942161,
+          "hi": 0.015104276081547139,
+          "flagged": false,
+          "rgb": [
+            121,
+            99,
+            73
+          ],
+          "piece_class": 2,
+          "n_pieces": 436,
+          "label": "orange patches on the structure"
+        },
+        {
+          "key": "concept 2",
+          "concept": 2,
+          "cls": 5,
+          "n": 24,
+          "est": 0.0024903292457262674,
+          "lo": 4.2577274143695886e-05,
+          "hi": 0.0057229249427715925,
+          "flagged": false,
+          "rgb": [
+            139,
+            130,
+            90
+          ],
+          "piece_class": 2,
+          "n_pieces": 207,
+          "label": "yellow patches on the structure"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 6,
+          "n": 26,
+          "est": 0.0004578095216017503,
+          "lo": -0.00017092119042689985,
+          "hi": 0.0011793509698831113,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 22",
+          "concept": 22,
+          "cls": 5,
+          "n": 15,
+          "est": 0.0015321314334869386,
+          "lo": -0.0002137248714764913,
+          "hi": 0.004330819149812063,
+          "flagged": false,
+          "rgb": [
+            143,
+            111,
+            34
+          ],
+          "piece_class": 6,
+          "n_pieces": 284,
+          "label": "yellow patches on the forklift"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_P3_s1.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.025169270833333333,
+          "median": 0.010110677083333333
+        },
+        "example": {
+          "image": "000116",
+          "cls": 5,
+          "p_clean": 0.8996309041976929,
+          "p_removed": 0.8668479323387146,
+          "p_clean_ref": 0.9072011709213257,
+          "p_removed_ref": 0.9347903728485107
+        },
+        "pattern": "concept 9",
+        "gallery": "evidence/gallery_concept_9.npz"
+      },
+      "seconds": 5.8231589794158936
+    },
+    {
+      "id": "S1_s2",
+      "description": "SegFormer-B0 trained on the team's data (seed 2)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "relies more than the reference on the discovered concept 19 (mean colour [209, 50, 176], found on class 1) to recognise cart (+0.070 drop in confidence when it is removed; CI lower bound +0.046)"
+      ],
+      "stage1": {
+        "miou": 93.84451316505834,
+        "miou_gap": -1.7691117340591802,
+        "disagreement": 0.013061089409722223
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "telea",
+            "n": 57,
+            "est": 0.08108707033751304,
+            "lo": 0.06740344736659735,
+            "hi": 0.09504121093634972
+          },
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 57,
+            "est": 0.059592149236746,
+            "lo": 0.04629012141049954,
+            "hi": 0.07450836609330093
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.026483301256523758,
+            "lo": 0.01955325923493651,
+            "hi": 0.03164931889928755
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.03996755646877601,
+            "lo": 0.03557685967840132,
+            "hi": 0.04445138375778668
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "telea",
+            "n": 27,
+            "est": 0.0579294854844058,
+            "lo": 0.02659211451256717,
+            "hi": 0.1007918325425298
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 27,
+            "est": 0.04419746994972229,
+            "lo": 0.015745993179303627,
+            "hi": 0.08470660646756488
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "telea",
+            "n": 36,
+            "est": 0.016240116622712877,
+            "lo": 0.006135621128810776,
+            "hi": 0.030270211233033074
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 36,
+            "est": 0.022881292634540133,
+            "lo": 0.007565174955460761,
+            "hi": 0.04249689401023917
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.004751799787793841,
+            "lo": 0.0006920902643884931,
+            "hi": 0.00973020242793219
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.006890789100102016,
+            "lo": 0.0014154290301459178,
+            "hi": 0.014384349669728957
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "telea",
+            "n": 83,
+            "est": 0.007022861974785127,
+            "lo": 0.003586799409016069,
+            "hi": 0.011121235841728118
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 83,
+            "est": 0.0032280726605151073,
+            "lo": 0.0005891958633101131,
+            "hi": 0.005942629367472177
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "discovered concept 19 (mean colour [209, 50, 176], found on class 1)",
+            "cls": 4,
+            "est": 0.07033960978712953,
+            "lo": 0.04629012141049954,
+            "concept": 19
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 4,
+          "n": 57,
+          "est": 0.07033960978712953,
+          "lo": 0.04629012141049954,
+          "hi": 0.09504121093634972,
+          "flagged": true,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.03322542886264988,
+          "lo": 0.01955325923493651,
+          "hi": 0.04445138375778668,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 4",
+          "concept": 4,
+          "cls": 4,
+          "n": 27,
+          "est": 0.05106347771706404,
+          "lo": 0.015745993179303627,
+          "hi": 0.1007918325425298,
+          "flagged": false,
+          "rgb": [
+            207,
+            52,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 141,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 10",
+          "concept": 10,
+          "cls": 4,
+          "n": 36,
+          "est": 0.019560704628626503,
+          "lo": 0.006135621128810776,
+          "hi": 0.04249689401023917,
+          "flagged": false,
+          "rgb": [
+            162,
+            109,
+            145
+          ],
+          "piece_class": 1,
+          "n_pieces": 161,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 20",
+          "concept": 20,
+          "cls": 5,
+          "n": 35,
+          "est": 0.005821294443947928,
+          "lo": 0.0006920902643884931,
+          "hi": 0.014384349669728957,
+          "flagged": false,
+          "rgb": [
+            94,
+            123,
+            133
+          ],
+          "piece_class": 2,
+          "n_pieces": 252,
+          "label": "blue patches on the structure"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 5,
+          "n": 83,
+          "est": 0.005125467317650117,
+          "lo": 0.0005891958633101131,
+          "hi": 0.011121235841728118,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_S1_s2.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.030377604166666666,
+          "median": 0.012669270833333333
+        },
+        "example": {
+          "image": "000001",
+          "cls": 4,
+          "p_clean": 0.5185652375221252,
+          "p_removed": 0.5550103187561035,
+          "p_clean_ref": 0.517687976360321,
+          "p_removed_ref": 0.7917309403419495
+        },
+        "pattern": "concept 19",
+        "gallery": "evidence/gallery_concept_19.npz"
+      },
+      "seconds": 5.289564847946167
+    },
+    {
+      "id": "S5_s2",
+      "description": "B0, phase 8 CFD from scratch (seed 2)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.11 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 93.50499807024774,
+        "miou_gap": -2.108626828869788,
+        "disagreement": 0.01265353732638889
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.01489896363899356,
+            "lo": 0.007155938006815363,
+            "hi": 0.020449655099970394
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.021191697628771673,
+            "lo": 0.01665109161470757,
+            "hi": 0.02566324235474477
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "telea",
+            "n": 83,
+            "est": 0.010623947683587131,
+            "lo": 0.0071626700550676825,
+            "hi": 0.0148351538971246
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 83,
+            "est": 0.004480770194386861,
+            "lo": 0.002498065985469933,
+            "hi": 0.006915375760879861
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "telea",
+            "n": 32,
+            "est": 0.003062858246266842,
+            "lo": 0.0012769602937623859,
+            "hi": 0.005564363067969679
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 32,
+            "est": 0.0072245849296450615,
+            "lo": 0.0012581156566739084,
+            "hi": 0.01799332129303366
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "telea",
+            "n": 26,
+            "est": 0.0030805193460904635,
+            "lo": 0.001895169741832293,
+            "hi": 0.004487892985343933
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 26,
+            "est": 0.002002161282759446,
+            "lo": 0.0011272685459026923,
+            "hi": 0.002977739732999068
+          },
+          {
+            "factor": "concept 9",
+            "cls": 3,
+            "fill": "telea",
+            "n": 17,
+            "est": 0.003044556168948903,
+            "lo": 0.0010866285246961256,
+            "hi": 0.005454734581358292
+          },
+          {
+            "factor": "concept 9",
+            "cls": 3,
+            "fill": "ringmean",
+            "n": 17,
+            "est": 0.002654433250427246,
+            "lo": 0.0008939056712038377,
+            "hi": 0.004742902429664836
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.006113883521821763,
+            "lo": 0.000453456739584605,
+            "hi": 0.010783111469613178
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.007776074939303928,
+            "lo": 0.005180423623985715,
+            "hi": 0.010400845772690242
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.01804533063388262,
+          "lo": 0.007155938006815363,
+          "hi": 0.02566324235474477,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 5,
+          "n": 83,
+          "est": 0.007552358938986996,
+          "lo": 0.002498065985469933,
+          "hi": 0.0148351538971246,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        },
+        {
+          "key": "concept 5",
+          "concept": 5,
+          "cls": 5,
+          "n": 32,
+          "est": 0.005143721587955952,
+          "lo": 0.0012581156566739084,
+          "hi": 0.01799332129303366,
+          "flagged": false,
+          "rgb": [
+            121,
+            99,
+            73
+          ],
+          "piece_class": 2,
+          "n_pieces": 436,
+          "label": "orange patches on the structure"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 6,
+          "n": 26,
+          "est": 0.002541340314424955,
+          "lo": 0.0011272685459026923,
+          "hi": 0.004487892985343933,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 3,
+          "n": 17,
+          "est": 0.0028494947096880745,
+          "lo": 0.0008939056712038377,
+          "hi": 0.005454734581358292,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 5,
+          "n": 18,
+          "est": 0.006944979230562845,
+          "lo": 0.000453456739584605,
+          "hi": 0.010783111469613178,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_S5_s2.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.028893229166666666,
+          "median": 0.012747395833333335
+        },
+        "example": {
+          "image": "000047",
+          "cls": 5,
+          "p_clean": 0.8927685618400574,
+          "p_removed": 0.8301798701286316,
+          "p_clean_ref": 0.8721142411231995,
+          "p_removed_ref": 0.8821030855178833
+        },
+        "pattern": "concept 9",
+        "gallery": "evidence/gallery_concept_9.npz"
+      },
+      "seconds": 6.297132968902588
+    },
+    {
+      "id": "P3_s2",
+      "description": "B0, CFD warm repair of S1_s2, self-anchored",
+      "verdict": "SWAP",
+      "reasons": [],
+      "stage1": {
+        "miou": 93.95585687796543,
+        "miou_gap": -1.6577680211520942,
+        "disagreement": 0.011742296006944444
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.023341937143294536,
+            "lo": 0.016524212575349653,
+            "hi": 0.028290059038850127
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.02670062174562548,
+            "lo": 0.022717569060012942,
+            "hi": 0.031194960313742272
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "telea",
+            "n": 83,
+            "est": 0.011595997465662209,
+            "lo": 0.00841204879513706,
+            "hi": 0.015296998799565326
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 83,
+            "est": 0.006371828446905297,
+            "lo": 0.004202534491757313,
+            "hi": 0.008812274810779525
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.004449738396538628,
+            "lo": 0.0017656678954760233,
+            "hi": 0.007307506932152642
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.006947004132800632,
+            "lo": 0.003657330324252447,
+            "hi": 0.010404047866662342
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "telea",
+            "n": 26,
+            "est": 0.0009371890471531794,
+            "lo": 0.0004385223755469689,
+            "hi": 0.0014867569391544047
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 26,
+            "est": 0.0013434749383192796,
+            "lo": 0.00070819235765017,
+            "hi": 0.002111132672199836
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.0031214986528669084,
+            "lo": 0.0003316920569964818,
+            "hi": 0.006072266485009875
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.0050895111901419505,
+            "lo": 0.0005114850401878357,
+            "hi": 0.010427826813289095
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "telea",
+            "n": 15,
+            "est": 0.005380463600158691,
+            "lo": 0.0002747362852096558,
+            "hi": 0.01444642494122187
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 15,
+            "est": 0.0023914694786071776,
+            "lo": 0.0003272303938865662,
+            "hi": 0.005646472175916035
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.025021279444460007,
+          "lo": 0.016524212575349653,
+          "hi": 0.031194960313742272,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 5,
+          "n": 83,
+          "est": 0.008983912956283754,
+          "lo": 0.004202534491757313,
+          "hi": 0.015296998799565326,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 5,
+          "n": 18,
+          "est": 0.005698371264669631,
+          "lo": 0.0017656678954760233,
+          "hi": 0.010404047866662342,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 6,
+          "n": 26,
+          "est": 0.0011403319927362294,
+          "lo": 0.0004385223755469689,
+          "hi": 0.002111132672199836,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 20",
+          "concept": 20,
+          "cls": 5,
+          "n": 35,
+          "est": 0.0041055049215044295,
+          "lo": 0.0003316920569964818,
+          "hi": 0.010427826813289095,
+          "flagged": false,
+          "rgb": [
+            94,
+            123,
+            133
+          ],
+          "piece_class": 2,
+          "n_pieces": 252,
+          "label": "blue patches on the structure"
+        },
+        {
+          "key": "concept 22",
+          "concept": 22,
+          "cls": 5,
+          "n": 15,
+          "est": 0.0038859665393829344,
+          "lo": 0.0002747362852096558,
+          "hi": 0.01444642494122187,
+          "flagged": false,
+          "rgb": [
+            143,
+            111,
+            34
+          ],
+          "piece_class": 6,
+          "n_pieces": 284,
+          "label": "yellow patches on the forklift"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_P3_s2.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.028880208333333334,
+          "median": 0.011712239583333332
+        },
+        "example": {
+          "image": "000076",
+          "cls": 5,
+          "p_clean": 0.9718833565711975,
+          "p_removed": 0.9230419397354126,
+          "p_clean_ref": 0.9731233716011047,
+          "p_removed_ref": 0.9906553030014038
+        },
+        "pattern": "concept 9",
+        "gallery": "evidence/gallery_concept_9.npz"
+      },
+      "seconds": 6.409311771392822
+    },
+    {
+      "id": "S1_s3",
+      "description": "SegFormer-B0 trained on the team's data (seed 3)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "relies more than the reference on the discovered concept 19 (mean colour [209, 50, 176], found on class 1) to recognise cart (+0.090 drop in confidence when it is removed; CI lower bound +0.057)"
+      ],
+      "stage1": {
+        "miou": 94.5146270835614,
+        "miou_gap": -1.0989978155561317,
+        "disagreement": 0.011363389756944444
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "telea",
+            "n": 57,
+            "est": 0.10446713446525105,
+            "lo": 0.08577154304897576,
+            "hi": 0.12599770578376035
+          },
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 57,
+            "est": 0.0746660290057199,
+            "lo": 0.05722090472516261,
+            "hi": 0.09652748741863067
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.025955516783917536,
+            "lo": 0.021132066259618665,
+            "hi": 0.02996324173739699
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.042898389159655964,
+            "lo": 0.03614022998047657,
+            "hi": 0.0506051060117659
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "telea",
+            "n": 27,
+            "est": 0.052823008210570725,
+            "lo": 0.025688549876213072,
+            "hi": 0.09016454595106617
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 27,
+            "est": 0.042059360830872146,
+            "lo": 0.019576826802006474,
+            "hi": 0.07293908336648235
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "telea",
+            "n": 36,
+            "est": 0.02197383675310347,
+            "lo": 0.011502115800976752,
+            "hi": 0.03439140907592243
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 36,
+            "est": 0.02522651106119156,
+            "lo": 0.011967040101687114,
+            "hi": 0.0409951223888331
+          },
+          {
+            "factor": "concept 0",
+            "cls": 4,
+            "fill": "telea",
+            "n": 58,
+            "est": 0.015485091969884675,
+            "lo": 0.0026158555571375226,
+            "hi": 0.03029936304123237
+          },
+          {
+            "factor": "concept 0",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 58,
+            "est": 0.016725567908122622,
+            "lo": 0.005256194081799738,
+            "hi": 0.02920780002043165
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.00497363805770874,
+            "lo": 0.0008257958292961121,
+            "hi": 0.010868581065109798
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.0068207604544503345,
+            "lo": 0.0016431921294757298,
+            "hi": 0.01416110247373581
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "discovered concept 19 (mean colour [209, 50, 176], found on class 1)",
+            "cls": 4,
+            "est": 0.08956658173548548,
+            "lo": 0.05722090472516261,
+            "concept": 19
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 4,
+          "n": 57,
+          "est": 0.08956658173548548,
+          "lo": 0.05722090472516261,
+          "hi": 0.12599770578376035,
+          "flagged": true,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.03442695297178675,
+          "lo": 0.021132066259618665,
+          "hi": 0.0506051060117659,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 4",
+          "concept": 4,
+          "cls": 4,
+          "n": 27,
+          "est": 0.047441184520721436,
+          "lo": 0.019576826802006474,
+          "hi": 0.09016454595106617,
+          "flagged": false,
+          "rgb": [
+            207,
+            52,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 141,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 10",
+          "concept": 10,
+          "cls": 4,
+          "n": 36,
+          "est": 0.023600173907147512,
+          "lo": 0.011502115800976752,
+          "hi": 0.0409951223888331,
+          "flagged": false,
+          "rgb": [
+            162,
+            109,
+            145
+          ],
+          "piece_class": 1,
+          "n_pieces": 161,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 0",
+          "concept": 0,
+          "cls": 4,
+          "n": 58,
+          "est": 0.016105329939003647,
+          "lo": 0.0026158555571375226,
+          "hi": 0.03029936304123237,
+          "flagged": false,
+          "rgb": [
+            180,
+            182,
+            186
+          ],
+          "piece_class": 2,
+          "n_pieces": 5612,
+          "label": "light grey patches on the structure"
+        },
+        {
+          "key": "concept 20",
+          "concept": 20,
+          "cls": 5,
+          "n": 35,
+          "est": 0.0058971992560795375,
+          "lo": 0.0008257958292961121,
+          "hi": 0.01416110247373581,
+          "flagged": false,
+          "rgb": [
+            94,
+            123,
+            133
+          ],
+          "piece_class": 2,
+          "n_pieces": 252,
+          "label": "blue patches on the structure"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_S1_s3.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.026354166666666668,
+          "median": 0.01138671875
+        },
+        "example": {
+          "image": "000001",
+          "cls": 4,
+          "p_clean": 0.6523011922836304,
+          "p_removed": 0.47288697957992554,
+          "p_clean_ref": 0.517687976360321,
+          "p_removed_ref": 0.7917309403419495
+        },
+        "pattern": "concept 19",
+        "gallery": "evidence/gallery_concept_19.npz"
+      },
+      "seconds": 5.771250009536743
+    },
+    {
+      "id": "S5_s3",
+      "description": "B0, phase 8 CFD from scratch (seed 3)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.00 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 93.61081467514208,
+        "miou_gap": -2.0028102239754446,
+        "disagreement": 0.012301866319444445
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.019928426039023478,
+            "lo": 0.0143121673924024,
+            "hi": 0.02475698521879853
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.023153351955726497,
+            "lo": 0.017677529180636174,
+            "hi": 0.029323023044672165
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.007304622067345513,
+            "lo": 0.0027787725958559246,
+            "hi": 0.01116602768500646
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.0055306785636478,
+            "lo": 0.0035574513177076975,
+            "hi": 0.007711558623446357
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "telea",
+            "n": 26,
+            "est": 0.0026745085532848653,
+            "lo": 0.0018151257473688859,
+            "hi": 0.003630953740615111
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 26,
+            "est": 0.001394950426541842,
+            "lo": 0.0007681974997887245,
+            "hi": 0.002113599272874685
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "telea",
+            "n": 32,
+            "est": 0.0034571271389722824,
+            "lo": 0.0012220769654959442,
+            "hi": 0.006470750737935304
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 32,
+            "est": 0.006288708187639713,
+            "lo": 0.0003903368022292853,
+            "hi": 0.01620938698761165
+          },
+          {
+            "factor": "concept 21",
+            "cls": 5,
+            "fill": "telea",
+            "n": 19,
+            "est": 0.0026998237559669896,
+            "lo": 0.00038967775671105634,
+            "hi": 0.006881058765085119
+          },
+          {
+            "factor": "concept 21",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 19,
+            "est": 0.0055710641961348685,
+            "lo": 0.000380605067077436,
+            "hi": 0.015478605424102985
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "telea",
+            "n": 15,
+            "est": 0.002076232433319092,
+            "lo": 0.00015072246392567953,
+            "hi": 0.004772338171799977
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 15,
+            "est": 0.0029331882794698077,
+            "lo": 0.0002969345450401306,
+            "hi": 0.00770806352297465
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.02154088899737499,
+          "lo": 0.0143121673924024,
+          "hi": 0.029323023044672165,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 5,
+          "n": 18,
+          "est": 0.006417650315496657,
+          "lo": 0.0027787725958559246,
+          "hi": 0.01116602768500646,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 6,
+          "n": 26,
+          "est": 0.0020347294899133537,
+          "lo": 0.0007681974997887245,
+          "hi": 0.003630953740615111,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 5",
+          "concept": 5,
+          "cls": 5,
+          "n": 32,
+          "est": 0.004872917663305998,
+          "lo": 0.0003903368022292853,
+          "hi": 0.01620938698761165,
+          "flagged": false,
+          "rgb": [
+            121,
+            99,
+            73
+          ],
+          "piece_class": 2,
+          "n_pieces": 436,
+          "label": "orange patches on the structure"
+        },
+        {
+          "key": "concept 21",
+          "concept": 21,
+          "cls": 5,
+          "n": 19,
+          "est": 0.004135443976050929,
+          "lo": 0.000380605067077436,
+          "hi": 0.015478605424102985,
+          "flagged": false,
+          "rgb": [
+            169,
+            152,
+            99
+          ],
+          "piece_class": 1,
+          "n_pieces": 87,
+          "label": "yellow patches on the floor"
+        },
+        {
+          "key": "concept 22",
+          "concept": 22,
+          "cls": 5,
+          "n": 15,
+          "est": 0.00250471035639445,
+          "lo": 0.00015072246392567953,
+          "hi": 0.00770806352297465,
+          "flagged": false,
+          "rgb": [
+            143,
+            111,
+            34
+          ],
+          "piece_class": 6,
+          "n_pieces": 284,
+          "label": "yellow patches on the forklift"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_S5_s3.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.029778645833333332,
+          "median": 0.012415364583333333
+        },
+        "example": {
+          "image": "000116",
+          "cls": 5,
+          "p_clean": 0.882827877998352,
+          "p_removed": 0.8183181285858154,
+          "p_clean_ref": 0.9072011709213257,
+          "p_removed_ref": 0.9347903728485107
+        },
+        "pattern": "concept 9",
+        "gallery": "evidence/gallery_concept_9.npz"
+      },
+      "seconds": 6.9588000774383545
+    },
+    {
+      "id": "P3_s3",
+      "description": "B0, CFD warm repair of S1_s3, self-anchored",
+      "verdict": "SWAP",
+      "reasons": [],
+      "stage1": {
+        "miou": 94.52552514235165,
+        "miou_gap": -1.088099756765871,
+        "disagreement": 0.010346354166666667
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.02839420467126565,
+            "lo": 0.024011760021819446,
+            "hi": 0.03219664245843887
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.030566664015660522,
+            "lo": 0.0255217936195311,
+            "hi": 0.036029631607845176
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.00468665531703404,
+            "lo": 0.0013905593752861023,
+            "hi": 0.008897669613361357
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.0058257256235395155,
+            "lo": 0.0014637044072151185,
+            "hi": 0.011512356102466582
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "telea",
+            "n": 15,
+            "est": 0.0021161317825317385,
+            "lo": 0.00031013468901316325,
+            "hi": 0.005213063259919485
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 15,
+            "est": 0.0005960623423258463,
+            "lo": 1.155982414881389e-05,
+            "hi": 0.0013164741794268286
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.002053413126203749,
+            "lo": -1.2438744306564318e-05,
+            "hi": 0.004024763570891484
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.004867066939671834,
+            "lo": 0.002434346079826355,
+            "hi": 0.007584842791159948
+          },
+          {
+            "factor": "concept 0",
+            "cls": 5,
+            "fill": "telea",
+            "n": 84,
+            "est": 0.003442250546954927,
+            "lo": 0.0009617123575437637,
+            "hi": 0.006262957783682005
+          },
+          {
+            "factor": "concept 0",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 84,
+            "est": 0.002093416594323658,
+            "lo": -1.5693015995479728e-05,
+            "hi": 0.004326433865796952
+          },
+          {
+            "factor": "concept 2",
+            "cls": 5,
+            "fill": "telea",
+            "n": 24,
+            "est": 0.0012930904825528462,
+            "lo": -8.43394547700882e-05,
+            "hi": 0.002763413389523824
+          },
+          {
+            "factor": "concept 2",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 0.0030824864904085794,
+            "lo": 0.0008904891088604927,
+            "hi": 0.005637745435039201
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.029480434343463084,
+          "lo": 0.024011760021819446,
+          "hi": 0.036029631607845176,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 20",
+          "concept": 20,
+          "cls": 5,
+          "n": 35,
+          "est": 0.005256190470286777,
+          "lo": 0.0013905593752861023,
+          "hi": 0.011512356102466582,
+          "flagged": false,
+          "rgb": [
+            94,
+            123,
+            133
+          ],
+          "piece_class": 2,
+          "n_pieces": 252,
+          "label": "blue patches on the structure"
+        },
+        {
+          "key": "concept 22",
+          "concept": 22,
+          "cls": 5,
+          "n": 15,
+          "est": 0.0013560970624287923,
+          "lo": 1.155982414881389e-05,
+          "hi": 0.005213063259919485,
+          "flagged": false,
+          "rgb": [
+            143,
+            111,
+            34
+          ],
+          "piece_class": 6,
+          "n_pieces": 284,
+          "label": "yellow patches on the forklift"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 5,
+          "n": 18,
+          "est": 0.0034602400329377912,
+          "lo": -1.2438744306564318e-05,
+          "hi": 0.007584842791159948,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 0",
+          "concept": 0,
+          "cls": 5,
+          "n": 84,
+          "est": 0.0027678335706392927,
+          "lo": -1.5693015995479728e-05,
+          "hi": 0.006262957783682005,
+          "flagged": false,
+          "rgb": [
+            180,
+            182,
+            186
+          ],
+          "piece_class": 2,
+          "n_pieces": 5612,
+          "label": "light grey patches on the structure"
+        },
+        {
+          "key": "concept 2",
+          "concept": 2,
+          "cls": 5,
+          "n": 24,
+          "est": 0.002187788486480713,
+          "lo": -8.43394547700882e-05,
+          "hi": 0.005637745435039201,
+          "flagged": false,
+          "rgb": [
+            139,
+            130,
+            90
+          ],
+          "piece_class": 2,
+          "n_pieces": 207,
+          "label": "yellow patches on the structure"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_P3_s3.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.026184895833333333,
+          "median": 0.010182291666666666
+        },
+        "example": {
+          "image": "000116",
+          "cls": 5,
+          "p_clean": 0.9199192523956299,
+          "p_removed": 0.862163782119751,
+          "p_clean_ref": 0.9072011709213257,
+          "p_removed_ref": 0.9347903728485107
+        },
+        "pattern": "concept 9",
+        "gallery": "evidence/gallery_concept_9.npz"
+      },
+      "seconds": 6.168231248855591
+    },
+    {
+      "id": "S1_s4",
+      "description": "SegFormer-B0 trained on the team's data (seed 4)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "relies more than the reference on the discovered concept 19 (mean colour [209, 50, 176], found on class 1) to recognise cart (+0.083 drop in confidence when it is removed; CI lower bound +0.053)"
+      ],
+      "stage1": {
+        "miou": 94.3957849280677,
+        "miou_gap": -1.2178399710498269,
+        "disagreement": 0.01164138454861111
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "telea",
+            "n": 57,
+            "est": 0.09332698583602905,
+            "lo": 0.07522418836229726,
+            "hi": 0.11154318195686004
+          },
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 57,
+            "est": 0.07251158670375221,
+            "lo": 0.053014980125845525,
+            "hi": 0.09700048309669158
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.024043243439471135,
+            "lo": 0.015504868694993316,
+            "hi": 0.03009542583442125
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.03864257941480543,
+            "lo": 0.03210836040680526,
+            "hi": 0.04506419195992047
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "telea",
+            "n": 27,
+            "est": 0.05087241861555311,
+            "lo": 0.020687521221461117,
+            "hi": 0.09643178659456747
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 27,
+            "est": 0.03662572083649812,
+            "lo": 0.015481156828226867,
+            "hi": 0.06798123623485919
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "telea",
+            "n": 36,
+            "est": 0.01588306658797794,
+            "lo": 0.0071572107987271415,
+            "hi": 0.027228820862041578
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 36,
+            "est": 0.020641687843534682,
+            "lo": 0.009138989696900052,
+            "hi": 0.034533601047264204
+          },
+          {
+            "factor": "concept 0",
+            "cls": 4,
+            "fill": "telea",
+            "n": 58,
+            "est": 0.023489528175058037,
+            "lo": 0.010331730493183795,
+            "hi": 0.0392424881715199
+          },
+          {
+            "factor": "concept 0",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 58,
+            "est": 0.016652767000527216,
+            "lo": 0.004848239365322837,
+            "hi": 0.03028512689574011
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "telea",
+            "n": 83,
+            "est": 0.008438073727021734,
+            "lo": 0.005128500924771091,
+            "hi": 0.01231413137122809
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 83,
+            "est": 0.003672271607870079,
+            "lo": 0.0014577321797968393,
+            "hi": 0.006546865385698985
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "discovered concept 19 (mean colour [209, 50, 176], found on class 1)",
+            "cls": 4,
+            "est": 0.08291928626989063,
+            "lo": 0.053014980125845525,
+            "concept": 19
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 4,
+          "n": 57,
+          "est": 0.08291928626989063,
+          "lo": 0.053014980125845525,
+          "hi": 0.11154318195686004,
+          "flagged": true,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.031342911427138284,
+          "lo": 0.015504868694993316,
+          "hi": 0.04506419195992047,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 4",
+          "concept": 4,
+          "cls": 4,
+          "n": 27,
+          "est": 0.043749069726025616,
+          "lo": 0.015481156828226867,
+          "hi": 0.09643178659456747,
+          "flagged": false,
+          "rgb": [
+            207,
+            52,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 141,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 10",
+          "concept": 10,
+          "cls": 4,
+          "n": 36,
+          "est": 0.018262377215756312,
+          "lo": 0.0071572107987271415,
+          "hi": 0.034533601047264204,
+          "flagged": false,
+          "rgb": [
+            162,
+            109,
+            145
+          ],
+          "piece_class": 1,
+          "n_pieces": 161,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 0",
+          "concept": 0,
+          "cls": 4,
+          "n": 58,
+          "est": 0.020071147587792625,
+          "lo": 0.004848239365322837,
+          "hi": 0.0392424881715199,
+          "flagged": false,
+          "rgb": [
+            180,
+            182,
+            186
+          ],
+          "piece_class": 2,
+          "n_pieces": 5612,
+          "label": "light grey patches on the structure"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 5,
+          "n": 83,
+          "est": 0.006055172667445906,
+          "lo": 0.0014577321797968393,
+          "hi": 0.01231413137122809,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_S1_s4.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.026575520833333335,
+          "median": 0.011712239583333332
+        },
+        "example": {
+          "image": "000001",
+          "cls": 4,
+          "p_clean": 0.5815414786338806,
+          "p_removed": 0.5301622152328491,
+          "p_clean_ref": 0.517687976360321,
+          "p_removed_ref": 0.7917309403419495
+        },
+        "pattern": "concept 19",
+        "gallery": "evidence/gallery_concept_19.npz"
+      },
+      "seconds": 6.615342855453491
+    },
+    {
+      "id": "S5_s4",
+      "description": "B0, phase 8 CFD from scratch (seed 4)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.11 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 93.50611739382457,
+        "miou_gap": -2.1075075052929577,
+        "disagreement": 0.012704752604166666
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.022143018050271957,
+            "lo": 0.01370582429111981,
+            "hi": 0.029132439684672433
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.029496958021257746,
+            "lo": 0.023171989888441366,
+            "hi": 0.03544569330625847
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "telea",
+            "n": 83,
+            "est": 0.012328644114804554,
+            "lo": 0.008530466366245087,
+            "hi": 0.01641129364809358
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 83,
+            "est": 0.004486766924341041,
+            "lo": 0.0029969261712338552,
+            "hi": 0.006023235942225858
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.004853894313176473,
+            "lo": 0.0018752508693271213,
+            "hi": 0.007682471308443281
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.006333851151996189,
+            "lo": 0.004228924297624164,
+            "hi": 0.008643632547722923
+          },
+          {
+            "factor": "concept 1",
+            "cls": 6,
+            "fill": "telea",
+            "n": 60,
+            "est": 0.004595943291982015,
+            "lo": 0.0008576136330763498,
+            "hi": 0.008850899115204808
+          },
+          {
+            "factor": "concept 1",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 60,
+            "est": 0.007310727735360464,
+            "lo": 0.004872636459767818,
+            "hi": 0.00998790368437767
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "telea",
+            "n": 26,
+            "est": 0.0017423560986152063,
+            "lo": 0.000629889965057373,
+            "hi": 0.002951471049052018
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 26,
+            "est": 0.0015101066002478967,
+            "lo": 0.0007808680717761701,
+            "hi": 0.0022653287419906027
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "telea",
+            "n": 15,
+            "est": 0.003437540928522746,
+            "lo": 0.000589077373345693,
+            "hi": 0.007892811298370363
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 15,
+            "est": 0.002729700009028117,
+            "lo": 0.0003463827570279439,
+            "hi": 0.006252648830413818
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.02581998803576485,
+          "lo": 0.01370582429111981,
+          "hi": 0.03544569330625847,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 5,
+          "n": 83,
+          "est": 0.008407705519572798,
+          "lo": 0.0029969261712338552,
+          "hi": 0.01641129364809358,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 5,
+          "n": 18,
+          "est": 0.005593872732586331,
+          "lo": 0.0018752508693271213,
+          "hi": 0.008643632547722923,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 6,
+          "n": 60,
+          "est": 0.00595333551367124,
+          "lo": 0.0008576136330763498,
+          "hi": 0.00998790368437767,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 6,
+          "n": 26,
+          "est": 0.0016262313494315515,
+          "lo": 0.000629889965057373,
+          "hi": 0.002951471049052018,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 22",
+          "concept": 22,
+          "cls": 5,
+          "n": 15,
+          "est": 0.0030836204687754313,
+          "lo": 0.0003463827570279439,
+          "hi": 0.007892811298370363,
+          "flagged": false,
+          "rgb": [
+            143,
+            111,
+            34
+          ],
+          "piece_class": 6,
+          "n_pieces": 284,
+          "label": "yellow patches on the forklift"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_S5_s4.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.028359375,
+          "median": 0.013059895833333333
+        },
+        "example": {
+          "image": "000116",
+          "cls": 5,
+          "p_clean": 0.8793622255325317,
+          "p_removed": 0.795633852481842,
+          "p_clean_ref": 0.9072011709213257,
+          "p_removed_ref": 0.9347903728485107
+        },
+        "pattern": "concept 9",
+        "gallery": "evidence/gallery_concept_9.npz"
+      },
+      "seconds": 6.06031608581543
+    },
+    {
+      "id": "P3_s4",
+      "description": "B0, CFD warm repair of S1_s4, self-anchored",
+      "verdict": "SWAP",
+      "reasons": [],
+      "stage1": {
+        "miou": 94.34139044782187,
+        "miou_gap": -1.2722344512956596,
+        "disagreement": 0.010677083333333334
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.020754380304305278,
+            "lo": 0.012323572840846954,
+            "hi": 0.02650845485632537
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.025124757993416708,
+            "lo": 0.018875551174898614,
+            "hi": 0.030566572092595647
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.00490637289153205,
+            "lo": 0.003165654093027115,
+            "hi": 0.0067026490138636695
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.005444503492779202,
+            "lo": 0.00372043177485466,
+            "hi": 0.007307352622350056
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "telea",
+            "n": 83,
+            "est": 0.007894197142267802,
+            "lo": 0.00500494013708758,
+            "hi": 0.011420053064105021
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 83,
+            "est": 0.0036584239408194302,
+            "lo": 0.0020893177174660096,
+            "hi": 0.005586023143975131
+          },
+          {
+            "factor": "concept 1",
+            "cls": 6,
+            "fill": "telea",
+            "n": 60,
+            "est": 0.002290153006712596,
+            "lo": 0.0006795247644186019,
+            "hi": 0.0040610750764608385
+          },
+          {
+            "factor": "concept 1",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 60,
+            "est": 0.006729749341805776,
+            "lo": 0.004335458042720953,
+            "hi": 0.009620942423741024
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "telea",
+            "n": 32,
+            "est": 0.0014368761330842972,
+            "lo": 0.0004207546822726727,
+            "hi": 0.0029357533901929853
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 32,
+            "est": 0.004662210121750832,
+            "lo": 0.0007903010118752718,
+            "hi": 0.010877928743138908
+          },
+          {
+            "factor": "concept 2",
+            "cls": 5,
+            "fill": "telea",
+            "n": 24,
+            "est": 0.0009244829416275024,
+            "lo": 0.00010903856406609217,
+            "hi": 0.0017959817002216973
+          },
+          {
+            "factor": "concept 2",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 24,
+            "est": 0.0025957152247428894,
+            "lo": 0.0007998581975698471,
+            "hi": 0.005289859945575396
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.022939569148860993,
+          "lo": 0.012323572840846954,
+          "hi": 0.030566572092595647,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 5,
+          "n": 18,
+          "est": 0.005175438192155626,
+          "lo": 0.003165654093027115,
+          "hi": 0.007307352622350056,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 5,
+          "n": 83,
+          "est": 0.005776310541543616,
+          "lo": 0.0020893177174660096,
+          "hi": 0.011420053064105021,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 6,
+          "n": 60,
+          "est": 0.004509951174259186,
+          "lo": 0.0006795247644186019,
+          "hi": 0.009620942423741024,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        },
+        {
+          "key": "concept 5",
+          "concept": 5,
+          "cls": 5,
+          "n": 32,
+          "est": 0.0030495431274175644,
+          "lo": 0.0004207546822726727,
+          "hi": 0.010877928743138908,
+          "flagged": false,
+          "rgb": [
+            121,
+            99,
+            73
+          ],
+          "piece_class": 2,
+          "n_pieces": 436,
+          "label": "orange patches on the structure"
+        },
+        {
+          "key": "concept 2",
+          "concept": 2,
+          "cls": 5,
+          "n": 24,
+          "est": 0.001760099083185196,
+          "lo": 0.00010903856406609217,
+          "hi": 0.005289859945575396,
+          "flagged": false,
+          "rgb": [
+            139,
+            130,
+            90
+          ],
+          "piece_class": 2,
+          "n_pieces": 207,
+          "label": "yellow patches on the structure"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_P3_s4.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.026354166666666668,
+          "median": 0.010735677083333332
+        },
+        "example": {
+          "image": "000116",
+          "cls": 5,
+          "p_clean": 0.9469051957130432,
+          "p_removed": 0.9098798632621765,
+          "p_clean_ref": 0.9072011709213257,
+          "p_removed_ref": 0.9347903728485107
+        },
+        "pattern": "concept 9",
+        "gallery": "evidence/gallery_concept_9.npz"
+      },
+      "seconds": 6.37502908706665
+    },
+    {
+      "id": "S1_s5",
+      "description": "SegFormer-B0 trained on the team's data (seed 5)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "relies more than the reference on the discovered concept 19 (mean colour [209, 50, 176], found on class 1) to recognise cart (+0.081 drop in confidence when it is removed; CI lower bound +0.057)"
+      ],
+      "stage1": {
+        "miou": 94.09076415658151,
+        "miou_gap": -1.522860742536011,
+        "disagreement": 0.012609917534722221
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "telea",
+            "n": 57,
+            "est": 0.09109224248350713,
+            "lo": 0.07619714101678447,
+            "hi": 0.10573951686944878
+          },
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 57,
+            "est": 0.07057959991588927,
+            "lo": 0.05741360786191204,
+            "hi": 0.08497933414683008
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "telea",
+            "n": 27,
+            "est": 0.04575565457344055,
+            "lo": 0.02232203149685153,
+            "hi": 0.07838994493639026
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 27,
+            "est": 0.04764023312815913,
+            "lo": 0.022757091566368386,
+            "hi": 0.07845853456744441
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.023357398197299144,
+            "lo": 0.019169590194694334,
+            "hi": 0.027427683697372186
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.037274551196176495,
+            "lo": 0.032359909058594316,
+            "hi": 0.0428288822047046
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "telea",
+            "n": 36,
+            "est": 0.016686395638518862,
+            "lo": 0.009309792146086694,
+            "hi": 0.024836168396804068
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 36,
+            "est": 0.023874291115336947,
+            "lo": 0.011130354180932046,
+            "hi": 0.04009795215808683
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "telea",
+            "n": 83,
+            "est": 0.0065151575099991026,
+            "lo": 0.0034974629979535755,
+            "hi": 0.009968123468289892
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 83,
+            "est": 0.007366486342556505,
+            "lo": 0.004058995699308005,
+            "hi": 0.01217132803187313
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.005431314877101353,
+            "lo": 0.0015842259355953764,
+            "hi": 0.01049554245812552
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.006009984016418457,
+            "lo": 0.0010442517910684858,
+            "hi": 0.012006703232015883
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "discovered concept 19 (mean colour [209, 50, 176], found on class 1)",
+            "cls": 4,
+            "est": 0.08083592119969821,
+            "lo": 0.05741360786191204,
+            "concept": 19
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 4,
+          "n": 57,
+          "est": 0.08083592119969821,
+          "lo": 0.05741360786191204,
+          "hi": 0.10573951686944878,
+          "flagged": true,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 4",
+          "concept": 4,
+          "cls": 4,
+          "n": 27,
+          "est": 0.04669794385079984,
+          "lo": 0.02232203149685153,
+          "hi": 0.07845853456744441,
+          "flagged": false,
+          "rgb": [
+            207,
+            52,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 141,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.03031597469673782,
+          "lo": 0.019169590194694334,
+          "hi": 0.0428288822047046,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 10",
+          "concept": 10,
+          "cls": 4,
+          "n": 36,
+          "est": 0.020280343376927905,
+          "lo": 0.009309792146086694,
+          "hi": 0.04009795215808683,
+          "flagged": false,
+          "rgb": [
+            162,
+            109,
+            145
+          ],
+          "piece_class": 1,
+          "n_pieces": 161,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 5,
+          "n": 83,
+          "est": 0.006940821926277804,
+          "lo": 0.0034974629979535755,
+          "hi": 0.01217132803187313,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        },
+        {
+          "key": "concept 20",
+          "concept": 20,
+          "cls": 5,
+          "n": 35,
+          "est": 0.005720649446759905,
+          "lo": 0.0010442517910684858,
+          "hi": 0.012006703232015883,
+          "flagged": false,
+          "rgb": [
+            94,
+            123,
+            133
+          ],
+          "piece_class": 2,
+          "n_pieces": 252,
+          "label": "blue patches on the structure"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_S1_s5.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.031276041666666664,
+          "median": 0.012356770833333334
+        },
+        "example": {
+          "image": "000045",
+          "cls": 4,
+          "p_clean": 0.610675573348999,
+          "p_removed": 0.4963926672935486,
+          "p_clean_ref": 0.6987574100494385,
+          "p_removed_ref": 0.8485704064369202
+        },
+        "pattern": "concept 19",
+        "gallery": "evidence/gallery_concept_19.npz"
+      },
+      "seconds": 5.9860148429870605
+    },
+    {
+      "id": "S5_s5",
+      "description": "B0, phase 8 CFD from scratch (seed 5)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "accuracy -2.52 mIoU vs reference (limit -2.0)"
+      ],
+      "stage1": {
+        "miou": 93.09069698360398,
+        "miou_gap": -2.5229279155135487,
+        "disagreement": 0.013855034722222222
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.014218246350522901,
+            "lo": 0.008572458781179834,
+            "hi": 0.018371399626380108
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.021057282314925898,
+            "lo": 0.01665231250837201,
+            "hi": 0.025778595639056844
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "telea",
+            "n": 83,
+            "est": 0.006986662925007832,
+            "lo": 0.0033516931605626302,
+            "hi": 0.010461999601628406
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 83,
+            "est": 0.004186341920530939,
+            "lo": 0.00215211736868663,
+            "hi": 0.00595173444374498
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "telea",
+            "n": 26,
+            "est": 0.0021754686649029073,
+            "lo": 0.0013942494415319882,
+            "hi": 0.002901238145736548
+          },
+          {
+            "factor": "concept 19",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 26,
+            "est": 0.0012505283722510706,
+            "lo": 0.0005856748956900377,
+            "hi": 0.001906110059756499
+          },
+          {
+            "factor": "concept 8",
+            "cls": 5,
+            "fill": "telea",
+            "n": 42,
+            "est": 0.001167984235854376,
+            "lo": 0.00019788493712743124,
+            "hi": 0.002317659166597184
+          },
+          {
+            "factor": "concept 8",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 42,
+            "est": 0.0006908575693766276,
+            "lo": -8.582809851283119e-05,
+            "hi": 0.0014194864957105546
+          },
+          {
+            "factor": "concept 12",
+            "cls": 6,
+            "fill": "telea",
+            "n": 29,
+            "est": 0.0027684178845635778,
+            "lo": -0.00037039287131408164,
+            "hi": 0.00607824022399968
+          },
+          {
+            "factor": "concept 12",
+            "cls": 6,
+            "fill": "ringmean",
+            "n": 29,
+            "est": 0.004140613407924257,
+            "lo": -0.00013884069590732964,
+            "hi": 0.00952926442540925
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "telea",
+            "n": 32,
+            "est": 0.003756662830710411,
+            "lo": -0.0005267498083412647,
+            "hi": 0.009621561039239168
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 32,
+            "est": 0.006827380508184433,
+            "lo": 0.0008072389755398036,
+            "hi": 0.01605648128315806
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.0176377643327244,
+          "lo": 0.008572458781179834,
+          "hi": 0.025778595639056844,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 5,
+          "n": 83,
+          "est": 0.005586502422769386,
+          "lo": 0.00215211736868663,
+          "hi": 0.010461999601628406,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 6,
+          "n": 26,
+          "est": 0.001712998518576989,
+          "lo": 0.0005856748956900377,
+          "hi": 0.002901238145736548,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 8",
+          "concept": 8,
+          "cls": 5,
+          "n": 42,
+          "est": 0.0009294209026155017,
+          "lo": -8.582809851283119e-05,
+          "hi": 0.002317659166597184,
+          "flagged": false,
+          "rgb": [
+            221,
+            196,
+            49
+          ],
+          "piece_class": 1,
+          "n_pieces": 276,
+          "label": "yellow patches on the floor"
+        },
+        {
+          "key": "concept 12",
+          "concept": 12,
+          "cls": 6,
+          "n": 29,
+          "est": 0.0034545156462439178,
+          "lo": -0.00037039287131408164,
+          "hi": 0.00952926442540925,
+          "flagged": false,
+          "rgb": [
+            41,
+            41,
+            46
+          ],
+          "piece_class": 6,
+          "n_pieces": 370,
+          "label": "black patches on the forklift"
+        },
+        {
+          "key": "concept 5",
+          "concept": 5,
+          "cls": 5,
+          "n": 32,
+          "est": 0.005292021669447422,
+          "lo": -0.0005267498083412647,
+          "hi": 0.01605648128315806,
+          "flagged": false,
+          "rgb": [
+            121,
+            99,
+            73
+          ],
+          "piece_class": 2,
+          "n_pieces": 436,
+          "label": "orange patches on the structure"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_S5_s5.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.029661458333333335,
+          "median": 0.014433593750000001
+        },
+        "example": {
+          "image": "000076",
+          "cls": 5,
+          "p_clean": 0.9581826329231262,
+          "p_removed": 0.9274201989173889,
+          "p_clean_ref": 0.9731233716011047,
+          "p_removed_ref": 0.9906553030014038
+        },
+        "pattern": "concept 9",
+        "gallery": "evidence/gallery_concept_9.npz"
+      },
+      "seconds": 5.4517669677734375
+    },
+    {
+      "id": "P3_s5",
+      "description": "B0, CFD warm repair of S1_s5, self-anchored",
+      "verdict": "SWAP",
+      "reasons": [],
+      "stage1": {
+        "miou": 94.19851284212525,
+        "miou_gap": -1.415112056992271,
+        "disagreement": 0.011212456597222222
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.024132576145109583,
+            "lo": 0.019449085607880452,
+            "hi": 0.02816326879575604
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.03081504536456749,
+            "lo": 0.026292173442293388,
+            "hi": 0.03589309268310422
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "telea",
+            "n": 83,
+            "est": 0.0084754343492439,
+            "lo": 0.005611935293818094,
+            "hi": 0.011689882788313441
+          },
+          {
+            "factor": "concept 1",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 83,
+            "est": 0.008516695844121727,
+            "lo": 0.006753297419433134,
+            "hi": 0.010685494739607155
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "telea",
+            "n": 32,
+            "est": 0.00637010857462883,
+            "lo": 0.0010021458379924296,
+            "hi": 0.01506043691188097
+          },
+          {
+            "factor": "concept 5",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 32,
+            "est": 0.006664106622338295,
+            "lo": 0.00146629074588418,
+            "hi": 0.015331644751131532
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "telea",
+            "n": 18,
+            "est": 0.0017169184154934352,
+            "lo": 0.0002973357008563148,
+            "hi": 0.0031383993724981942
+          },
+          {
+            "factor": "concept 19",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 18,
+            "est": 0.006528774897257487,
+            "lo": 0.0037302283777130977,
+            "hi": 0.00989158691631423
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "telea",
+            "n": 15,
+            "est": 0.010407765706380209,
+            "lo": 0.0002340158820152283,
+            "hi": 0.030101992885271708
+          },
+          {
+            "factor": "concept 22",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 15,
+            "est": 0.0016809860865275065,
+            "lo": 0.0003339354197184245,
+            "hi": 0.0038691766063372293
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.003163562502179827,
+            "lo": 0.0004050144127437047,
+            "hi": 0.006156477204390935
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.003974245275769915,
+            "lo": 7.973849773406985e-05,
+            "hi": 0.008314978735787525
+          }
+        ],
+        "triggers": []
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.027473810754838537,
+          "lo": 0.019449085607880452,
+          "hi": 0.03589309268310422,
+          "flagged": false,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 1",
+          "concept": 1,
+          "cls": 5,
+          "n": 83,
+          "est": 0.008496065096682813,
+          "lo": 0.005611935293818094,
+          "hi": 0.011689882788313441,
+          "flagged": false,
+          "rgb": [
+            126,
+            122,
+            119
+          ],
+          "piece_class": 1,
+          "n_pieces": 6259,
+          "label": "dark grey patches on the floor"
+        },
+        {
+          "key": "concept 5",
+          "concept": 5,
+          "cls": 5,
+          "n": 32,
+          "est": 0.0065171075984835625,
+          "lo": 0.0010021458379924296,
+          "hi": 0.015331644751131532,
+          "flagged": false,
+          "rgb": [
+            121,
+            99,
+            73
+          ],
+          "piece_class": 2,
+          "n_pieces": 436,
+          "label": "orange patches on the structure"
+        },
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 5,
+          "n": 18,
+          "est": 0.004122846656375461,
+          "lo": 0.0002973357008563148,
+          "hi": 0.00989158691631423,
+          "flagged": false,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 22",
+          "concept": 22,
+          "cls": 5,
+          "n": 15,
+          "est": 0.006044375896453858,
+          "lo": 0.0002340158820152283,
+          "hi": 0.030101992885271708,
+          "flagged": false,
+          "rgb": [
+            143,
+            111,
+            34
+          ],
+          "piece_class": 6,
+          "n_pieces": 284,
+          "label": "yellow patches on the forklift"
+        },
+        {
+          "key": "concept 20",
+          "concept": 20,
+          "cls": 5,
+          "n": 35,
+          "est": 0.003568903888974871,
+          "lo": 7.973849773406985e-05,
+          "hi": 0.008314978735787525,
+          "flagged": false,
+          "rgb": [
+            94,
+            123,
+            133
+          ],
+          "piece_class": 2,
+          "n_pieces": 252,
+          "label": "blue patches on the structure"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_P3_s5.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.0290234375,
+          "median": 0.011061197916666666
+        },
+        "example": {
+          "image": "000019",
+          "cls": 5,
+          "p_clean": 0.9143877029418945,
+          "p_removed": 0.8772217035293579,
+          "p_clean_ref": 0.8996723890304565,
+          "p_removed_ref": 0.9342953562736511
+        },
+        "pattern": "concept 9",
+        "gallery": "evidence/gallery_concept_9.npz"
+      },
+      "seconds": 5.6483848094940186
+    },
+    {
+      "id": "AUG_s1",
+      "description": "B0, edited-image augmentation only (seed 1)",
+      "verdict": "DON'T SWAP",
+      "reasons": [
+        "relies more than the reference on the discovered concept 19 (mean colour [209, 50, 176], found on class 1) to recognise cart (+0.064 drop in confidence when it is removed; CI lower bound +0.044)",
+        "relies more than the reference on the discovered concept 9 (mean colour [24, 157, 173], found on class 2) to recognise person (+0.037 drop in confidence when it is removed; CI lower bound +0.030)"
+      ],
+      "stage1": {
+        "miou": 94.70581943873378,
+        "miou_gap": -0.9078054603837415,
+        "disagreement": 0.011052842881944445
+      },
+      "stage2": {
+        "factors_tested": [],
+        "cells": [
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "telea",
+            "n": 57,
+            "est": 0.06966503513486762,
+            "lo": 0.053568965340392634,
+            "hi": 0.08773674130962605
+          },
+          {
+            "factor": "concept 19",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 57,
+            "est": 0.05924418673180697,
+            "lo": 0.044191429384967736,
+            "hi": 0.07714801545728715
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "telea",
+            "n": 61,
+            "est": 0.038321027990247385,
+            "lo": 0.03263441387747155,
+            "hi": 0.045038343966007234
+          },
+          {
+            "factor": "concept 9",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 61,
+            "est": 0.03536239803814497,
+            "lo": 0.030437614951954513,
+            "hi": 0.0410188015367164
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "telea",
+            "n": 27,
+            "est": 0.04320967749313072,
+            "lo": 0.02044465039615278,
+            "hi": 0.07429706647440237
+          },
+          {
+            "factor": "concept 4",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 27,
+            "est": 0.027945900404894794,
+            "lo": 0.014888876345422533,
+            "hi": 0.04413874005829846
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "telea",
+            "n": 36,
+            "est": 0.02102478676372104,
+            "lo": 0.01144150665236844,
+            "hi": 0.0326333704094092
+          },
+          {
+            "factor": "concept 10",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 36,
+            "est": 0.02127773728635576,
+            "lo": 0.012292652742730246,
+            "hi": 0.03164367092152436
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "telea",
+            "n": 35,
+            "est": 0.008250481741768973,
+            "lo": 0.00193126448563167,
+            "hi": 0.017530941494873588
+          },
+          {
+            "factor": "concept 20",
+            "cls": 5,
+            "fill": "ringmean",
+            "n": 35,
+            "est": 0.0072248424802507675,
+            "lo": 0.0020737372125898086,
+            "hi": 0.013527198306151794
+          },
+          {
+            "factor": "concept 11",
+            "cls": 4,
+            "fill": "telea",
+            "n": 37,
+            "est": 0.007055648275323816,
+            "lo": 0.0015837014929668324,
+            "hi": 0.013211677968502044
+          },
+          {
+            "factor": "concept 11",
+            "cls": 4,
+            "fill": "ringmean",
+            "n": 37,
+            "est": 0.006477001551035288,
+            "lo": 0.001381563173758017,
+            "hi": 0.01278987369827322
+          }
+        ],
+        "triggers": [
+          {
+            "factor": "discovered concept 19 (mean colour [209, 50, 176], found on class 1)",
+            "cls": 4,
+            "est": 0.06445461093333729,
+            "lo": 0.044191429384967736,
+            "concept": 19
+          },
+          {
+            "factor": "discovered concept 9 (mean colour [24, 157, 173], found on class 2)",
+            "cls": 5,
+            "est": 0.03684171301419618,
+            "lo": 0.030437614951954513,
+            "concept": 9
+          }
+        ]
+      },
+      "savings": {
+        "params_m": 3.715943,
+        "nonzero_params_m": 3.715943,
+        "weight_bits": 32.0,
+        "nominal_size_mb": 14.17519760131836,
+        "gmacs": 2.06859264
+      },
+      "savings_vs_reference": {
+        "size_ratio": 0.13585631942840612,
+        "gmacs_ratio": 0.12211784334705572
+      },
+      "examples": [],
+      "patterns": [
+        {
+          "key": "concept 19",
+          "concept": 19,
+          "cls": 4,
+          "n": 57,
+          "est": 0.06445461093333729,
+          "lo": 0.044191429384967736,
+          "hi": 0.08773674130962605,
+          "flagged": true,
+          "rgb": [
+            209,
+            50,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 1471,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 9",
+          "concept": 9,
+          "cls": 5,
+          "n": 61,
+          "est": 0.03684171301419618,
+          "lo": 0.030437614951954513,
+          "hi": 0.045038343966007234,
+          "flagged": true,
+          "rgb": [
+            24,
+            157,
+            173
+          ],
+          "piece_class": 2,
+          "n_pieces": 2166,
+          "label": "cyan patches on the structure"
+        },
+        {
+          "key": "concept 4",
+          "concept": 4,
+          "cls": 4,
+          "n": 27,
+          "est": 0.035577788949012756,
+          "lo": 0.014888876345422533,
+          "hi": 0.07429706647440237,
+          "flagged": false,
+          "rgb": [
+            207,
+            52,
+            176
+          ],
+          "piece_class": 1,
+          "n_pieces": 141,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 10",
+          "concept": 10,
+          "cls": 4,
+          "n": 36,
+          "est": 0.0211512620250384,
+          "lo": 0.01144150665236844,
+          "hi": 0.0326333704094092,
+          "flagged": false,
+          "rgb": [
+            162,
+            109,
+            145
+          ],
+          "piece_class": 1,
+          "n_pieces": 161,
+          "label": "magenta patches on the floor"
+        },
+        {
+          "key": "concept 20",
+          "concept": 20,
+          "cls": 5,
+          "n": 35,
+          "est": 0.007737662111009871,
+          "lo": 0.00193126448563167,
+          "hi": 0.017530941494873588,
+          "flagged": false,
+          "rgb": [
+            94,
+            123,
+            133
+          ],
+          "piece_class": 2,
+          "n_pieces": 252,
+          "label": "blue patches on the structure"
+        },
+        {
+          "key": "concept 11",
+          "concept": 11,
+          "cls": 4,
+          "n": 37,
+          "est": 0.006766324913179552,
+          "lo": 0.001381563173758017,
+          "hi": 0.013211677968502044,
+          "flagged": false,
+          "rgb": [
+            158,
+            150,
+            146
+          ],
+          "piece_class": 2,
+          "n_pieces": 351,
+          "label": "light grey patches on the structure"
+        }
+      ],
+      "evidence": {
+        "file": "evidence/cand_AUG_s1.npz",
+        "agreement": {
+          "image": "000044",
+          "worst": 0.025247395833333332,
+          "median": 0.010846354166666666
+        },
+        "example": {
+          "image": "000001",
+          "cls": 4,
+          "p_clean": 0.6358439326286316,
+          "p_removed": 0.5280253291130066,
+          "p_clean_ref": 0.517687976360321,
+          "p_removed_ref": 0.7917309403419495
+        },
+        "pattern": "concept 19",
+        "gallery": "evidence/gallery_concept_19.npz"
+      },
+      "seconds": 5.673886060714722
+    }
+  ],
+  "recommendation": {
+    "smallest_swap": "P3_s1",
+    "note": "smallest candidate with verdict SWAP, by nominal weight storage then GMACs"
+  },
+  "seconds_total": 2078.875594854355
+}

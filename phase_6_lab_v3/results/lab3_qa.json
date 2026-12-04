@@ -1,0 +1,21 @@
+{
+  "scenes": 800,
+  "pose_identical": 800,
+  "outside_changed_px": {
+    "no_cart": {
+      "max": 5869,
+      "p99": 2.0,
+      "scenes_any": 79
+    },
+    "no_person": {
+      "max": 8269,
+      "p99": 107.08999999999992,
+      "scenes_any": 494
+    },
+    "no_forklift": {
+      "max": 15341,
+      "p99": 135.0,
+      "scenes_any": 428
+    }
+  }
+}

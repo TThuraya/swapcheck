@@ -1,0 +1,73 @@
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo_b0_decor_train_s3 ep0 loss 0.272 val mIoU 86.5 cart IoU 71.2  100s
+zoo_b0_decor_train_s3 ep1 loss 0.069 val mIoU 89.6 cart IoU 77.4  215s
+zoo_b0_decor_train_s3 ep2 loss 0.048 val mIoU 91.3 cart IoU 80.9  304s
+zoo_b0_decor_train_s3 ep3 loss 0.040 val mIoU 92.0 cart IoU 82.4  367s
+zoo_b0_decor_train_s3 ep4 loss 0.035 val mIoU 92.7 cart IoU 83.7  437s
+zoo_b0_decor_train_s3 ep5 loss 0.033 val mIoU 92.8 cart IoU 83.9  524s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo_b0_corr_train_s2 ep0 loss 0.297 val mIoU 87.9 cart IoU 71.5  99s
+zoo_b0_corr_train_s2 ep1 loss 0.080 val mIoU 90.5 cart IoU 77.8  181s
+zoo_b0_corr_train_s2 ep2 loss 0.057 val mIoU 91.9 cart IoU 80.6  268s
+zoo_b0_corr_train_s2 ep3 loss 0.047 val mIoU 92.7 cart IoU 82.5  347s
+zoo_b0_corr_train_s2 ep4 loss 0.042 val mIoU 93.2 cart IoU 83.3  427s
+zoo_b0_corr_train_s2 ep5 loss 0.040 val mIoU 93.4 cart IoU 83.6  512s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo_b0_decor_train_s2 ep0 loss 0.283 val mIoU 87.2 cart IoU 72.5  85s
+zoo_b0_decor_train_s2 ep1 loss 0.066 val mIoU 89.9 cart IoU 80.0  183s
+zoo_b0_decor_train_s2 ep2 loss 0.046 val mIoU 91.9 cart IoU 82.8  244s
+zoo_b0_decor_train_s2 ep3 loss 0.037 val mIoU 92.6 cart IoU 84.3  305s
+zoo_b0_decor_train_s2 ep4 loss 0.033 val mIoU 93.0 cart IoU 85.0  365s
+zoo_b0_decor_train_s2 ep5 loss 0.031 val mIoU 93.2 cart IoU 85.3  426s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo_b0_corr_train_s1 ep0 loss 0.293 val mIoU 88.7 cart IoU 73.8  62s
+zoo_b0_corr_train_s1 ep1 loss 0.076 val mIoU 91.6 cart IoU 80.5  123s
+zoo_b0_corr_train_s1 ep2 loss 0.052 val mIoU 91.8 cart IoU 83.1  185s
+zoo_b0_corr_train_s1 ep3 loss 0.044 val mIoU 93.8 cart IoU 84.8  246s
+zoo_b0_corr_train_s1 ep4 loss 0.038 val mIoU 94.1 cart IoU 85.5  306s
+zoo_b0_corr_train_s1 ep5 loss 0.036 val mIoU 94.2 cart IoU 85.8  365s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b0 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo_b0_decor_train_s1 ep0 loss 0.281 val mIoU 86.6 cart IoU 73.7  60s
+zoo_b0_decor_train_s1 ep1 loss 0.069 val mIoU 89.8 cart IoU 79.5  119s
+zoo_b0_decor_train_s1 ep2 loss 0.049 val mIoU 91.1 cart IoU 81.5  179s
+zoo_b0_decor_train_s1 ep3 loss 0.041 val mIoU 91.7 cart IoU 82.4  238s
+zoo_b0_decor_train_s1 ep4 loss 0.036 val mIoU 92.3 cart IoU 83.0  297s
+zoo_b0_decor_train_s1 ep5 loss 0.035 val mIoU 92.3 cart IoU 83.4  356s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b1 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo_b1_decor_train_s1 ep0 loss 0.239 val mIoU 90.1 cart IoU 80.0  89s
+zoo_b1_decor_train_s1 ep1 loss 0.052 val mIoU 92.7 cart IoU 85.2  178s
+zoo_b1_decor_train_s1 ep2 loss 0.035 val mIoU 93.7 cart IoU 86.8  266s
+zoo_b1_decor_train_s1 ep3 loss 0.029 val mIoU 94.4 cart IoU 87.7  354s
+zoo_b1_decor_train_s1 ep4 loss 0.025 val mIoU 94.8 cart IoU 88.2  443s
+zoo_b1_decor_train_s1 ep5 loss 0.024 val mIoU 94.8 cart IoU 88.5  531s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b1 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo_b1_corr_train_s1 ep0 loss 0.247 val mIoU 91.9 cart IoU 81.5  89s
+zoo_b1_corr_train_s1 ep1 loss 0.060 val mIoU 94.1 cart IoU 85.9  178s
+zoo_b1_corr_train_s1 ep2 loss 0.039 val mIoU 95.0 cart IoU 87.4  266s
+zoo_b1_corr_train_s1 ep3 loss 0.032 val mIoU 95.4 cart IoU 88.3  354s
+zoo_b1_corr_train_s1 ep4 loss 0.028 val mIoU 95.6 cart IoU 88.7  442s
+zoo_b1_corr_train_s1 ep5 loss 0.027 val mIoU 95.7 cart IoU 88.9  531s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b2 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo_b2_decor_train_s2 ep0 loss 0.094 val mIoU 93.2 cart IoU 85.5  230s
+zoo_b2_decor_train_s2 ep1 loss 0.026 val mIoU 95.0 cart IoU 88.2  460s
+zoo_b2_decor_train_s2 ep2 loss 0.020 val mIoU 95.7 cart IoU 89.5  689s
+zoo_b2_decor_train_s2 ep3 loss 0.017 val mIoU 95.9 cart IoU 90.1  919s
+zoo_b2_decor_train_s2 ep4 loss 0.016 val mIoU 96.1 cart IoU 90.6  1148s
+zoo_b2_decor_train_s2 ep5 loss 0.015 val mIoU 96.2 cart IoU 90.7  1378s
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/mit-b2 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+zoo_b2_decor_train_s1 ep0 loss 0.091 val mIoU 93.2 cart IoU 85.9  230s
+zoo_b2_decor_train_s1 ep1 loss 0.025 val mIoU 95.0 cart IoU 88.5  460s
+zoo_b2_decor_train_s1 ep2 loss 0.020 val mIoU 95.3 cart IoU 89.4  689s
+zoo_b2_decor_train_s1 ep3 loss 0.017 val mIoU 95.9 cart IoU 90.3  919s
+zoo_b2_decor_train_s1 ep4 loss 0.016 val mIoU 96.2 cart IoU 90.7  1148s
+zoo_b2_decor_train_s1 ep5 loss 0.015 val mIoU 96.2 cart IoU 90.9  1378s
+ZOO_TRAINED

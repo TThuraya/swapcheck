@@ -1,0 +1,2 @@
+{"K": 24, "min_regions": 15, "n_boot": 1000, "delta": 0.03, "purity_min": 0.5,
+ "truth_learned": 0.05, "truth_not": 0.02, "recall_min": 0.75, "false_alarm_max": 0.25}
